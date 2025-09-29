@@ -23,34 +23,11 @@ export default function HomeSeparatorBanner2() {
         py: { xs: 6, md: 8 },
         position: 'relative',
         bgcolor: 'rgba(147, 160, 167, 0.8)',
-        backgroundImage: 'url(/assets/images/roadmap1.png)',
+        backgroundImage: 'linear-gradient(rgba(0, 0, 0, 0.6), rgba(0, 0, 0, 0.6)), url(/assets/images/roadmap1.png)',
         backgroundPosition: 'center',
         backgroundSize: 'cover',
         backgroundRepeat: 'no-repeat',
-
         overflow: 'hidden',
-        '&::before': {
-          content: '""',
-          position: 'absolute',
-          top: 0,
-          left: 0,
-          right: 0,
-          bottom: 0,
-          background: 'rgba(0, 0, 0, 0.6)', // Overlay scuro per migliorare il contrasto
-          pointerEvents: 'none',
-          zIndex: 1,
-        },
-        '&::after': {
-          content: '""',
-          position: 'absolute',
-          top: '-50%',
-          left: '-50%',
-          width: '200%',
-          height: '200%',
-          background: `radial-gradient(circle, ${alpha(theme.palette.common.white, 0.1)} 0%, transparent 70%)`,
-          pointerEvents: 'none',
-          zIndex: 1,
-        },
       }}
     >
       <Container>
@@ -58,19 +35,18 @@ export default function HomeSeparatorBanner2() {
           sx={{
             textAlign: 'center',
             position: 'relative',
-            zIndex: 3,
           }}
         >
           <m.div variants={varFade().inUp}>
             <Typography
               variant="h4"
               sx={{
-                color: 'common.white',
+                color: '#FFFFFF !important',
                 fontWeight: 700,
                 mb: 2,
                 fontSize: { xs: '1.5rem', md: '2rem' },
                 letterSpacing: '-0.01em',
-                textShadow: '2px 2px 4px rgba(0,0,0,0.3)', // Ombra per maggiore contrasto
+                textShadow: '2px 2px 4px rgba(0,0,0,0.7)', // Ombra ancora più forte
               }}
             >
               {t('home.separator_banner_2.title')}

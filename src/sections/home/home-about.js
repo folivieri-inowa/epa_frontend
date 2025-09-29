@@ -42,21 +42,27 @@ export default function HomeAbout() {
         py: { xs: 8, md: 12 },
       }}
     >
-      <Grid container spacing={3} alignItems="center">
-        {/* Always show image on all breakpoints */}
-        <Grid xs={12} md={5}>
-          <m.div variants={varFade().inLeft}>
+      <Grid container spacing={4} alignItems="stretch">
+        {/* Image - made larger */}
+        <Grid xs={12} md={6}>
+          <m.div variants={varFade().inLeft} style={{ height: '100%' }}>
             <Image
               alt="security expertise"
               src="/assets/images/WEGOTG031.jpg"
-              sx={{ borderRadius: 2, boxShadow: shadow }}
+              sx={{ 
+                borderRadius: 2, 
+                boxShadow: shadow,
+                height: { xs: 300, sm: 400, md: '100%' },
+                minHeight: { md: 500 },
+                objectFit: 'cover'
+              }}
             />
           </m.div>
         </Grid>
 
         {/* Text content */}
-        <Grid xs={12} md={7}>
-          <Stack spacing={3}>
+        <Grid xs={12} md={6}>
+          <Stack spacing={3} sx={{ height: '100%', justifyContent: 'center' }}>
             <m.div variants={varFade().inRight}>
               <Typography variant="h3" sx={{ mb: 3 }}>
                 {t('home.aboutSection.title')}              
@@ -67,6 +73,36 @@ export default function HomeAbout() {
               <HtmlText sx={{ fontSize: { xs: '0.9rem', md: '1.1rem' } }}>
                 {t('home.aboutSection.description')}
               </HtmlText>
+            </m.div>
+
+            {/* Activities section */}
+            <m.div variants={varFade().inRight}>
+              <Typography 
+                variant="h6" 
+                sx={{ 
+                  mb: 2, 
+                  mt: 2,
+                  fontSize: { xs: '1.1rem', md: '1.2rem' },
+                  fontWeight: 'bold',
+                  color: 'company.main'
+                }}
+              >
+                {t('home.aboutSection.activities_title')}
+              </Typography>
+              
+              <Box component="ul" sx={{ 
+                pl: 2, 
+                margin: 0,
+                '& li': {
+                  fontSize: { xs: '0.9rem', md: '1rem' },
+                  mb: 0.5,
+                  color: 'text.primary'
+                }
+              }}>
+                {t('home.aboutSection.activities', { returnObjects: true }).map((activity, index) => (
+                  <li key={index}>{activity}</li>
+                ))}
+              </Box>
             </m.div>
 
             <m.div variants={varFade().inRight}>

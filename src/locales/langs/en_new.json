@@ -132,7 +132,21 @@
     },
     "aboutSection": {
       "title": "About Us",
-      "description": "Oracle - Executive Protection is a leading company in consulting, analysis and risk mitigation, specialized in the security, defense and physical, technological and communications protection sector. <br /><br /> With over 30 years of experience in the sector, we distinguish ourselves through the excellence of our services and innovative approach to risk management.",
+      "description": "Oracle - Executive Protection is a leading company in consulting, analysis and risk mitigation, specialized in the security, defense and physical, technological and communications protection sector.",
+      "activities_title": "What we do:",
+      "activities": [
+        "Risk Analysis and Mitigation",
+        "Security Management",
+        "Travel Risk Management",
+        "Counter Surveillance",
+        "VIP Events",
+        "Counter-terrorism Analysis and Protection",
+        "Executive Protection",
+        "Diplomatic Protection",
+        "Investigations",
+        "Environmental Sweeping",
+        "Encrypted Communications"
+      ],
       "button": "Learn More"
     },
     "contact": {

@@ -81,7 +81,7 @@
     },
     "split_section": {
       "title": "Travel Risk Management",
-      "description": "Oracle Executive Protection rappresenta una delle più importanti realtà internazionali nel Travel Risk Management. <br /><br /> Offriamo un servizio d'eccellenza, altamente personalizzato per garantire che ogni tuo viaggio: business o vacanza, ovunque nel mondo, sia sicuro, fluido e privo di preoccupazioni. <br /><br />",
+      "description": "Oracle Executive Protection rappresenta una delle più importanti realtà internazionali nel Travel Risk Management. <br /><br /> Offriamo soluzioni d’eccellenza, su misura per rendere ogni tuo viaggio – d’affari o dipiacere – sicuro, fluido e senza pensieri, ovunque nel mondo. <br /><br />",
       "button": "Scopri di più"
     },
     "pillars": {
@@ -132,7 +132,21 @@
     },
     "aboutSection": {
       "title": "Chi siamo",
-      "description": "Oracle - Executive Protection è una società leader nella consulenza, analisi e mitigazione dei Rischi, specializzata nel settore della sicurezza, difesa e protezione fisica, tecnologica e delle comunicazioni. <br /><br /> Con oltre 30 anni di esperienza nel settore, ci distinguiamo per l'eccellenza dei nostri servizi e l'approccio innovativo alla gestione del rischio.",
+      "description": "Oracle - Executive Protection è una società leader nella consulenza, analisi e mitigazione dei Rischi, specializzata nel settore della sicurezza, difesa e protezione fisica, tecnologica e delle comunicazioni.",
+      "activities_title": "Di cosa ci occupiamo:",
+      "activities": [
+        "Analisi e mitigazione del Rischio",
+        "Security Management",
+        "Travel Risk Management",
+        "Contro sorveglianza",
+        "Eventi Vip",
+        "Analisi e protezione Contro-terrorismo",
+        "Executive Protection",
+        "Protezione Diplomatica",
+        "Investigazioni",
+        "Bonifiche ambientali",
+        "Comunicazioni criptate"
+      ],
       "button": "Scopri di più"
     },
     "contact": {
