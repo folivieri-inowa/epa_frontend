@@ -31,11 +31,11 @@ export default function HomeJoinTeam() {
             // backgroundColor: alpha(theme.palette.company.main, 0.08),
           }}
         >
-          <Typography variant="h3" sx={{ mb: 3 }}>
+          <Typography variant="h3" sx={{ mb: 3, color: 'primary.contrastText', fontWeight: 700 }}>
             {t('home.joinTeam.title')}
           </Typography>
           
-          <Typography sx={{ fontSize: { xs: '1.1rem', md: '1.25rem' }, mb: 4, maxWidth: '600px', mx: 'auto' }}>
+          <Typography sx={{ fontSize: { xs: '0.9rem', md: '1.1rem' }, mb: 4, maxWidth: '600px', mx: 'auto', color: alpha(theme.palette.primary.contrastText, 0.8), lineHeight: 1.6 }}>
             {t('home.joinTeam.description')}
           </Typography>
           

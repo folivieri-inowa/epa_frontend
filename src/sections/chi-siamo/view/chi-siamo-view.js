@@ -18,6 +18,7 @@ import { paths } from 'src/routes/paths';
 import { useResponsive } from 'src/hooks/use-responsive';
 import { RouterLink } from 'src/routes/components';
 import { varFade, MotionViewport } from 'src/components/animate';
+import HtmlText from 'src/components/html-text';
 import Iconify from 'src/components/iconify';
 import Image from 'src/components/image';
 import MainLayout from 'src/layouts/main';
@@ -141,17 +142,17 @@ export default function ChiSiamoView() {
   const renderContent = (
     <Container component={MotionViewport} sx={{ py: { xs: 10, md: 15 } }}>
       <Grid container spacing={5} alignItems="center">
-        <Grid xs={12} md={7}>
+        <Grid xs={12} md={6}>
           <Stack spacing={4}>
             <m.div variants={varFade().inLeft}>
-              <Typography variant="h3" sx={{ mb: 2 }}>
+              <Typography variant="h3" sx={{ mb: 3, color: 'primary.contrastText', fontWeight: 700 }}>
                 {t('about.page.content.title')}
               </Typography>
             </m.div>
 
             <m.div variants={varFade().inLeft}>
               <Typography 
-                variant="h5"
+                variant="h6"
                 sx={{ 
                   color: 'company.main',
                   fontWeight: 500,
@@ -163,27 +164,26 @@ export default function ChiSiamoView() {
             </m.div>
 
             <m.div variants={varFade().inLeft}>
-              <Typography 
+              <HtmlText 
                 sx={{ 
-                  fontSize: { xs: '1.1rem', md: '1.25rem' },
-                  lineHeight: 1.8,
-                  whiteSpace: 'pre-line',
-                  color: theme.palette.text.primary
+                  fontSize: { xs: '0.9rem', md: '1.1rem' },
+                  lineHeight: 1.6,
+                  color: alpha(theme.palette.primary.contrastText, 0.8)
                 }}
               >
                 {t('about.page.content.description')}
-              </Typography>
+              </HtmlText>
             </m.div>
           </Stack>
         </Grid>
 
-        <Grid xs={12} md={5}>
+        <Grid xs={12} md={6}>
           <m.div variants={varFade().inRight}>
             <Image
               alt="Oracle Executive Protection"
               src="/assets/images/image.avif"
-              ratio="4/3"
-              sx={{ borderRadius: 2 }}
+              ratio="2/3"
+              sx={{ borderRadius: 2, height: { xs: 350, md: 500 } }}
             />
           </m.div>
         </Grid>
@@ -198,21 +198,20 @@ export default function ChiSiamoView() {
         <Grid container spacing={{ xs: 3, md: 5 }} alignItems="center">
           <Grid xs={12} md={6}>
             <m.div variants={varFade().inLeft}>
-              <Typography variant="h2" sx={{ mb: 3 }}>
+              <Typography variant="h3" sx={{ mb: 3, color: 'primary.contrastText', fontWeight: 700 }}>
                 {t('about.page.expertise.title')}
               </Typography>
 
-              <Typography
+              <HtmlText
                 sx={{
-                  color: theme.palette.text.primary,
+                  color: alpha(theme.palette.primary.contrastText, 0.8),
                   mb: 3,
-                  lineHeight: 1.8,
-                  fontSize: { xs: '1.1rem', md: '1.25rem' },
-                  whiteSpace: 'pre-line',
+                  lineHeight: 1.6,
+                  fontSize: { xs: '0.9rem', md: '1.1rem' },
                 }}
               >
                 {t('about.page.expertise.description')}
-              </Typography>
+              </HtmlText>
             </m.div>
           </Grid>
 
@@ -223,11 +222,13 @@ export default function ChiSiamoView() {
                 alt="Expertise in Security"
                 src="/assets/images/about2.jpg"
                 sx={{
-                  width: 1,
-                  height: { xs: 280, md: 360 },
+                  width: { xs: '90%', md: '85%' },
+                  height: { xs: 400, md: 520 },
                   objectFit: 'cover',
                   borderRadius: 2,
                   boxShadow: (theme) => theme.customShadows.z8,
+                  mx: 'auto',
+                  display: 'block',
                 }}
               />
             </m.div>
@@ -271,22 +272,21 @@ export default function ChiSiamoView() {
               </m.div>
 
               <m.div variants={varFade().inUp}>
-                <Typography variant="h3" sx={{ mb: 3 }}>
+                <Typography variant="h3" sx={{ mb: 3, color: 'primary.contrastText', fontWeight: 700 }}>
                   {t('about.page.technology.title')}
                 </Typography>
               </m.div>
 
               <m.div variants={varFade().inUp}>
-                <Typography 
+                <HtmlText 
                   sx={{ 
-                    fontSize: { xs: '1.1rem', md: '1.25rem' },
-                    lineHeight: 1.8,
-                    color: theme.palette.text.primary,
-                    whiteSpace: 'pre-line',
+                    fontSize: { xs: '0.9rem', md: '1.1rem' },
+                    lineHeight: 1.6,
+                    color: alpha(theme.palette.primary.contrastText, 0.8),
                   }}
                 >
                   {t('about.page.technology.description')}
-                </Typography>
+                </HtmlText>
               </m.div>
             </Stack>
           </Grid>
@@ -310,24 +310,23 @@ export default function ChiSiamoView() {
           </m.div>
 
           <m.div variants={varFade().inUp}>
-            <Typography variant="h3" sx={{ mb: 3, maxWidth: 600 }}>
+            <Typography variant="h3" sx={{ mb: 3, color: 'primary.contrastText', fontWeight: 700 }}>
               {t('about.page.team.title')}
             </Typography>
           </m.div>
 
           <m.div variants={varFade().inUp}>
-            <Typography 
+            <HtmlText 
               sx={{ 
-                fontSize: { xs: '1.1rem', md: '1.25rem' },
-                lineHeight: 1.8,
+                fontSize: { xs: '0.9rem', md: '1.1rem' },
+                lineHeight: 1.6,
                 maxWidth: 900,
                 mx: 'auto',
-                whiteSpace: 'pre-line',
-                color: theme.palette.text.primary
+                color: alpha(theme.palette.primary.contrastText, 0.8)
               }}
             >
               {t('about.page.team.description')}
-            </Typography>
+            </HtmlText>
           </m.div>
         </Stack>
       </Container>
@@ -358,7 +357,9 @@ export default function ChiSiamoView() {
           variant="h3" 
           sx={{ 
             textAlign: 'center',
-            mb: 3
+            mb: 3,
+            color: 'primary.contrastText',
+            fontWeight: 700
           }}
         >
           {t('about.page.standards.title')}
@@ -366,20 +367,19 @@ export default function ChiSiamoView() {
       </m.div>
 
       <m.div variants={varFade().inUp}>
-        <Typography 
+        <HtmlText 
           sx={{ 
-            fontSize: { xs: '1.1rem', md: '1.25rem' },
+            fontSize: { xs: '0.9rem', md: '1.1rem' },
             textAlign: 'center',
             maxWidth: '900px',
             mx: 'auto',
             mb: 6,
-            whiteSpace: 'pre-line',
-            lineHeight: 1.8,
-            color: theme.palette.text.primary
+            lineHeight: 1.6,
+            color: alpha(theme.palette.primary.contrastText, 0.8)
           }}
         >
           {t('about.page.standards.description')}
-        </Typography>
+        </HtmlText>
       </m.div>
     </Container>
     </Box>
@@ -398,11 +398,11 @@ export default function ChiSiamoView() {
               // backgroundColor: alpha(theme.palette.company.main, 0.08),
             }}
           >
-          <Typography variant="h3" sx={{ mb: 3 }}>
+          <Typography variant="h3" sx={{ mb: 3, color: 'primary.contrastText', fontWeight: 700 }}>
             {t('about.page.cta.title')}
           </Typography>
           
-          <Typography sx={{ fontSize: { xs: '1.1rem', md: '1.25rem' }, mb: 4, maxWidth: '600px', mx: 'auto', lineHeight: 1.8 }}>
+          <Typography sx={{ fontSize: { xs: '0.9rem', md: '1.1rem' }, mb: 4, maxWidth: '600px', mx: 'auto', lineHeight: 1.6, color: alpha(theme.palette.primary.contrastText, 0.8) }}>
             {t('about.page.cta.description')}
           </Typography>
           

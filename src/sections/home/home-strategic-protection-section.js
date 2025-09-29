@@ -13,6 +13,7 @@ import { paths } from 'src/routes/paths';
 import { RouterLink } from 'src/routes/components';
 
 import Iconify from 'src/components/iconify';
+import HtmlText from 'src/components/html-text';
 import { varFade, MotionViewport } from 'src/components/animate';
 
 // ----------------------------------------------------------------------
@@ -52,16 +53,15 @@ export default function HomeStrategicProtectionSection() {
               </m.div>
 
               <m.div variants={varFade().inUp}>
-                <Typography
+                <HtmlText
                   sx={{
                     fontSize: { xs: '0.9rem', md: '1.1rem' },
                     color: alpha(theme.palette.primary.contrastText, 0.8),
                     lineHeight: 1.6,
-                    whiteSpace: 'pre-line',
                   }}
                 >
                   {t('home.strategic_protection_section.description')}
-                </Typography>
+                </HtmlText>
               </m.div>
 
               <m.div variants={varFade().inUp}>
