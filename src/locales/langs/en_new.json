@@ -11,7 +11,8 @@
     "learn_more": "Learn more",
     "get_quote": "Get quote",
     "phone": "Phone",
-    "email"    "from_abroad": {
+    "email": "Email",
+    "from_abroad": {
       "title": "From Abroad to Italy",
       "items": [
         "We plan all routes",
@@ -464,11 +465,11 @@
     "standards": {
       "overline": "Standards of Excellence",
       "title": "Compliance and Quality",
-      "subtitle": "Each of our security operators is trained according to the highest international Operational and Academic standards to ensure a smooth experience, maintaining security that is always professional, functional, elegant and discreet.",
+      "subtitle": "Each of our security operators is trained according to the highest international Operational and Academic standards to ensure a smooth experience, maintaining security that is always professional, functional, elegant and discreet.<br/><br/>• <strong>ISO 31030:</strong> Guidelines for business travel risk management<br/>• <strong>ISO 27002:</strong> Information security<br/>• <strong>ISO 22301:</strong> Business continuity management",
       "items": [
         {
-          "title": "UNI ISO 31000, 31030, 27002, 22301",
-          "description": "Risk management according to international standards (ISO 31000), guidelines for business travel risk management (ISO 31030), information security (ISO 27002) and business continuity management (ISO 22301) for a scientific and comprehensive approach to security."
+          "title": "UNI ISO 31000",
+          "description": "Risk management according to international standards for a scientific approach to security."
         },
         {
           "title": "Advanced Training",
@@ -507,7 +508,7 @@
           "description": "Specialists in preventing and managing terrorist threats and critical situations."
         },
         {
-          "title": "Field Operators",
+          "title": "Security Officer",
           "description": "Highly trained personnel for direct interventions and discreet physical protection."
         }
       ]

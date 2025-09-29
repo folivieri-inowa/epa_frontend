@@ -455,11 +455,11 @@
     "standards": {
       "overline": "Standard di Eccellenza",
       "title": "Conformità e Qualità",
-      "subtitle": "Ogni nostro operatore della sicurezza è formato secondo i più alti standard internazionali Operativi e Accademici per garantire un'esperienza fluida, mantenendo una sicurezza sempre professionale, funzionale, elegante e discreta.",
+      "subtitle": "Ogni nostro operatore della sicurezza è formato secondo i più alti standard internazionali Operativi e Accademici per garantire un'esperienza fluida, mantenendo una sicurezza sempre professionale, funzionale, elegante e discreta.<br/><br/>• <strong>ISO 31030:</strong> Linee guida per la gestione del rischio di viaggio di lavoro<br/>• <strong>ISO 27002:</strong> Sicurezza delle informazioni<br/>• <strong>ISO 22301:</strong> Continuità operativa aziendale",
       "items": [
         {
-          "title": "UNI ISO 31000, 31030, 27002, 22301",
-          "description": "Gestione del rischio secondo standard internazionali (ISO 31000), linee guida per la gestione del rischio di viaggio di lavoro (ISO 31030), sicurezza delle informazioni (ISO 27002) e continuità operativa aziendale (ISO 22301) per un approccio scientifico e completo alla sicurezza."
+          "title": "UNI ISO 31000",
+          "description": "Gestione del rischio secondo standard internazionali per un approccio scientifico alla sicurezza."
         },
         {
           "title": "Formazione Avanzata",
@@ -498,7 +498,7 @@
           "description": "Specialisti nella prevenzione e gestione di minacce terroristiche e situazioni critiche."
         },
         {
-          "title": "Operatori sul Campo",
+          "title": "Security Officer",
           "description": "Personale altamente addestrato per interventi diretti e protezione fisica discreta."
         }
       ]

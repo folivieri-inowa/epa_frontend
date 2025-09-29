@@ -160,33 +160,38 @@ export default function LuxurySecurityView() {
               {t('luxurySecurity.introduction.overline')}
             </Typography>
             
-            <Typography 
-              variant="h2" 
-              sx={{ 
+            <Typography
+              variant="h2"
+              sx={{
+                fontSize: { xs: '1.8rem', sm: '2.2rem', md: '2.5rem' },
+                color: 'primary.contrastText',
+                lineHeight: 1.3,
+                fontWeight: 700,
+                fontFamily: (theme) => theme.typography.fontSecondaryFamily,
                 mb: 4,
-                fontSize: { xs: '1.8rem', sm: '2.2rem', md: '2.5rem' }
               }}
             >
               {t('luxurySecurity.introduction.title')}
             </Typography>
             
-            <Typography 
-              sx={{ 
-                fontSize: { xs: '1.2rem', md: '1.3rem' },
-                lineHeight: 1.7,
-                color: 'text.primary',
+            <Typography
+              sx={{
+                fontSize: { xs: '0.9rem', md: '1.1rem' },
+                color: alpha(theme.palette.primary.contrastText, 0.8),
+                lineHeight: 1.6,
+                fontWeight: 400,
                 mb: 4,
-                fontWeight: 500
               }}
             >
               {t('luxurySecurity.hero.subtitle')}
             </Typography>
             
-            <Typography 
-              sx={{ 
-                fontSize: { xs: '1.1rem', md: '1.25rem' },
-                lineHeight: 1.8,
-                color: 'text.primary'
+            <Typography
+              sx={{
+                fontSize: { xs: '0.9rem', md: '1.1rem' },
+                color: alpha(theme.palette.primary.contrastText, 0.8),
+                lineHeight: 1.6,
+                fontWeight: 400
               }}
             >
               {t('luxurySecurity.introduction.description')}
@@ -229,11 +234,16 @@ export default function LuxurySecurityView() {
             </m.div>
 
             <m.div variants={varFade().inRight}>
-              <Typography 
-                variant="h2" 
-                sx={{ 
+              <Typography
+                variant="h2"
+                sx={{
+                  fontSize: { xs: '1.8rem', sm: '2.2rem', md: '2.5rem' },
+                  color: 'primary.contrastText',
+                  lineHeight: 1.3,
+                  fontWeight: 700,
+                  fontFamily: (theme) => theme.typography.fontSecondaryFamily,
+                  textAlign: 'left',
                   mb: 3,
-                  fontSize: { xs: '1.8rem', sm: '2.2rem', md: '2.5rem' }
                 }}
               >
                 {t('luxurySecurity.riskAssessment.title')}
@@ -241,7 +251,14 @@ export default function LuxurySecurityView() {
             </m.div>
 
             <m.div variants={varFade().inRight}>
-              <Typography sx={{ fontSize: { xs: '1.1rem', md: '1.25rem' }, lineHeight: 1.8 }}>
+              <Typography
+                sx={{
+                  fontSize: { xs: '0.9rem', md: '1.1rem' },
+                  color: alpha(theme.palette.primary.contrastText, 0.8),
+                  lineHeight: 1.6,
+                  fontWeight: 400
+                }}
+              >
                 {t('luxurySecurity.riskAssessment.description')}
               </Typography>
             </m.div>
@@ -269,17 +286,28 @@ export default function LuxurySecurityView() {
               {t('luxurySecurity.securitySystems.overline')}
             </Typography>
 
-            <Typography 
-              variant="h2" 
-              sx={{ 
+            <Typography
+              variant="h2"
+              sx={{
+                fontSize: { xs: '1.8rem', sm: '2.2rem', md: '2.5rem' },
+                color: 'primary.contrastText',
+                lineHeight: 1.3,
+                fontWeight: 700,
+                fontFamily: (theme) => theme.typography.fontSecondaryFamily,
                 mb: 4,
-                fontSize: { xs: '1.8rem', sm: '2.2rem', md: '2.5rem' }
               }}
             >
               {t('luxurySecurity.securitySystems.title')}
             </Typography>
 
-            <Typography sx={{ fontSize: { xs: '1.1rem', md: '1.25rem' }, lineHeight: 1.8 }}>
+            <Typography
+              sx={{
+                fontSize: { xs: '0.9rem', md: '1.1rem' },
+                color: alpha(theme.palette.primary.contrastText, 0.8),
+                lineHeight: 1.6,
+                fontWeight: 400
+              }}
+            >
               {t('luxurySecurity.securitySystems.description')}
             </Typography>
           </Box>
@@ -305,17 +333,28 @@ export default function LuxurySecurityView() {
             {t('luxurySecurity.expertTeam.overline')}
           </Typography>
 
-          <Typography 
-            variant="h2" 
-            sx={{ 
+          <Typography
+            variant="h2"
+            sx={{
+              fontSize: { xs: '1.8rem', sm: '2.2rem', md: '2.5rem' },
+              color: 'primary.contrastText',
+              lineHeight: 1.3,
+              fontWeight: 700,
+              fontFamily: (theme) => theme.typography.fontSecondaryFamily,
               mb: 4,
-              fontSize: { xs: '1.8rem', sm: '2.2rem', md: '2.5rem' }
             }}
           >
             {t('luxurySecurity.expertTeam.title')}
           </Typography>
 
-          <Typography sx={{ fontSize: { xs: '1.1rem', md: '1.25rem' }, lineHeight: 1.8 }}>
+          <Typography
+            sx={{
+              fontSize: { xs: '0.9rem', md: '1.1rem' },
+              color: alpha(theme.palette.primary.contrastText, 0.8),
+              lineHeight: 1.6,
+              fontWeight: 400
+            }}
+          >
             {t('luxurySecurity.expertTeam.description')}
           </Typography>
         </Box>
@@ -341,11 +380,15 @@ export default function LuxurySecurityView() {
               {t('luxurySecurity.privateResidences.overline')}
             </Typography>
             
-            <Typography 
-              variant="h2" 
-              sx={{ 
+            <Typography
+              variant="h2"
+              sx={{
+                fontSize: { xs: '1.8rem', sm: '2.2rem', md: '2.5rem' },
+                color: 'primary.contrastText',
+                lineHeight: 1.3,
+                fontWeight: 700,
+                fontFamily: (theme) => theme.typography.fontSecondaryFamily,
                 mb: 4,
-                fontSize: { xs: '1.8rem', sm: '2.2rem', md: '2.5rem' }
               }}
             >
               {t('luxurySecurity.privateResidences.title')}
@@ -389,17 +432,29 @@ export default function LuxurySecurityView() {
             </m.div>
 
             <m.div variants={varFade().inLeft}>
-              <Typography 
-                variant="h2" 
-                sx={{ 
+              <Typography
+                variant="h2"
+                sx={{
+                  fontSize: { xs: '1.8rem', sm: '2.2rem', md: '2.5rem' },
+                  color: 'primary.contrastText',
+                  lineHeight: 1.3,
+                  fontWeight: 700,
+                  fontFamily: (theme) => theme.typography.fontSecondaryFamily,
+                  textAlign: 'left',
                   mb: 3,
-                  fontSize: { xs: '1.8rem', sm: '2.2rem', md: '2.5rem' }
                 }}
               >
                 {t('luxurySecurity.residenceAssessment.title')}
               </Typography>
             </m.div>            <m.div variants={varFade().inLeft}>
-              <Typography sx={{ fontSize: { xs: '1.1rem', md: '1.25rem' }, lineHeight: 1.8 }}>
+              <Typography
+                sx={{
+                  fontSize: { xs: '0.9rem', md: '1.1rem' },
+                  color: alpha(theme.palette.primary.contrastText, 0.8),
+                  lineHeight: 1.6,
+                  fontWeight: 400
+                }}
+              >
                 {t('luxurySecurity.residenceAssessment.description')}
               </Typography>
             </m.div>
@@ -438,17 +493,28 @@ export default function LuxurySecurityView() {
               {t('luxurySecurity.customSecurity.overline')}
             </Typography>
 
-            <Typography 
-              variant="h2" 
-              sx={{ 
+            <Typography
+              variant="h2"
+              sx={{
+                fontSize: { xs: '1.8rem', sm: '2.2rem', md: '2.5rem' },
+                color: 'primary.contrastText',
+                lineHeight: 1.3,
+                fontWeight: 700,
+                fontFamily: (theme) => theme.typography.fontSecondaryFamily,
                 mb: 4,
-                fontSize: { xs: '1.8rem', sm: '2.2rem', md: '2.5rem' }
               }}
             >
               {t('luxurySecurity.customSecurity.title')}
             </Typography>
 
-            <Typography sx={{ fontSize: { xs: '1.1rem', md: '1.25rem' }, lineHeight: 1.8 }}>
+            <Typography
+              sx={{
+                fontSize: { xs: '0.9rem', md: '1.1rem' },
+                color: alpha(theme.palette.primary.contrastText, 0.8),
+                lineHeight: 1.6,
+                fontWeight: 400
+              }}
+            >
               {t('luxurySecurity.customSecurity.description')}
             </Typography>
           </Box>
@@ -469,17 +535,28 @@ export default function LuxurySecurityView() {
             {t('luxurySecurity.familyTraining.overline')}
           </Typography>
 
-                    <Typography 
-            variant="h2" 
-            sx={{ 
+          <Typography
+            variant="h2"
+            sx={{
+              fontSize: { xs: '1.8rem', sm: '2.2rem', md: '2.5rem' },
+              color: 'primary.contrastText',
+              lineHeight: 1.3,
+              fontWeight: 700,
+              fontFamily: (theme) => theme.typography.fontSecondaryFamily,
               mb: 4,
-              fontSize: { xs: '1.8rem', sm: '2.2rem', md: '2.5rem' }
             }}
           >
             {t('luxurySecurity.familyTraining.title')}
           </Typography>
 
-          <HtmlText sx={{ fontSize: { xs: '1.1rem', md: '1.25rem' }, lineHeight: 1.8 }}>
+          <HtmlText
+            sx={{
+              fontSize: { xs: '0.9rem', md: '1.1rem' },
+              color: alpha(theme.palette.primary.contrastText, 0.8),
+              lineHeight: 1.6,
+              fontWeight: 400
+            }}
+          >
             {t('luxurySecurity.familyTraining.description')}
           </HtmlText>
         </Box>
@@ -500,18 +577,31 @@ export default function LuxurySecurityView() {
               // backgroundColor: alpha(theme.palette.company.main, 0.08),
             }}
           >
-            <Typography 
-              variant="h2" 
-              sx={{ 
-                mb: 3, 
+            <Typography
+              variant="h2"
+              sx={{
+                fontSize: { xs: '1.8rem', sm: '2.2rem', md: '2.5rem' },
                 color: 'primary.main',
-                fontSize: { xs: '1.8rem', sm: '2.2rem', md: '2.5rem' }
+                lineHeight: 1.3,
+                fontWeight: 700,
+                fontFamily: (theme) => theme.typography.fontSecondaryFamily,
+                mb: 3,
               }}
             >
               {t('luxurySecurity.cta.title')}
             </Typography>
             
-            <Typography sx={{ fontSize: { xs: '1.1rem', md: '1.25rem' }, mb: 4, maxWidth: '600px', mx: 'auto' }}>
+            <Typography
+              sx={{
+                fontSize: { xs: '0.9rem', md: '1.1rem' },
+                color: alpha(theme.palette.primary.contrastText, 0.8),
+                lineHeight: 1.6,
+                fontWeight: 400,
+                mb: 4,
+                maxWidth: '600px',
+                mx: 'auto'
+              }}
+            >
               {t('luxurySecurity.cta.description')}
             </Typography>
             

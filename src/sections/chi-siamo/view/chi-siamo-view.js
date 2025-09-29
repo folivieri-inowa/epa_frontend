@@ -300,36 +300,49 @@ export default function ChiSiamoView() {
   const renderTeam = (
     <Box sx={{ py: { xs: 10, md: 15 }, bgcolor: 'background.neutral' }}>
       <Container component={MotionViewport}>
-        <Stack spacing={4} alignItems="center" sx={{ textAlign: 'center', mb: 6 }}>
-          <m.div variants={varFade().inUp}>
-            <Typography
-              variant="overline"
-              sx={{ color: 'company.main', fontWeight: 'fontWeightBold' }}
-            >
-              {t('about.page.team.overline')}
-            </Typography>
-          </m.div>
+        <Grid container spacing={5} alignItems="center">
+          <Grid xs={12} md={6}>
+            <Stack spacing={4}>
+              <m.div variants={varFade().inLeft}>
+                <Typography
+                  variant="overline"
+                  sx={{ color: 'company.main', fontWeight: 'fontWeightBold' }}
+                >
+                  {t('about.page.team.overline')}
+                </Typography>
+              </m.div>
 
-          <m.div variants={varFade().inUp}>
-            <Typography variant="h3" sx={{ mb: 3, color: 'primary.contrastText', fontWeight: 700 }}>
-              {t('about.page.team.title')}
-            </Typography>
-          </m.div>
+              <m.div variants={varFade().inLeft}>
+                <Typography variant="h3" sx={{ mb: 3, color: 'primary.contrastText', fontWeight: 700 }}>
+                  {t('about.page.team.title')}
+                </Typography>
+              </m.div>
 
-          <m.div variants={varFade().inUp}>
-            <HtmlText 
-              sx={{ 
-                fontSize: { xs: '0.9rem', md: '1.1rem' },
-                lineHeight: 1.6,
-                maxWidth: 900,
-                mx: 'auto',
-                color: alpha(theme.palette.primary.contrastText, 0.8)
-              }}
-            >
-              {t('about.page.team.description')}
-            </HtmlText>
-          </m.div>
-        </Stack>
+              <m.div variants={varFade().inLeft}>
+                <HtmlText 
+                  sx={{ 
+                    fontSize: { xs: '0.9rem', md: '1.1rem' },
+                    lineHeight: 1.6,
+                    color: alpha(theme.palette.primary.contrastText, 0.8)
+                  }}
+                >
+                  {t('about.page.team.description')}
+                </HtmlText>
+              </m.div>
+            </Stack>
+          </Grid>
+
+          <Grid xs={12} md={6}>
+            <m.div variants={varFade().inRight}>
+              <Image
+                alt="Oracle Team"
+                src="/assets/images/image1.jpeg"
+                ratio="4/3"
+                sx={{ borderRadius: 2 }}
+              />
+            </m.div>
+          </Grid>
+        </Grid>
       </Container>
     </Box>
   );
@@ -338,51 +351,60 @@ export default function ChiSiamoView() {
   const renderStandards = (
     <Box sx={{ py: { xs: 10, md: 15 } }}>
       <Container component={MotionViewport}>
-        <m.div variants={varFade().inUp}>
-        <Typography
-          variant="overline"
-          sx={{ 
-            color: 'company.main', 
-            fontWeight: 'fontWeightBold',
-            textAlign: 'center',
-            display: 'block',
-            mb: 2
-          }}
-        >
-          {t('about.page.standards.overline')}
-        </Typography>
-      </m.div>
+        <Grid container spacing={5} alignItems="center">
+          <Grid xs={12} md={6}>
+            <m.div variants={varFade().inLeft}>
+              <Image
+                alt="Standards Oracle"
+                src="/assets/images/image9.jpeg"
+                ratio="4/3"
+                sx={{ borderRadius: 2 }}
+              />
+            </m.div>
+          </Grid>
 
-      <m.div variants={varFade().inUp}>
-        <Typography 
-          variant="h3" 
-          sx={{ 
-            textAlign: 'center',
-            mb: 3,
-            color: 'primary.contrastText',
-            fontWeight: 700
-          }}
-        >
-          {t('about.page.standards.title')}
-        </Typography>
-      </m.div>
+          <Grid xs={12} md={6}>
+            <Stack spacing={4}>
+              <m.div variants={varFade().inRight}>
+                <Typography
+                  variant="overline"
+                  sx={{ 
+                    color: 'company.main', 
+                    fontWeight: 'fontWeightBold'
+                  }}
+                >
+                  {t('about.page.standards.overline')}
+                </Typography>
+              </m.div>
 
-      <m.div variants={varFade().inUp}>
-        <HtmlText 
-          sx={{ 
-            fontSize: { xs: '0.9rem', md: '1.1rem' },
-            textAlign: 'center',
-            maxWidth: '900px',
-            mx: 'auto',
-            mb: 6,
-            lineHeight: 1.6,
-            color: alpha(theme.palette.primary.contrastText, 0.8)
-          }}
-        >
-          {t('about.page.standards.description')}
-        </HtmlText>
-      </m.div>
-    </Container>
+              <m.div variants={varFade().inRight}>
+                <Typography 
+                  variant="h3" 
+                  sx={{ 
+                    mb: 3,
+                    color: 'primary.contrastText',
+                    fontWeight: 700
+                  }}
+                >
+                  {t('about.page.standards.title')}
+                </Typography>
+              </m.div>
+
+              <m.div variants={varFade().inRight}>
+                <HtmlText 
+                  sx={{ 
+                    fontSize: { xs: '0.9rem', md: '1.1rem' },
+                    lineHeight: 1.6,
+                    color: alpha(theme.palette.primary.contrastText, 0.8)
+                  }}
+                >
+                  {t('about.page.standards.description')}
+                </HtmlText>
+              </m.div>
+            </Stack>
+          </Grid>
+        </Grid>
+      </Container>
     </Box>
   );
 

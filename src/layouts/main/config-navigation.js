@@ -23,14 +23,14 @@ export const getNavConfig = (t) => [
     icon: <Iconify icon="mdi:airplane-takeoff" />,
   },
   {
-    title: t('navigation.strategic_protection'),
-    path: paths.protezione_strategica,
-    icon: <Iconify icon="mdi:shield-account" />,
-  },
-  {
     title: t('navigation.events'),
     path: paths.eventi,
     icon: <Iconify icon="mdi:ticket-confirmation" />,
+  },
+  {
+    title: t('navigation.strategic_protection'),
+    path: paths.protezione_strategica,
+    icon: <Iconify icon="mdi:shield-account" />,
   },
   {
     title: t('navigation.luxury_security'),

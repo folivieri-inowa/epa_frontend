@@ -64,13 +64,17 @@ export default function HomeAbout() {
         <Grid xs={12} md={6}>
           <Stack spacing={3} sx={{ height: '100%', justifyContent: 'center' }}>
             <m.div variants={varFade().inRight}>
-              <Typography variant="h3" sx={{ mb: 3 }}>
+              <Typography variant="h3" sx={{ mb: 3, color: 'primary.contrastText', fontWeight: 700 }}>
                 {t('home.aboutSection.title')}              
               </Typography>
             </m.div>
 
             <m.div variants={varFade().inRight}>
-              <HtmlText sx={{ fontSize: { xs: '0.9rem', md: '1.1rem' } }}>
+              <HtmlText sx={{ 
+                fontSize: { xs: '0.9rem', md: '1.1rem' },
+                color: alpha(theme.palette.primary.contrastText, 0.8),
+                lineHeight: 1.6
+              }}>
                 {t('home.aboutSection.description')}
               </HtmlText>
             </m.div>
@@ -96,7 +100,7 @@ export default function HomeAbout() {
                 '& li': {
                   fontSize: { xs: '0.9rem', md: '1rem' },
                   mb: 0.5,
-                  color: 'text.primary'
+                  color: alpha(theme.palette.primary.contrastText, 0.8)
                 }
               }}>
                 {t('home.aboutSection.activities', { returnObjects: true }).map((activity, index) => (

@@ -247,7 +247,7 @@ export default function EventiView() {
             <m.div variants={varFade().inRight}>
               <Image
                 alt="Expertise eventi"
-                src="/assets/images/events1.jpeg"
+                src="/assets/images/team2.jpeg"
                 ratio="4/3"
                 sx={{ borderRadius: 2 }}
               />
@@ -375,7 +375,7 @@ export default function EventiView() {
             <m.div variants={varFade().inLeft}>
               <Image
                 alt="VIP Protection"
-                src="/assets/images/events4.png"
+                src="/assets/images/team3.png"
                 ratio="4/3"
                 sx={{ borderRadius: 2 }}
               />
