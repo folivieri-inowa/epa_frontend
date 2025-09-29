@@ -409,11 +409,6 @@
           "title": "ISO 27005",
           "organization": "Standard per la gestione del rischio nella sicurezza delle informazioni",
           "description": "Fornisce un approccio strutturato per identificare, valutare e mitigare i rischi."
-        },
-        {
-          "title": "ISO 22301",
-          "organization": "Standard per la gestione della continuità operativa",
-          "description": "Definisce i requisiti per pianificare, implementare e mantenere un sistema di risposta a emergenze."
         }
       ]
     },

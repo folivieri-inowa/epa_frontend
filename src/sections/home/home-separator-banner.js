@@ -86,7 +86,7 @@ export default function HomeSeparatorBanner() {
                 maxWidth: 600,
                 mx: 'auto',
                 lineHeight: 1.6,
-                fontSize: { xs: '1.1rem', md: '1.5rem' },
+                fontSize: { xs: '0.9rem', md: '1.1rem' },
                 textShadow: '1px 1px 2px rgba(0,0,0,0.3)', // Ombra per maggiore contrasto
               }}
             >

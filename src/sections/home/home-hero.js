@@ -72,17 +72,17 @@ const StyledWrapper = styled('div')(({ theme }) => ({
 const StyledTextGradient = styled(m.h1)(({ theme }) => ({
   padding: 0,
   marginTop: 8,
-  lineHeight: 1.1,
+  lineHeight: 1.2,
   fontWeight: 900,
   marginBottom: 16,
-  letterSpacing: 6,
+  letterSpacing: 3,
   textAlign: 'left',
   backgroundSize: '400%',
-  fontSize: `${42 / 16}rem`,
+  fontSize: `${32 / 16}rem`,
   fontFamily: theme.typography.fontSecondaryFamily,
   [theme.breakpoints.up('md')]: {
-    fontSize: `${84 / 16}rem`,
-    letterSpacing: 8,
+    fontSize: `${64 / 16}rem`,
+    letterSpacing: 4,
   },
 }));
 
@@ -203,6 +203,9 @@ export default function HomeHero() {
             mb: 2,
             textAlign: 'left',
             textShadow: '2px 2px 4px rgba(0,0,0,0.5)',
+            fontFamily: (theme) => theme.typography.fontSecondaryFamily,
+            letterSpacing: 2,
+            fontWeight: 600,
           }}
         >
           {t('home.hero.title')}

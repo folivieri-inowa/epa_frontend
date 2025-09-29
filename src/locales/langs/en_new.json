@@ -409,11 +409,6 @@
           "title": "ISO 27005",
           "organization": "Standard for risk management in information security",
           "description": "Provides a structured approach to identify, assess and mitigate risks."
-        },
-        {
-          "title": "ISO 22301",
-          "organization": "Standard for operational continuity management",
-          "description": "Defines the requirements for planning, implementing and maintaining an emergency response system."
         }
       ]
     },

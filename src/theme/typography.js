@@ -1,4 +1,4 @@
-import { Oswald, Public_Sans } from 'next/font/google';
+import { Orbitron, Public_Sans } from 'next/font/google';
 
 // ----------------------------------------------------------------------
 
@@ -31,8 +31,8 @@ export const primaryFont = Public_Sans({
   fallback: ['Helvetica', 'Arial', 'sans-serif'],
 });
 
-export const secondaryFont = Oswald({
-  weight: ['400', '500', '600', '700'],
+export const secondaryFont = Orbitron({
+  weight: ['400', '500', '600', '700', '800', '900'],
   subsets: ['latin'],
   display: 'swap',
   fallback: ['Impact', 'Arial Black', 'sans-serif'],
@@ -51,22 +51,25 @@ export const typography = {
   fontWeightSemiBold: 600,
   fontWeightBold: 700,
   h1: {
+    fontFamily: secondaryFont.style.fontFamily,
     fontWeight: 800,
     lineHeight: 80 / 64,
-    fontSize: pxToRem(40),
-    ...responsiveFontSizes({ sm: 52, md: 58, lg: 64 }),
+    fontSize: pxToRem(36),
+    ...responsiveFontSizes({ sm: 46, md: 52, lg: 58 }),
   },
   h2: {
+    fontFamily: secondaryFont.style.fontFamily,
     fontWeight: 800,
     lineHeight: 64 / 48,
-    fontSize: pxToRem(32),
-    ...responsiveFontSizes({ sm: 40, md: 44, lg: 48 }),
+    fontSize: pxToRem(28),
+    ...responsiveFontSizes({ sm: 36, md: 40, lg: 44 }),
   },
   h3: {
+    fontFamily: secondaryFont.style.fontFamily,
     fontWeight: 700,
     lineHeight: 1.5,
-    fontSize: pxToRem(24),
-    ...responsiveFontSizes({ sm: 26, md: 30, lg: 32 }),
+    fontSize: pxToRem(22),
+    ...responsiveFontSizes({ sm: 24, md: 28, lg: 30 }),
   },
   h4: {
     fontWeight: 700,
@@ -89,20 +92,20 @@ export const typography = {
   subtitle1: {
     fontWeight: 600,
     lineHeight: 1.5,
-    fontSize: pxToRem(16),
+    fontSize: pxToRem(13),
   },
   subtitle2: {
     fontWeight: 600,
     lineHeight: 22 / 14,
-    fontSize: pxToRem(14),
+    fontSize: pxToRem(13),
   },
   body1: {
     lineHeight: 1.5,
-    fontSize: pxToRem(16),
+    fontSize: pxToRem(12),
   },
   body2: {
     lineHeight: 22 / 14,
-    fontSize: pxToRem(14),
+    fontSize: pxToRem(12),
   },
   caption: {
     lineHeight: 1.5,

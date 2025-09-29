@@ -112,10 +112,26 @@ export default function HomePillars() {
                   }}
                 >
                   <Stack spacing={1.5}>
-                    <Typography variant="h6">
+                    <Typography 
+                      variant="h6"
+                      sx={{
+                        fontSize: { xs: '1.1rem', md: '1.2rem' },
+                        fontWeight: 600,
+                        lineHeight: 1.3,
+                        color: 'common.white'
+                      }}
+                    >
                       {item.title}
                     </Typography>
-                    <Typography>{item.description}</Typography>
+                    <Typography 
+                      sx={{
+                        fontSize: { xs: '0.95rem', md: '1rem' },
+                        lineHeight: 1.5,
+                        color: 'common.white'
+                      }}
+                    >
+                      {item.description}
+                    </Typography>
                   </Stack>
                 </Card>
               </m.div>

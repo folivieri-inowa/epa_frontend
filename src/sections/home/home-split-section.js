@@ -54,7 +54,7 @@ export default function HomeSplitSection() {
               <m.div variants={varFade().inUp}>
                 <HtmlText
                   sx={{
-                    fontSize: { xs: '1.1rem', md: '1.5rem' },
+                    fontSize: { xs: '0.9rem', md: '1.1rem' },
                     color: alpha(theme.palette.primary.contrastText, 0.8),
                     lineHeight: 1.6,
                     whiteSpace: 'pre-line',

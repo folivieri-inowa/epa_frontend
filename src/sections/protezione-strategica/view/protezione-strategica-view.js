@@ -358,7 +358,7 @@ export default function ProtezioneStrategicaView() {
             ? t('strategicProtection.certifications.items', { returnObjects: true }) 
             : []
           ).map((certification, index) => (
-            <Grid key={certification.title} xs={12} sm={6} md={4} lg={3} sx={{ display: 'flex' }}>
+            <Grid key={certification.title} xs={12} sm={6} md={4} sx={{ display: 'flex' }}>
               <m.div variants={varFade().inUp} style={{ width: '100%', display: 'flex' }}>
                 <Card 
                   sx={{ 

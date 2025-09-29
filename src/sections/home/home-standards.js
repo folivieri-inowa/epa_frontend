@@ -54,7 +54,7 @@ export default function HomeStandards() {
         <m.div variants={varFade().inUp}>
           <Typography 
             sx={{ 
-              fontSize: { xs: '1rem', md: '1.1rem' },
+              fontSize: { xs: '0.9rem', md: '1rem' },
               textAlign: 'center',
               maxWidth: '900px',
               mx: 'auto',
@@ -72,7 +72,7 @@ export default function HomeStandards() {
             ? t('strategicProtection.certifications.items', { returnObjects: true }) 
             : []
           ).map((certification, index) => (
-            <Grid key={certification.title} xs={12} sm={6} md={4} lg={3} sx={{ display: 'flex' }}>
+            <Grid key={certification.title} xs={12} sm={6} md={4} sx={{ display: 'flex' }}>
               <m.div variants={varFade().inUp} style={{ width: '100%', display: 'flex' }}>
                 <Card 
                   sx={{ 
@@ -99,7 +99,7 @@ export default function HomeStandards() {
                         color: theme.palette.text.primary,
                         fontWeight: 'fontWeightBold',
                         mb: 1,
-                        fontSize: { xs: '1rem', md: '1.1rem' }
+                        fontSize: { xs: '0.9rem', md: '1rem' }
                       }}
                     >
                       {certification.title}
@@ -108,7 +108,7 @@ export default function HomeStandards() {
                       variant="body2" 
                       sx={{ 
                         color: 'company.main',
-                        fontSize: { xs: '0.8rem', md: '0.85rem' },
+                        fontSize: { xs: '0.9rem', md: '0.95rem' },
                         fontWeight: 500,
                         mb: 2
                       }}
@@ -119,7 +119,7 @@ export default function HomeStandards() {
                       variant="body2" 
                       sx={{ 
                         color: theme.palette.text.secondary,
-                        fontSize: { xs: '0.85rem', md: '0.9rem' },
+                        fontSize: { xs: '0.9rem', md: '0.95rem' },
                         lineHeight: 1.5,
                         flexGrow: 1
                       }}
