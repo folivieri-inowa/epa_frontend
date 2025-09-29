@@ -61,34 +61,32 @@ export default function TravelRiskManagementView() {
             px: { xs: 2, md: 0 },
           }}
         >
-          <Typography 
-            variant="h1" 
-            component="h1" 
-            sx={{ 
-              color: 'common.white', 
-              textTransform: 'uppercase', 
-              mb: 3,
-              fontSize: { xs: '2rem', sm: '2.5rem', md: '3rem', lg: '3.5rem' },
-              lineHeight: { xs: 1.2, md: 1.1 }
-            }}
-          >
-            {t('travel_risk.hero.title')}
-          </Typography>
-
-          <Typography
-            variant="h4"
-            sx={{
-              color: 'common.white',
-              fontWeight: theme.typography.fontWeightMedium,
-              fontSize: { xs: '1rem', sm: '1.1rem', md: '1.25rem' },
-              lineHeight: { xs: 1.4, md: 1.3 },
-              maxWidth: { xs: '100%', md: '80%' }
-            }}
-          >
-            {t('travel_risk.hero.subtitle')}
-          </Typography>
-
-          <Stack
+              <Typography
+                variant="h1"
+                sx={{
+                  fontSize: { xs: '2rem', sm: '2.5rem', md: '3rem', lg: '3.5rem' },
+                  fontWeight: 700,
+                  mb: 3,
+                  color: 'primary.contrastText',
+                  fontFamily: 'Orbitron, Arial, sans-serif',
+                }}
+              >
+                {t('travel_risk.hero.title')}
+              </Typography>
+              <Typography
+                variant="h6"
+                sx={{
+                  color: 'common.white',
+                  mb: 2,
+                  textAlign: 'left',
+                  textShadow: '2px 2px 4px rgba(0,0,0,0.5)',
+                  fontFamily: (theme) => theme.typography.fontSecondaryFamily,
+                  letterSpacing: 2,
+                  fontWeight: 600,
+                }}
+              >
+                {t('travel_risk.hero.subtitle')}
+              </Typography>          <Stack
             direction={{ xs: 'column', md: 'row' }}
             spacing={2}
             sx={{ mt: 5 }}
@@ -143,12 +141,15 @@ export default function TravelRiskManagementView() {
       <Grid container spacing={{ xs: 3, md: 5 }} alignItems="center">
         <Grid xs={12} md={6}>
           <m.div variants={varFade().inLeft}>
-            <Typography 
-              variant="h3" 
-              sx={{ 
-                mb: 3, 
-                color: theme.palette.primary.contrastText,
-                fontWeight: 700
+            <Typography
+              variant="h2"
+              sx={{
+                fontSize: { xs: '1.8rem', sm: '2.2rem', md: '2.5rem' },
+                color: 'primary.contrastText',
+                lineHeight: 1.3,
+                fontWeight: 700,
+                fontFamily: 'Orbitron, Arial, sans-serif',
+                mb: 3,
               }}
             >
               {t('travel_risk.overview.title')}
@@ -212,12 +213,15 @@ export default function TravelRiskManagementView() {
 
           <Grid xs={12} md={6} order={{ xs: 1, md: 2 }}>
             <m.div variants={varFade().inRight}>
-              <Typography 
-                variant="h3" 
-                sx={{ 
-                  mb: 3, 
-                  color: theme.palette.primary.contrastText,
-                  fontWeight: 700
+              <Typography
+                variant="h2"
+                sx={{
+                  fontSize: { xs: '1.8rem', sm: '2.2rem', md: '2.5rem' },
+                  color: 'primary.contrastText',
+                  lineHeight: 1.3,
+                  fontWeight: 700,
+                  fontFamily: 'Orbitron, Arial, sans-serif',
+                  mb: 3,
                 }}
               >
                 {t('travel_risk.expertise.title')}
@@ -246,12 +250,15 @@ export default function TravelRiskManagementView() {
       <Grid container spacing={{ xs: 3, md: 5 }} alignItems="center">
         <Grid xs={12} md={6}>
           <m.div variants={varFade().inLeft}>
-            <Typography 
-              variant="h3" 
-              sx={{ 
-                mb: 3, 
-                color: theme.palette.primary.contrastText,
-                fontWeight: 700
+            <Typography
+              variant="h2"
+              sx={{
+                fontSize: { xs: '1.8rem', sm: '2.2rem', md: '2.5rem' },
+                color: 'primary.contrastText',
+                lineHeight: 1.3,
+                fontWeight: 700,
+                fontFamily: 'Orbitron, Arial, sans-serif',
+                mb: 3,
               }}
             >
               {t('travel_risk.standards.title')}
@@ -294,13 +301,16 @@ export default function TravelRiskManagementView() {
   const renderSecurityBoard = (
     <Container component={MotionViewport} sx={{ py: { xs: 10, md: 15 } }}>
       <m.div variants={varFade().inUp}>
-        <Typography 
-          variant="h3" 
-          sx={{ 
-            textAlign: 'center', 
-            mb: 3, 
-            color: theme.palette.primary.contrastText,
-            fontWeight: 700
+        <Typography
+          variant="h2"
+          sx={{
+            fontSize: { xs: '1.8rem', sm: '2.2rem', md: '2.5rem' },
+            color: 'primary.contrastText',
+            lineHeight: 1.3,
+            fontWeight: 700,
+            fontFamily: 'Orbitron, Arial, sans-serif',
+            textAlign: 'center',
+            mb: 3,
           }}
         >
           Team Specializzato Oracle
@@ -349,11 +359,14 @@ export default function TravelRiskManagementView() {
                       mr: 2
                     }}
                   />
-                  <Typography 
-                    variant="h3" 
-                    sx={{ 
-                      color: theme.palette.primary.contrastText,
-                      fontWeight: 700
+                  <Typography
+                    variant="h4"
+                    sx={{
+                      fontSize: { xs: '1.1rem', md: '1.3rem' },
+                      color: 'primary.contrastText',
+                      lineHeight: 1.3,
+                      fontWeight: 700,
+                      fontFamily: 'Orbitron, Arial, sans-serif',
                     }}
                   >
                     {t('travel_risk.security_board.title')}
@@ -402,11 +415,14 @@ export default function TravelRiskManagementView() {
                       mr: 2
                     }}
                   />
-                  <Typography 
-                    variant="h3" 
-                    sx={{ 
-                      color: theme.palette.primary.contrastText,
-                      fontWeight: 700
+                  <Typography
+                    variant="h4"
+                    sx={{
+                      fontSize: { xs: '1.1rem', md: '1.3rem' },
+                      color: 'primary.contrastText',
+                      lineHeight: 1.3,
+                      fontWeight: 700,
+                      fontFamily: 'Orbitron, Arial, sans-serif',
                     }}
                   >
                     {t('travel_risk.travel_risk_officer.title')}
@@ -455,11 +471,14 @@ export default function TravelRiskManagementView() {
                       mr: 2
                     }}
                   />
-                  <Typography 
-                    variant="h3" 
-                    sx={{ 
-                      color: theme.palette.primary.contrastText,
-                      fontWeight: 700
+                  <Typography
+                    variant="h4"
+                    sx={{
+                      fontSize: { xs: '1.1rem', md: '1.3rem' },
+                      color: 'primary.contrastText',
+                      lineHeight: 1.3,
+                      fontWeight: 700,
+                      fontFamily: 'Orbitron, Arial, sans-serif',
                     }}
                   >
                     {t('travel_risk.logistics_coordinator.title')}
@@ -489,13 +508,16 @@ export default function TravelRiskManagementView() {
   const renderTravelDirections = (
     <Container component={MotionViewport} sx={{ py: { xs: 8, md: 12 } }}>
       <m.div variants={varFade().inUp}>
-        <Typography 
-          variant="h3" 
-          sx={{ 
-            textAlign: 'center', 
-            mb: 3, 
-            color: theme.palette.primary.contrastText,
-            fontWeight: 700
+        <Typography
+          variant="h2"
+          sx={{
+            fontSize: { xs: '1.8rem', sm: '2.2rem', md: '2.5rem' },
+            color: 'primary.contrastText',
+            lineHeight: 1.3,
+            fontWeight: 700,
+            fontFamily: 'Orbitron, Arial, sans-serif',
+            textAlign: 'center',
+            mb: 3,
           }}
         >
           {t('travel_risk.operations.title')}
@@ -685,11 +707,15 @@ export default function TravelRiskManagementView() {
           {t('travel_risk.cta.overline')}
         </Typography>
 
-        <Typography 
-          variant="h2" 
-          sx={{ 
+        <Typography
+          variant="h2"
+          sx={{
+            fontSize: { xs: '1.8rem', sm: '2.2rem', md: '2.5rem' },
+            color: 'primary.contrastText',
+            lineHeight: 1.3,
+            fontWeight: 700,
+            fontFamily: 'Orbitron, Arial, sans-serif',
             mb: 3,
-            fontSize: { xs: '1.8rem', sm: '2.2rem', md: '2.5rem' }
           }}
         >
           {t('travel_risk.cta.title')}

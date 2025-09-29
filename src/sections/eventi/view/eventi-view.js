@@ -62,28 +62,28 @@ export default function EventiView() {
             px: { xs: 2, md: 0 },
           }}
         >
-          <Typography 
-            variant="h1" 
-            component="h1" 
-            sx={{ 
-              color: 'common.white', 
-              textTransform: 'uppercase', 
-              mb: 3,
+          <Typography
+            variant="h1"
+            sx={{
               fontSize: { xs: '2rem', sm: '2.5rem', md: '3rem', lg: '3.5rem' },
-              lineHeight: { xs: 1.2, md: 1.1 }
+              fontWeight: 700,
+              mb: 3,
+              color: 'primary.contrastText',
+              fontFamily: (theme) => theme.typography.fontSecondaryFamily,
             }}
           >
             {t('events.hero.title')}
           </Typography>
-
           <Typography
-            variant="h4"
+            variant="h6"
             sx={{
               color: 'common.white',
-              fontWeight: theme.typography.fontWeightMedium,
-              fontSize: { xs: '1rem', sm: '1.1rem', md: '1.25rem' },
-              lineHeight: { xs: 1.4, md: 1.3 },
-              maxWidth: { xs: '100%', md: '80%' }
+              mb: 2,
+              textAlign: 'left',
+              textShadow: '2px 2px 4px rgba(0,0,0,0.5)',
+              fontFamily: (theme) => theme.typography.fontSecondaryFamily,
+              letterSpacing: 2,
+              fontWeight: 600,
             }}
           >
             {t('events.hero.subtitle')}
@@ -165,18 +165,29 @@ export default function EventiView() {
             </m.div>
 
             <m.div variants={varFade().inRight}>
-              <Typography 
-                variant="h2" 
-                sx={{ 
-                  mb: 3,
+              <Typography
+                variant="h2"
+                sx={{
+                  fontSize: { xs: '1.8rem', sm: '2.2rem', md: '2.5rem' },
+                  color: 'primary.contrastText',
+                  lineHeight: 1.3,
                   fontWeight: 700,
-                  fontSize: { xs: '1.8rem', sm: '2.2rem', md: '2.5rem' }
+                  fontFamily: (theme) => theme.typography.fontSecondaryFamily,
+                  textAlign: 'left',
+                  mb: 3,
                 }}
               >
                 {t('events.overview.title')}
               </Typography>
             </m.div>            <m.div variants={varFade().inRight}>
-              <HtmlText sx={{ fontSize: { xs: '1.1rem', md: '1.5rem' } }}>
+              <HtmlText
+                sx={{
+                  fontSize: { xs: '0.9rem', md: '1.1rem' },
+                  color: alpha(theme.palette.primary.contrastText, 0.8),
+                  lineHeight: 1.6,
+                  fontWeight: 400
+                }}
+              >
                 {t('events.overview.description')}
               </HtmlText>
             </m.div>
@@ -203,18 +214,29 @@ export default function EventiView() {
               </m.div>
 
               <m.div variants={varFade().inLeft}>
-                <Typography 
-                  variant="h2" 
-                  sx={{ 
-                    mb: 3,
+                <Typography
+                  variant="h2"
+                  sx={{
+                    fontSize: { xs: '1.8rem', sm: '2.2rem', md: '2.5rem' },
+                    color: 'primary.contrastText',
+                    lineHeight: 1.3,
                     fontWeight: 700,
-                    fontSize: { xs: '1.8rem', sm: '2.2rem', md: '2.5rem' }
+                    fontFamily: (theme) => theme.typography.fontSecondaryFamily,
+                    textAlign: 'left',
+                    mb: 3,
                   }}
                 >
                   {t('events.expertise.title')}
                 </Typography>
               </m.div>              <m.div variants={varFade().inLeft}>
-                <HtmlText sx={{ fontSize: { xs: '1.1rem', md: '1.5rem' } }}>
+                <HtmlText
+                  sx={{
+                    fontSize: { xs: '0.9rem', md: '1.1rem' },
+                    color: alpha(theme.palette.primary.contrastText, 0.8),
+                    lineHeight: 1.6,
+                    fontWeight: 400
+                  }}
+                >
                   {t('events.expertise.description')}
                 </HtmlText>
               </m.div>
@@ -255,13 +277,16 @@ export default function EventiView() {
       </m.div>
 
       <m.div variants={varFade().inUp}>
-        <Typography 
-          variant="h2" 
-          sx={{ 
+        <Typography
+          variant="h2"
+          sx={{
+            fontSize: { xs: '1.8rem', sm: '2.2rem', md: '2.5rem' },
+            color: 'primary.contrastText',
+            lineHeight: 1.3,
+            fontWeight: 700,
+            fontFamily: (theme) => theme.typography.fontSecondaryFamily,
             textAlign: 'center',
             mb: 3,
-            fontWeight: 700,
-            fontSize: { xs: '1.8rem', sm: '2.2rem', md: '2.5rem' }
           }}
         >
           {t('events.standards.title')}
@@ -269,9 +294,12 @@ export default function EventiView() {
       </m.div>
 
       <m.div variants={varFade().inUp}>
-        <Typography 
-          sx={{ 
-            fontSize: { xs: '1.1rem', md: '1.5rem' },
+        <Typography
+          sx={{
+            fontSize: { xs: '0.9rem', md: '1.1rem' },
+            color: alpha(theme.palette.primary.contrastText, 0.8),
+            lineHeight: 1.6,
+            fontWeight: 400,
             textAlign: 'center',
             maxWidth: '800px',
             mx: 'auto',
@@ -304,13 +332,24 @@ export default function EventiView() {
                 }}
               >
                 <CardContent sx={{ flexGrow: 1, display: 'flex', flexDirection: 'column', p: 0 }}>
-                  <Typography variant="h6" sx={{ mb: 2, minHeight: 32 }}>
+                  <Typography 
+                    variant="h6"
+                    sx={{
+                      fontSize: { xs: '1.1rem', md: '1.2rem' },
+                      fontWeight: 600,
+                      lineHeight: 1.3,
+                      color: 'company.main',
+                      mb: 2,
+                      minHeight: 32
+                    }}
+                  >
                     {standard.title}
                   </Typography>
                   <Typography 
-                    variant="body2" 
-                    sx={{ 
-                      color: 'text.secondary', 
+                    sx={{
+                      fontSize: { xs: '0.95rem', md: '1rem' },
+                      lineHeight: 1.5,
+                      color: alpha(theme.palette.primary.contrastText, 0.8),
                       flexGrow: 1,
                       display: 'flex',
                       alignItems: 'flex-start'
@@ -355,12 +394,16 @@ export default function EventiView() {
               </m.div>
 
               <m.div variants={varFade().inRight}>
-                <Typography 
-                  variant="h2" 
-                  sx={{ 
-                    mb: 3,
+                <Typography
+                  variant="h2"
+                  sx={{
+                    fontSize: { xs: '1.8rem', sm: '2.2rem', md: '2.5rem' },
+                    color: 'primary.contrastText',
+                    lineHeight: 1.3,
                     fontWeight: 700,
-                    fontSize: { xs: '1.8rem', sm: '2.2rem', md: '2.5rem' }
+                    fontFamily: (theme) => theme.typography.fontSecondaryFamily,
+                    textAlign: 'left',
+                    mb: 3,
                   }}
                 >
                   {t('events.vip_protection.title')}
@@ -368,7 +411,14 @@ export default function EventiView() {
               </m.div>
 
               <m.div variants={varFade().inRight}>
-                <HtmlText sx={{ fontSize: { xs: '1.1rem', md: '1.5rem' } }}>
+                <HtmlText
+                  sx={{
+                    fontSize: { xs: '0.9rem', md: '1.1rem' },
+                    color: alpha(theme.palette.primary.contrastText, 0.8),
+                    lineHeight: 1.6,
+                    fontWeight: 400
+                  }}
+                >
                   {t('events.vip_protection.description')}
                 </HtmlText>
               </m.div>
@@ -398,13 +448,16 @@ export default function EventiView() {
       </m.div>
 
       <m.div variants={varFade().inUp}>
-        <Typography 
-          variant="h2" 
-          sx={{ 
+        <Typography
+          variant="h2"
+          sx={{
+            fontSize: { xs: '1.8rem', sm: '2.2rem', md: '2.5rem' },
+            color: 'primary.contrastText',
+            lineHeight: 1.3,
+            fontWeight: 700,
+            fontFamily: (theme) => theme.typography.fontSecondaryFamily,
             textAlign: 'center',
             mb: 3,
-            fontWeight: 700,
-            fontSize: { xs: '1.8rem', sm: '2.2rem', md: '2.5rem' }
           }}
         >
           {t('events.antiterrorism.title')}
@@ -412,9 +465,12 @@ export default function EventiView() {
       </m.div>
 
       <m.div variants={varFade().inUp}>
-        <Typography 
-          sx={{ 
-            fontSize: { xs: '1.1rem', md: '1.5rem' },
+        <Typography
+          sx={{
+            fontSize: { xs: '0.9rem', md: '1.1rem' },
+            color: alpha(theme.palette.primary.contrastText, 0.8),
+            lineHeight: 1.6,
+            fontWeight: 400,
             textAlign: 'center',
             maxWidth: '900px',
             mx: 'auto',
@@ -447,13 +503,24 @@ export default function EventiView() {
                 }}
               >
                 <CardContent sx={{ flexGrow: 1, display: 'flex', flexDirection: 'column', p: 0 }}>
-                  <Typography variant="h6" sx={{ mb: 1, color: 'company.main', minHeight: 32 }}>
+                  <Typography 
+                    variant="h6"
+                    sx={{
+                      fontSize: { xs: '1.1rem', md: '1.2rem' },
+                      fontWeight: 600,
+                      lineHeight: 1.3,
+                      color: 'company.main',
+                      mb: 1,
+                      minHeight: 32
+                    }}
+                  >
                     {ruolo.title}
                   </Typography>
                   <Typography 
-                    variant="body2" 
-                    sx={{ 
-                      color: 'text.secondary',
+                    sx={{
+                      fontSize: { xs: '0.95rem', md: '1rem' },
+                      lineHeight: 1.5,
+                      color: alpha(theme.palette.primary.contrastText, 0.8),
                       flexGrow: 1,
                       display: 'flex',
                       alignItems: 'flex-start'
@@ -475,13 +542,15 @@ export default function EventiView() {
     <Box sx={{ py: { xs: 8, md: 12 }, bgcolor: theme.palette.background.neutral }}>
       <Container component={MotionViewport}>
         <m.div variants={varFade().inUp}>
-          <Typography 
-            sx={{ 
-              fontSize: { xs: '1.1rem', md: '1.5rem' },
+          <Typography
+            sx={{
+              fontSize: { xs: '0.9rem', md: '1.1rem' },
+              color: alpha(theme.palette.primary.contrastText, 0.8),
+              lineHeight: 1.6,
+              fontWeight: 400,
               textAlign: 'center',
               mb: 4,
               fontStyle: 'italic',
-              color: 'common.white'
             }}
           >
             "{t('events.quote')}"
@@ -503,18 +572,31 @@ export default function EventiView() {
             // backgroundColor: alpha(theme.palette.company.main, 0.08),
           }}
         >
-          <Typography 
-            variant="h2" 
-            sx={{ 
-              mb: 3,
+          <Typography
+            variant="h2"
+            sx={{
+              fontSize: { xs: '1.8rem', sm: '2.2rem', md: '2.5rem' },
+              color: 'primary.contrastText',
+              lineHeight: 1.3,
               fontWeight: 700,
-              fontSize: { xs: '1.8rem', sm: '2.2rem', md: '2.5rem' }
+              fontFamily: (theme) => theme.typography.fontSecondaryFamily,
+              mb: 3,
             }}
           >
             {t('events.cta.title')}
           </Typography>
           
-          <Typography sx={{ fontSize: { xs: '1.1rem', md: '1.5rem' }, mb: 4, maxWidth: '600px', mx: 'auto' }}>
+          <Typography
+            sx={{
+              fontSize: { xs: '0.9rem', md: '1.1rem' },
+              color: alpha(theme.palette.primary.contrastText, 0.8),
+              lineHeight: 1.6,
+              fontWeight: 400,
+              mb: 4,
+              maxWidth: '600px',
+              mx: 'auto'
+            }}
+          >
             {t('events.cta.subtitle')}
           </Typography>
           

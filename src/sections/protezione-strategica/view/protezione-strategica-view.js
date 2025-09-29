@@ -24,6 +24,7 @@ import { RouterLink } from 'src/routes/components';
 import { varFade, MotionViewport } from 'src/components/animate';
 import Iconify from 'src/components/iconify';
 import Image from 'src/components/image';
+import HtmlText from 'src/components/html-text';
 
 // ----------------------------------------------------------------------
 
@@ -71,27 +72,25 @@ export default function ProtezioneStrategicaView() {
               color: 'common.white', 
               textTransform: 'uppercase', 
               mb: 3,
-              fontWeight: 800,
-              fontSize: { xs: '1.8rem', sm: '2.2rem', md: '2.8rem', lg: '3.2rem' },
-              lineHeight: { xs: 1.2, md: 1.1 },
-              textShadow: '2px 2px 4px rgba(0,0,0,0.5)'
+              fontSize: { xs: '2rem', sm: '2.5rem', md: '3rem', lg: '3.5rem' },
+              lineHeight: { xs: 1.2, md: 1.1 }
             }}
           >
             {t('strategicProtection.hero.title')}
           </Typography>
-
           <Typography
-            variant="h4"
+            variant="h6"
             sx={{
               color: 'common.white',
-              fontWeight: theme.typography.fontWeightMedium,
-              fontSize: { xs: '1.1rem', sm: '1.2rem', md: '1.4rem' },
-              lineHeight: { xs: 1.4, md: 1.3 },
-              maxWidth: { xs: '100%', md: '70%' },
-              textShadow: '1px 1px 2px rgba(0,0,0,0.5)'
+              mb: 2,
+              textAlign: 'left',
+              textShadow: '2px 2px 4px rgba(0,0,0,0.5)',
+              fontFamily: (theme) => theme.typography.fontSecondaryFamily,
+              letterSpacing: 2,
+              fontWeight: 600,
             }}
           >
-            {t('strategicProtection.hero.shortSubtitle')}
+            {t('strategicProtection.hero.subtitle')}
           </Typography>
 
           <Stack
@@ -153,9 +152,9 @@ export default function ProtezioneStrategicaView() {
               <Typography 
                 variant="h3" 
                 sx={{ 
-                  mb: 2,
-                  fontWeight: 700,
-                  color: theme.palette.text.primary
+                  mb: 3,
+                  color: theme.palette.primary.contrastText,
+                  fontWeight: 700
                 }}
               >
                 {t('strategicProtection.content.mainTitle')}
@@ -163,45 +162,45 @@ export default function ProtezioneStrategicaView() {
             </m.div>
 
             <m.div variants={varFade().inLeft}>
-              <Typography 
+              <HtmlText 
                 sx={{ 
-                  fontSize: { xs: '1.1rem', md: '1.2rem' },
-                  lineHeight: 1.7,
-                  color: theme.palette.text.primary,
+                  fontSize: { xs: '0.9rem', md: '1.1rem' },
+                  lineHeight: 1.6,
+                  color: alpha(theme.palette.primary.contrastText, 0.8),
                   mb: 4,
-                  fontWeight: 500
+                  fontWeight: 400
                 }}
               >
                 {t('strategicProtection.hero.subtitle')}
-              </Typography>
+              </HtmlText>
             </m.div>
 
             <m.div variants={varFade().inLeft}>
-              <Typography 
+              <HtmlText 
                 sx={{ 
-                  fontSize: { xs: '1rem', md: '1.1rem' },
-                  lineHeight: 1.8,
-                  whiteSpace: 'pre-line',
-                  color: theme.palette.text.primary,
-                  mb: 3
+                  fontSize: { xs: '0.9rem', md: '1.1rem' },
+                  lineHeight: 1.6,
+                  color: alpha(theme.palette.primary.contrastText, 0.8),
+                  mb: 3,
+                  fontWeight: 400
                 }}
               >
                 {t('strategicProtection.content.description1')}
-              </Typography>
+              </HtmlText>
             </m.div>
 
             <m.div variants={varFade().inLeft}>
-              <Typography 
+              <HtmlText 
                 sx={{ 
-                  fontSize: { xs: '1rem', md: '1.1rem' },
-                  lineHeight: 1.8,
-                  whiteSpace: 'pre-line',
-                  color: theme.palette.text.primary,
-                  mb: 3
+                  fontSize: { xs: '0.9rem', md: '1.1rem' },
+                  lineHeight: 1.6,
+                  color: alpha(theme.palette.primary.contrastText, 0.8),
+                  mb: 3,
+                  fontWeight: 400
                 }}
               >
                 {t('strategicProtection.content.description2')}
-              </Typography>
+              </HtmlText>
             </m.div>
           </Stack>
         </Grid>
@@ -248,31 +247,31 @@ export default function ProtezioneStrategicaView() {
                 variant="h3" 
                 sx={{ 
                   mb: 3,
-                  fontWeight: 700,
-                  color: theme.palette.text.primary
+                  color: theme.palette.primary.contrastText,
+                  fontWeight: 700
                 }}
               >
                 {t('strategicProtection.overview.title')}
               </Typography>
 
-              <Typography
+              <HtmlText
                 sx={{
-                  color: theme.palette.text.primary,
+                  color: alpha(theme.palette.primary.contrastText, 0.8),
                   mb: 4,
-                  lineHeight: 1.8,
-                  fontSize: { xs: '1rem', md: '1.1rem' },
-                  whiteSpace: 'pre-line',
+                  lineHeight: 1.6,
+                  fontSize: { xs: '0.9rem', md: '1.1rem' },
+                  fontWeight: 400
                 }}
               >
                 {t('strategicProtection.overview.description')}
-              </Typography>
+              </HtmlText>
 
               {/* Services as bulleted list */}
               <Typography 
                 variant="h4" 
                 sx={{ 
                   mb: 2, 
-                  color: 'company.main',
+                  color: theme.palette.primary.contrastText,
                   fontWeight: 700
                 }}
               >
@@ -288,9 +287,9 @@ export default function ProtezioneStrategicaView() {
                       primary={service}
                       primaryTypographyProps={{
                         sx: { 
-                          fontSize: { xs: '1rem', md: '1.1rem' },
-                          fontWeight: 500,
-                          color: theme.palette.text.primary
+                          fontSize: { xs: '0.9rem', md: '1.1rem' },
+                          fontWeight: 400,
+                          color: alpha(theme.palette.primary.contrastText, 0.8)
                         }
                       }}
                     />
@@ -329,8 +328,8 @@ export default function ProtezioneStrategicaView() {
             sx={{ 
               textAlign: 'center',
               mb: 3,
-              fontWeight: 700,
-              color: theme.palette.text.primary
+              color: theme.palette.primary.contrastText,
+              fontWeight: 700
             }}
           >
             {t('strategicProtection.certifications.title')}
@@ -338,19 +337,20 @@ export default function ProtezioneStrategicaView() {
         </m.div>
 
         <m.div variants={varFade().inUp}>
-          <Typography 
+          <HtmlText 
             sx={{ 
-              fontSize: { xs: '1rem', md: '1.1rem' },
+              fontSize: { xs: '0.9rem', md: '1.1rem' },
               textAlign: 'center',
               maxWidth: '900px',
               mx: 'auto',
               mb: 6,
-              lineHeight: 1.8,
-              color: theme.palette.text.primary
+              lineHeight: 1.6,
+              color: alpha(theme.palette.primary.contrastText, 0.8),
+              fontWeight: 400
             }}
           >
             {t('strategicProtection.certifications.subtitle')}
-          </Typography>
+          </HtmlText>
         </m.div>
 
         <Grid container spacing={3} alignItems="stretch" sx={{ minHeight: { md: 250 } }}>
@@ -376,10 +376,10 @@ export default function ProtezioneStrategicaView() {
                     <Typography 
                       variant="h6" 
                       sx={{ 
-                        color: theme.palette.text.primary,
-                        fontWeight: 'fontWeightBold',
+                        color: theme.palette.primary.contrastText,
+                        fontWeight: 700,
                         mb: 1,
-                        fontSize: { xs: '1rem', md: '1.1rem' }
+                        fontSize: { xs: '0.9rem', md: '1.1rem' }
                       }}
                     >
                       {certification.title}
@@ -398,10 +398,11 @@ export default function ProtezioneStrategicaView() {
                     <Typography 
                       variant="body2" 
                       sx={{ 
-                        color: theme.palette.text.secondary,
-                        fontSize: { xs: '0.85rem', md: '0.9rem' },
-                        lineHeight: 1.5,
-                        flexGrow: 1
+                        color: alpha(theme.palette.primary.contrastText, 0.8),
+                        fontSize: { xs: '0.9rem', md: '1.1rem' },
+                        lineHeight: 1.6,
+                        flexGrow: 1,
+                        fontWeight: 400
                       }}
                     >
                       {certification.description}
@@ -433,25 +434,26 @@ export default function ProtezioneStrategicaView() {
             variant="h3" 
             sx={{ 
               mb: 3,
-              fontWeight: 700,
-              color: theme.palette.text.primary
+              color: theme.palette.primary.contrastText,
+              fontWeight: 700
             }}
           >
             {t('strategicProtection.cta.title')}
           </Typography>
           
-          <Typography 
+          <HtmlText 
             sx={{ 
-              fontSize: { xs: '1rem', md: '1.1rem' }, 
+              fontSize: { xs: '0.9rem', md: '1.1rem' }, 
               mb: 4, 
               maxWidth: '600px', 
               mx: 'auto', 
-              lineHeight: 1.8,
-              color: theme.palette.text.primary
+              lineHeight: 1.6,
+              color: alpha(theme.palette.primary.contrastText, 0.8),
+              fontWeight: 400
             }}
           >
             {t('strategicProtection.cta.description')}
-          </Typography>
+          </HtmlText>
           
           <Button
             size="large"

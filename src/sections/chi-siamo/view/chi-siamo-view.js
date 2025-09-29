@@ -75,15 +75,16 @@ export default function ChiSiamoView() {
           >
             {t('about.page.hero.title')}
           </Typography>
-
           <Typography
-            variant="h4"
+            variant="h6"
             sx={{
               color: 'common.white',
-              fontWeight: theme.typography.fontWeightMedium,
-              fontSize: { xs: '1rem', sm: '1.1rem', md: '1.25rem' },
-              lineHeight: { xs: 1.4, md: 1.3 },
-              maxWidth: { xs: '100%', md: '80%' }
+              mb: 2,
+              textAlign: 'left',
+              textShadow: '2px 2px 4px rgba(0,0,0,0.5)',
+              fontFamily: (theme) => theme.typography.fontSecondaryFamily,
+              letterSpacing: 2,
+              fontWeight: 600,
             }}
           >
             {t('about.page.hero.subtitle')}

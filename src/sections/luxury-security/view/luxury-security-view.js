@@ -65,31 +65,29 @@ export default function LuxurySecurityView() {
             px: { xs: 2, md: 0 },
           }}
         >
-          <Typography 
-            variant="h1" 
-            component="h1" 
-            sx={{ 
-              color: 'common.white', 
-              textTransform: 'uppercase', 
+          <Typography
+            variant="h1"
+            sx={{
+              fontSize: { xs: '2rem', sm: '2.5rem', md: '3rem', lg: '3.5rem' },
+              fontWeight: 700,
               mb: 3,
-              fontWeight: 800,
-              fontSize: { xs: '1.8rem', sm: '2.2rem', md: '2.8rem', lg: '3.2rem' },
-              lineHeight: { xs: 1.2, md: 1.1 },
-              textShadow: '2px 2px 4px rgba(0,0,0,0.5)'
+              color: 'primary.contrastText',
+              fontFamily: (theme) => theme.typography.fontSecondaryFamily,
             }}
           >
             {t('luxurySecurity.hero.title')}
           </Typography>
 
           <Typography
-            variant="h4"
+            variant="h6"
             sx={{
               color: 'common.white',
-              fontWeight: theme.typography.fontWeightMedium,
-              fontSize: { xs: '1.1rem', sm: '1.2rem', md: '1.4rem' },
-              lineHeight: { xs: 1.4, md: 1.3 },
-              maxWidth: { xs: '100%', md: '70%' },
-              textShadow: '1px 1px 2px rgba(0,0,0,0.5)'
+              mb: 2,
+              textAlign: 'left',
+              textShadow: '2px 2px 4px rgba(0,0,0,0.5)',
+              fontFamily: (theme) => theme.typography.fontSecondaryFamily,
+              letterSpacing: 2,
+              fontWeight: 600,
             }}
           >
             {t('luxurySecurity.hero.shortSubtitle')}

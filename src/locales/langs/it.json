@@ -343,17 +343,17 @@
       "items": [
         "Pianifichiamo tutti i tragitti",
         "Effettuiamo bonifiche fisiche e ambientali di hotel, meeting room, ristoranti e auto",
-        "Prendiamo i nostri clienti in aeroporto e gli garantiamo per tutta la durata del viaggio il miglior servizio di Travel Risk Management possibile in Italia con la massimo professionalità, esperienza e discrezione",
+        "Accogliamo i nostri clienti in aeroporto e gli garantiamo per tutta la durata del viaggio il miglior servizio di Travel Risk Management possibile in Italia con la massima professionalità, esperienza e discrezione",
         "Analizziamo i possibili scenari attraverso un profondo Risk Assessment e la gestione e mitigazione dei Rischi attraverso le 4 regole della nostra Agenzia: sicurezza Preventiva, Pro attiva, Predittiva e Multi strato per permetterti un viaggio in massima sicurezza",
-        "Vi aiutiamo nella pianificazione e preparazione del viaggio in ogni dettaglio attraverso il nostro personal specializzato"
+        "Vi aiutiamo nella pianificazione e preparazione del viaggio in ogni dettaglio attraverso il nostro personale specializzato"
       ]
     },
     "to_abroad": {
       "title": "Dall'Italia verso l'estero",
       "items": [
         "Per i tuoi viaggi di lavoro in ogni parte del mondo puoi contare sui nostri servizi",
-        "Prepariamo ogni dettaglio del tuo viaggio per la massima sicurezza attraverso i nostro team di analisti del rischio e anti terrorismo interfacciandoci se necessario con ambasciate, consolati e forze dell ordine locale",
-        "Il nostro team operativo può seguirvi durante tutto il viaggio con la collaborazione dei nostri partner internazionali locali",
+        "Prepariamo ogni dettaglio del tuo viaggio per la massima sicurezza attraverso il nostro team di analisti del rischio e anti terrorismo interfacciandoci, se necessario, con ambasciate, consolati e forze dell'ordine locale",
+        "Il nostro team operativo può seguirvi durante tutto il viaggio con la collaborazione dei nostri partner locali",
         "Rendiamo il tuo viaggio di lavoro o piacere in ogni scenario globale sicuro e meticoloso",
         "Operiamo in ogni continente, con esperienza in destinazioni ad alto rischio e contesti di lusso"
       ]
@@ -455,11 +455,11 @@
     "standards": {
       "overline": "Standard di Eccellenza",
       "title": "Conformità e Qualità",
-      "subtitle": "Ogni nostro operatore della sicurezza è formato su standard molto alti ed abituato a collaborare con i vostri team per garantire un'esperienza fluida, mantenendo la sicurezza elegante e discreta agli ospiti.",
+      "subtitle": "Ogni nostro operatore della sicurezza è formato secondo i più alti standard internazionali Operativi e Accademici per garantire un'esperienza fluida, mantenendo una sicurezza sempre professionale, funzionale, elegante e discreta.",
       "items": [
         {
-          "title": "UNI ISO 31000",
-          "description": "Gestione del rischio secondo standard internazionali per un approccio scientifico alla sicurezza."
+          "title": "UNI ISO 31000, 31030, 27002, 22301",
+          "description": "Gestione del rischio secondo standard internazionali (ISO 31000), linee guida per la gestione del rischio di viaggio di lavoro (ISO 31030), sicurezza delle informazioni (ISO 27002) e continuità operativa aziendale (ISO 22301) per un approccio scientifico e completo alla sicurezza."
         },
         {
           "title": "Formazione Avanzata",
@@ -478,7 +478,7 @@
     "vip_protection": {
       "overline": "Servizio Esclusivo",
       "title": "Protezione VIP d'Élite",
-      "description": "Possiamo assicurare una protezione d'elite per VIP, celebrità e ospiti di alto profilo del vostro evento, preservando l'atmosfera esclusiva dell'evento.\n\nProgettiamo soluzioni su misura per gala, summit aziendali, matrimoni esclusivi ed eventi di lusso."
+      "description": "Il Team di Oracle Executive Protection assicura una protezione d'elite per gli ospiti di alto profilo del vostro evento, preservando l'atmosfera esclusiva dell'evento.<br><br>Proteggiamo la vostra sicurezza fisica e reputazionale in ogni situazione.<br><br>Progettiamo soluzioni su misura per gala, summit aziendali, matrimoni esclusivi ed eventi di lusso."
     },
     "antiterrorism": {
       "overline": "Expertise Specializzata", 
