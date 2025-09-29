@@ -324,15 +324,19 @@
     },
     "security_board": {
       "title": "Security Board",
-      "description": "Composed of the Chief Security Manager, our Security Managers, Risk Analysts and our anti-terrorism analysts: the Security Board takes care 24/7 of monitoring every detail of the trip, anticipating every possible inconvenience, communicating with our field operators, tracking movements, monitoring Risk Map sites and Osint analyses in real time.\n\nAnalyzes and creates personalized protocols for your trip, the best routes and logistics management of the trip. We monitor in real time and use advanced technologies for tracking, secure communication and threat analysis during the trip."
+      "description": "Composed of the Chief Security Manager, risk analysts and anti-terrorism specialists, our Security Board monitors every detail of your trip 24/7. We use OSINT analysis, risk maps and advanced technologies to anticipate and manage every possible scenario."
     },
     "travel_risk_officer": {
-      "title": "Travel Risk Officer",
-      "description": "Our field TROs are professionals with the highest level background. An elite team with over 30 years of experience in anti-terrorism, VIP close protection and intelligence, led by 1st class professionals, experience in the most important international contexts who have also passed complex selections and specialization courses to be at your side.\n\nTROs with maximum discretion and professionalism will be alongside your work team or your family constantly ensuring that every detail of the trip is perfect in order to make your trip worry-free, from environmental and physical clearances of Hotels, Restaurants and Meeting rooms, to the execution of your every movement."
+      "title": "Travel Risk Officer (TRO)",
+      "description": "Our Travel Risk Officers are elite professionals with international experience in anti-terrorism, VIP close protection and intelligence.<br><br>With discretion and professionalism, they handle:<br><ul><li>Risk analysis and mitigation.</li><li>Environmental clearances of hotels, restaurants and meeting rooms.</li><li>Planning and management of secure movements.</li><li>Close protection for you or your team.</li></ul>"
     },
     "logistics_coordinator": {
       "title": "Logistics Coordinator",
-      "description": "Our LCs are our field personnel in charge of logistics planning. They take care of all relations with third parties: restaurants, hotels, meeting rooms, personnel of the places where you will go for work or vacation allowing the client to focus exclusively on the trip whether it is for work or pleasure."
+      "description": "Our logistics coordinators manage every aspect of your trip, from hotel and restaurant bookings to meeting logistics, allowing you to focus on your work or relaxation."
+    },
+    "operations": {
+      "title": "How We Operate",
+      "description": "we guarantee maximum security for business trips, vacations in Italy or transfers to high-risk destinations"
     },
     "from_abroad": {
       "title": "From Abroad to Italy",

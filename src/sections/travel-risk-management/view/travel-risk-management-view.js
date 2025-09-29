@@ -20,6 +20,7 @@ import { RouterLink } from 'src/routes/components';
 import { varFade, MotionViewport } from 'src/components/animate';
 import Iconify from 'src/components/iconify';
 import MainLayout from 'src/layouts/main';
+import HtmlText from 'src/components/html-text';
 
 // ----------------------------------------------------------------------
 
@@ -142,21 +143,28 @@ export default function TravelRiskManagementView() {
       <Grid container spacing={{ xs: 3, md: 5 }} alignItems="center">
         <Grid xs={12} md={6}>
           <m.div variants={varFade().inLeft}>
-            <Typography variant="h3" sx={{ mb: 3, color: 'common.white' }}>
+            <Typography 
+              variant="h3" 
+              sx={{ 
+                mb: 3, 
+                color: theme.palette.primary.contrastText,
+                fontWeight: 700
+              }}
+            >
               {t('travel_risk.overview.title')}
             </Typography>
 
-            <Typography
+            <HtmlText
               sx={{
-                fontSize: { xs: '1.1rem', md: '1.25rem' },
-                color: 'common.white',
+                fontSize: { xs: '0.9rem', md: '1.1rem' },
+                color: alpha(theme.palette.primary.contrastText, 0.8),
                 mb: 3,
-                lineHeight: 1.7,
-                whiteSpace: 'pre-line'
+                lineHeight: 1.6,
+                fontWeight: 400
               }}
             >
               {t('travel_risk.overview.description')}
-            </Typography>
+            </HtmlText>
           </m.div>
         </Grid>
 
@@ -204,20 +212,27 @@ export default function TravelRiskManagementView() {
 
           <Grid xs={12} md={6} order={{ xs: 1, md: 2 }}>
             <m.div variants={varFade().inRight}>
-              <Typography variant="h3" sx={{ mb: 3, color: 'common.white' }}>
+              <Typography 
+                variant="h3" 
+                sx={{ 
+                  mb: 3, 
+                  color: theme.palette.primary.contrastText,
+                  fontWeight: 700
+                }}
+              >
                 {t('travel_risk.expertise.title')}
               </Typography>
 
-              <Typography
+              <HtmlText
                 sx={{
-                  fontSize: { xs: '1.1rem', md: '1.25rem' },
-                  color: 'common.white',
-                  lineHeight: 1.7,
-                  whiteSpace: 'pre-line'
+                  fontSize: { xs: '0.9rem', md: '1.1rem' },
+                  color: alpha(theme.palette.primary.contrastText, 0.8),
+                  lineHeight: 1.6,
+                  fontWeight: 400
                 }}
               >
                 {t('travel_risk.expertise.description')}
-              </Typography>
+              </HtmlText>
             </m.div>
           </Grid>
         </Grid>
@@ -228,63 +243,91 @@ export default function TravelRiskManagementView() {
   // Standards section  
   const renderStandards = (
     <Container component={MotionViewport} sx={{ py: { xs: 10, md: 15 } }}>
-      <m.div variants={varFade().inUp}>
-        <Typography variant="h3" sx={{ textAlign: 'center', mb: 3, color: 'common.white' }}>
-          {t('travel_risk.standards.title')}
-        </Typography>
+      <Grid container spacing={{ xs: 3, md: 5 }} alignItems="center">
+        <Grid xs={12} md={6}>
+          <m.div variants={varFade().inLeft}>
+            <Typography 
+              variant="h3" 
+              sx={{ 
+                mb: 3, 
+                color: theme.palette.primary.contrastText,
+                fontWeight: 700
+              }}
+            >
+              {t('travel_risk.standards.title')}
+            </Typography>
 
-        <Typography
-          sx={{
-            mx: 'auto',
-            maxWidth: 900,
-            fontSize: { xs: '1.1rem', md: '1.25rem' },
-            color: 'common.white',
-            textAlign: 'center',
-            lineHeight: 1.7,
-            whiteSpace: 'pre-line'
-          }}
-        >
-          {t('travel_risk.standards.description')}
-        </Typography>
-      </m.div>
+            <HtmlText
+              sx={{
+                fontSize: { xs: '0.9rem', md: '1.1rem' },
+                color: alpha(theme.palette.primary.contrastText, 0.8),
+                lineHeight: 1.6,
+                fontWeight: 400
+              }}
+            >
+              {t('travel_risk.standards.description')}
+            </HtmlText>
+          </m.div>
+        </Grid>
+
+        <Grid xs={12} md={6}>
+          <m.div variants={varFade().inRight}>
+            <Box
+              component="img"
+              alt="Standard Internazionali"
+              src="/assets/images/glowing-europe-sunrise-space-illuminated-cities-roads-earth-day-hour-353108841.webp"
+              sx={{
+                width: 1,
+                height: { xs: 280, md: 360 },
+                objectFit: 'cover',
+                borderRadius: 2,
+                boxShadow: (theme) => theme.customShadows.z8,
+              }}
+            />
+          </m.div>
+        </Grid>
+      </Grid>
     </Container>
-  );
-
-  // Team Introduction section
-  const renderTeamIntro = (
-    <Box sx={{ py: { xs: 8, md: 12 }, bgcolor: 'background.neutral' }}>
-      <Container component={MotionViewport}>
-        <m.div variants={varFade().inUp}>
-          <Typography variant="h3" sx={{ textAlign: 'center', mb: 3, color: 'common.white' }}>
-            {t('travel_risk.team_intro.title')}
-          </Typography>
-
-          <Typography
-            sx={{
-              mx: 'auto',
-              maxWidth: 700,
-              color: 'common.white',
-              textAlign: 'center',
-              fontSize: { xs: '1.1rem', md: '1.25rem' },
-              lineHeight: 1.7
-            }}
-          >
-            {t('travel_risk.team_intro.description')}
-          </Typography>
-        </m.div>
-      </Container>
-    </Box>
   );
 
   // Security Board & Travel Risk Officer section
   const renderSecurityBoard = (
     <Container component={MotionViewport} sx={{ py: { xs: 10, md: 15 } }}>
-      <Grid container spacing={{ xs: 3, md: 5 }} alignItems="stretch" sx={{ minHeight: { md: 400 } }}>
-        <Grid xs={12} md={6} sx={{ display: 'flex' }}>
+      <m.div variants={varFade().inUp}>
+        <Typography 
+          variant="h3" 
+          sx={{ 
+            textAlign: 'center', 
+            mb: 3, 
+            color: theme.palette.primary.contrastText,
+            fontWeight: 700
+          }}
+        >
+          Team Specializzato Oracle
+        </Typography>
+
+        <HtmlText
+          sx={{
+            mx: 'auto',
+            maxWidth: 700,
+            color: alpha(theme.palette.primary.contrastText, 0.8),
+            textAlign: 'center',
+            fontSize: { xs: '0.9rem', md: '1.1rem' },
+            lineHeight: 1.6,
+            fontWeight: 400,
+            mb: 5
+          }}
+        >
+          Che sia un viaggio business o di vacanza: un Team specializzato di Oracle gestirà ogni dettaglio del tuo soggiorno.
+        </HtmlText>
+      </m.div>
+
+      <Grid container spacing={{ xs: 3, md: 4 }} alignItems="stretch" sx={{ minHeight: { md: 400 } }}>
+        <Grid xs={12} md={4} sx={{ display: 'flex' }}>
           <m.div variants={varFade().inLeft} style={{ width: '100%', display: 'flex' }}>
             <Card
               sx={{
-                p: { xs: 4, md: 6 },
+                p: { xs: 3, md: 4 },
                 bgcolor: 'background.paper',
                 border: '2px solid',
                 borderColor: 'primary.main',
@@ -306,32 +349,38 @@ export default function TravelRiskManagementView() {
                       mr: 2
                     }}
                   />
-                  <Typography variant="h3" sx={{ color: 'text.primary' }}>
+                  <Typography 
+                    variant="h3" 
+                    sx={{ 
+                      color: theme.palette.primary.contrastText,
+                      fontWeight: 700
+                    }}
+                  >
                     {t('travel_risk.security_board.title')}
                   </Typography>
                 </Box>
 
-                <Typography
+                <HtmlText
                   sx={{
-                    fontSize: { xs: '0.95rem', md: '1.1rem' },
-                    lineHeight: 1.7,
-                    whiteSpace: 'pre-line',
-                    color: 'common.white',
-                    flex: 1
+                    fontSize: { xs: '0.9rem', md: '1.1rem' },
+                    lineHeight: 1.6,
+                    color: alpha(theme.palette.primary.contrastText, 0.8),
+                    flex: 1,
+                    fontWeight: 400
                   }}
                 >
                   {t('travel_risk.security_board.description')}
-                </Typography>
+                </HtmlText>
               </CardContent>
             </Card>
           </m.div>
         </Grid>
 
-        <Grid xs={12} md={6} sx={{ display: 'flex' }}>
-          <m.div variants={varFade().inRight} style={{ width: '100%', display: 'flex' }}>
+        <Grid xs={12} md={4} sx={{ display: 'flex' }}>
+          <m.div variants={varFade().inUp} style={{ width: '100%', display: 'flex' }}>
             <Card
               sx={{
-                p: { xs: 4, md: 6 },
+                p: { xs: 3, md: 4 },
                 bgcolor: 'background.paper',
                 border: '2px solid',
                 borderColor: 'grey.300',
@@ -353,22 +402,81 @@ export default function TravelRiskManagementView() {
                       mr: 2
                     }}
                   />
-                  <Typography variant="h3" sx={{ color: 'text.primary' }}>
+                  <Typography 
+                    variant="h3" 
+                    sx={{ 
+                      color: theme.palette.primary.contrastText,
+                      fontWeight: 700
+                    }}
+                  >
                     {t('travel_risk.travel_risk_officer.title')}
                   </Typography>
                 </Box>
 
-                <Typography
+                <HtmlText
                   sx={{
-                    fontSize: { xs: '0.95rem', md: '1.1rem' },
-                    lineHeight: 1.7,
-                    whiteSpace: 'pre-line',
-                    color: 'common.white',
-                    flex: 1
+                    fontSize: { xs: '0.9rem', md: '1.1rem' },
+                    lineHeight: 1.6,
+                    color: alpha(theme.palette.primary.contrastText, 0.8),
+                    flex: 1,
+                    fontWeight: 400
                   }}
                 >
                   {t('travel_risk.travel_risk_officer.description')}
-                </Typography>
+                </HtmlText>
+              </CardContent>
+            </Card>
+          </m.div>
+        </Grid>
+
+        <Grid xs={12} md={4} sx={{ display: 'flex' }}>
+          <m.div variants={varFade().inRight} style={{ width: '100%', display: 'flex' }}>
+            <Card
+              sx={{
+                p: { xs: 3, md: 4 },
+                bgcolor: 'background.paper',
+                border: '2px solid',
+                borderColor: 'company.main',
+                boxShadow: (theme) => theme.customShadows.z12,
+                height: 1,
+                width: 1,
+                display: 'flex',
+                flexDirection: 'column',
+              }}
+            >
+              <CardContent sx={{ p: 0, height: 1, display: 'flex', flexDirection: 'column' }}>
+                <Box sx={{ display: 'flex', alignItems: 'center', mb: 3 }}>
+                  <Box
+                    sx={{
+                      width: 4,
+                      height: 40,
+                      bgcolor: 'company.main',
+                      borderRadius: 1,
+                      mr: 2
+                    }}
+                  />
+                  <Typography 
+                    variant="h3" 
+                    sx={{ 
+                      color: theme.palette.primary.contrastText,
+                      fontWeight: 700
+                    }}
+                  >
+                    {t('travel_risk.logistics_coordinator.title')}
+                  </Typography>
+                </Box>
+
+                <HtmlText
+                  sx={{
+                    fontSize: { xs: '0.9rem', md: '1.1rem' },
+                    lineHeight: 1.6,
+                    color: alpha(theme.palette.primary.contrastText, 0.8),
+                    flex: 1,
+                    fontWeight: 400
+                  }}
+                >
+                  {t('travel_risk.logistics_coordinator.description')}
+                </HtmlText>
               </CardContent>
             </Card>
           </m.div>
@@ -377,35 +485,38 @@ export default function TravelRiskManagementView() {
     </Container>
   );
 
-  // Logistics Coordinator section
-  const renderLogisticsCoordinator = (
-    <Box sx={{ py: { xs: 10, md: 15 }, bgcolor: 'background.neutral' }}>
-      <Container component={MotionViewport}>
-        <m.div variants={varFade().inUp}>
-          <Typography variant="h3" sx={{ textAlign: 'center', mb: 3, color: 'common.white' }}>
-            {t('travel_risk.logistics_coordinator.title')}
-          </Typography>
-
-          <Typography
-            sx={{
-              mx: 'auto',
-              maxWidth: 800,
-              fontSize: { xs: '1.1rem', md: '1.25rem' },
-              color: 'common.white',
-              textAlign: 'center',
-              lineHeight: 1.7
-            }}
-          >
-            {t('travel_risk.logistics_coordinator.description')}
-          </Typography>
-        </m.div>
-      </Container>
-    </Box>
-  );
-
   // Travel Directions section
   const renderTravelDirections = (
     <Container component={MotionViewport} sx={{ py: { xs: 8, md: 12 } }}>
+      <m.div variants={varFade().inUp}>
+        <Typography 
+          variant="h3" 
+          sx={{ 
+            textAlign: 'center', 
+            mb: 3, 
+            color: theme.palette.primary.contrastText,
+            fontWeight: 700
+          }}
+        >
+          {t('travel_risk.operations.title')}
+        </Typography>
+
+        <HtmlText
+          sx={{
+            mx: 'auto',
+            maxWidth: 700,
+            color: alpha(theme.palette.primary.contrastText, 0.8),
+            textAlign: 'center',
+            fontSize: { xs: '0.9rem', md: '1.1rem' },
+            lineHeight: 1.6,
+            fontWeight: 400,
+            mb: 5
+          }}
+        >
+          {t('travel_risk.operations.description')}
+        </HtmlText>
+      </m.div>
+
       <Grid container spacing={{ xs: 3, md: 4 }} alignItems="stretch" sx={{ minHeight: { md: 300 } }}>
         <Grid xs={12} md={6} sx={{ display: 'flex' }}>
           <m.div variants={varFade().inLeft} style={{ width: '100%', display: 'flex' }}>
@@ -436,9 +547,11 @@ export default function TravelRiskManagementView() {
                   <Typography 
                     variant="h5" 
                     sx={{ 
-                      color: 'text.primary',
-                      fontWeight: 400,
-                      fontSize: { xs: '1.1rem', md: '1.25rem' }
+                      color: theme.palette.primary.contrastText,
+                      fontWeight: 700,
+                      fontSize: { xs: '0.9rem', md: '1.1rem' },
+                      lineHeight: 1.6,
+                      textTransform: 'uppercase'
                     }}
                   >
                     {t('travel_risk.from_abroad.title')}
@@ -463,10 +576,10 @@ export default function TravelRiskManagementView() {
                       />
                       <Typography 
                         sx={{ 
-                          lineHeight: 1.4,
-                          color: 'common.white',
-                          fontSize: { xs: '0.8rem', md: '0.875rem' },
-                          fontWeight: 300
+                          lineHeight: 1.6,
+                          color: alpha(theme.palette.primary.contrastText, 0.8),
+                          fontSize: { xs: '0.9rem', md: '1.1rem' },
+                          fontWeight: 400
                         }}
                       >
                         {item}
@@ -508,9 +621,11 @@ export default function TravelRiskManagementView() {
                   <Typography 
                     variant="h5" 
                     sx={{ 
-                      color: 'text.primary',
-                      fontWeight: 400,
-                      fontSize: { xs: '1.1rem', md: '1.25rem' }
+                      color: theme.palette.primary.contrastText,
+                      fontWeight: 700,
+                      fontSize: { xs: '0.9rem', md: '1.1rem' },
+                      lineHeight: 1.6,
+                      textTransform: 'uppercase'
                     }}
                   >
                     {t('travel_risk.to_abroad.title')}
@@ -535,10 +650,10 @@ export default function TravelRiskManagementView() {
                       />
                       <Typography 
                         sx={{ 
-                          lineHeight: 1.4,
-                          color: 'common.white',
-                          fontSize: { xs: '0.8rem', md: '0.875rem' },
-                          fontWeight: 300
+                          lineHeight: 1.6,
+                          color: alpha(theme.palette.primary.contrastText, 0.8),
+                          fontSize: { xs: '0.9rem', md: '1.1rem' },
+                          fontWeight: 400
                         }}
                       >
                         {item}
@@ -584,9 +699,11 @@ export default function TravelRiskManagementView() {
           sx={{
             mx: 'auto',
             maxWidth: 640,
-            fontSize: { xs: '1.1rem', md: '1.25rem' },
-            color: 'common.white',
-            mb: 5
+            fontSize: { xs: '0.9rem', md: '1.1rem' },
+            color: alpha(theme.palette.primary.contrastText, 0.8),
+            mb: 5,
+            lineHeight: 1.6,
+            fontWeight: 400
           }}
         >
           {t('travel_risk.cta.description')}
@@ -622,9 +739,7 @@ export default function TravelRiskManagementView() {
       {renderOverview}
       {renderExpertise}
       {renderStandards}
-      {renderTeamIntro}
       {renderSecurityBoard}
-      {renderLogisticsCoordinator}
       {renderTravelDirections}
       {renderCTA}
     </MainLayout>

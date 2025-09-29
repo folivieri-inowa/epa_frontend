@@ -308,7 +308,7 @@
     },
     "overview": {
       "title": "Servizio d'Eccellenza Personalizzato",
-      "description": "Offriamo un servizio d'eccellenza, altamente personalizzato per garantire che ogni tuo viaggio: business o vacanza, ovunque nel mondo, sia sicuro, fluido e privo di preoccupazioni.\n\nIl nostro servizio di Travel Risk Management si basa su un processo strutturato e personalizzato. Valutiamo ogni aspetto del viaggio: destinazione, itinerario, profilo del cliente, utilizzando i più alti standard e protocolli internazionali."
+      "description": "Oracle EP in quanto leader globale nel Travel Risk Management garantisce che ogni tuo viaggio: d'affari o vacanza, da solo, con il tuo Team o la tua famiglia, ovunque nel mondo, sia sicuro, fluido e privo di preoccupazioni.<br><br>Il nostro servizio di Travel Risk Management si basa su un processo strutturato e personalizzato. Valutiamo ogni aspetto del viaggio utilizzando i più alti standard e protocolli internazionali e tutta la nostra esperienza per rendere ogni momento del tuo viaggio protetto e armonioso"
     },
     "expertise": {
       "title": "Esperienza Operativa d'Élite",
@@ -324,15 +324,19 @@
     },
     "security_board": {
       "title": "Security Board",
-      "description": "Composto dal Chief Security Manager, dai nostri Security Manager, Risk Analyst e dai nostri analisti anti terrorismo: il Security Board si occupa h24 di monitorare ogni dettaglio del viaggio, anticipare ogni possibile incoveniente, comunicare con i nostri operatori sul campo, Tracciare gli spostamenti, monitorare i Risk Map sites e le analisi Osint in tempo reale.\n\nAnalizza e crea i protocolli personalizzati per il tuo viaggio, i migliori percorsi e la gestione logistica del viaggio. Monitoriamo in tempo reale e Utilizziamo tecnologie avanzate per il tracciamento, la comunicazione sicura e l'analisi delle minacce durante il viaggio."
+      "description": "Composto dal Chief Security Manager, analisti del rischio e specialisti antiterrorismo, il nostro Security Board monitora ogni dettaglio del tuo viaggio 24/7. Utilizziamo analisi OSINT, mappe di rischio e tecnologie avanzate per anticipare e gestire ogni possibile scenario."
     },
     "travel_risk_officer": {
-      "title": "Travel Risk Officer",
-      "description": "I nostri TRO sul campo sono professionisti con un background di altissimo livello, Un team di élite con oltre 30 anni di esperienza in antiterrorismo, close protection vip e intelligence, guidato da professionisti di 1° classe, esperienza nei più importanti contesti internazionali che hanno inoltre superato complesse selezioni e corsi di specializzazione per essere al vostro fianco.\n\nI TRO con la massima discrezione e professionalità saranno al fianco del vostro team di lavoro o della vostra famiglia assicurandosi costantemente che ogni dettaglio del viaggio sia perfetto al fine di rendere il vostro viaggio senza pensieri, dalle Bonifiche ambientali e fisiche degli Hotel, Ristoranti e sale Meeting, alla esecuzione di ogni vostro spostamento."
+      "title": "Travel Risk Officer (TRO)",
+      "description": "I nostri Travel Risk Officer, sono professionisti d'élite con esperienza internazionale in antiterrorismo, close protection vip e intelligence.<br><br>Con discrezione e professionalità, si occupano di:<br><ul><li>Analisi e mitigazione dei Rischi.</li><li>Bonifiche ambientali di hotel, ristoranti e sale meeting.</li><li>Pianificazione e gestione di spostamenti sicuri.</li><li>Protezione ravvicinata per te o il tuo team.</li></ul>"
     },
     "logistics_coordinator": {
       "title": "Logistics Coordinator",
-      "description": "I nostri LC sono il nostro personale addetto sul campo alla pianificazione logistica. Si occupano di tutte le relazioni con terzi: ristoranti, hotel, sale meeting, personale dei luoghi dove andrete per lavoro o vacanza permettendo al cliente di concentrarsi esclusivamente sul viaggio che sia di lavoro o di piacere."
+      "description": "I nostri coordinatori logistici gestiscono ogni aspetto del tuo viaggio, dalle prenotazioni di hotel e ristoranti alla logistica di meeting, permettendoti di concentrarti sul tuo lavoro o relax."
+    },
+    "operations": {
+      "title": "Come operiamo",
+      "description": "garantiamo la massima sicurezza per viaggi d'affari, vacanze in Italia o trasferte in destinazioni ad alto rischio"
     },
     "from_abroad": {
       "title": "Dall'estero in Italia",
