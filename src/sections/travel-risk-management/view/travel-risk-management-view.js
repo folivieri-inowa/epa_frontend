@@ -45,7 +45,7 @@ export default function TravelRiskManagementView() {
           width: '100%',
           height: '100%',
           position: 'absolute',
-          backgroundColor: alpha(theme.palette.grey[900], 0.6),
+          backgroundColor: alpha('#1A2332', 0.7),
         },
       }}
     >
@@ -61,32 +61,35 @@ export default function TravelRiskManagementView() {
             px: { xs: 2, md: 0 },
           }}
         >
-              <Typography
-                variant="h1"
-                sx={{
-                  fontSize: { xs: '2rem', sm: '2.5rem', md: '3rem', lg: '3.5rem' },
-                  fontWeight: 700,
-                  mb: 3,
-                  color: 'primary.contrastText',
-                  fontFamily: 'Orbitron, Arial, sans-serif',
-                }}
-              >
-                {t('travel_risk.hero.title')}
-              </Typography>
-              <Typography
-                variant="h6"
-                sx={{
-                  color: 'common.white',
-                  mb: 2,
-                  textAlign: 'left',
-                  textShadow: '2px 2px 4px rgba(0,0,0,0.5)',
-                  fontFamily: (theme) => theme.typography.fontSecondaryFamily,
-                  letterSpacing: 2,
-                  fontWeight: 600,
-                }}
-              >
-                {t('travel_risk.hero.subtitle')}
-              </Typography>          <Stack
+          <Typography 
+            variant="h1" 
+            component="h1" 
+            sx={{ 
+              color: 'common.white', 
+              textTransform: 'uppercase', 
+              mb: 3,
+              fontSize: { xs: '2rem', sm: '2.5rem', md: '3rem', lg: '3.5rem' },
+              lineHeight: { xs: 1.2, md: 1.1 }
+            }}
+          >
+            {t('travel_risk.hero.title')}
+          </Typography>
+          <Typography
+            variant="h6"
+            sx={{
+              color: 'common.white',
+              mb: 2,
+              textAlign: 'left',
+              textShadow: '2px 2px 4px rgba(0,0,0,0.5)',
+              fontFamily: (theme) => theme.typography.fontSecondaryFamily,
+              letterSpacing: 2,
+              fontWeight: 600,
+            }}
+          >
+            {t('travel_risk.hero.subtitle')}
+          </Typography>
+
+          <Stack
             direction={{ xs: 'column', md: 'row' }}
             spacing={2}
             sx={{ mt: 5 }}
@@ -121,7 +124,7 @@ export default function TravelRiskManagementView() {
     <Box
       sx={{
         py: 2,
-        bgcolor: theme.palette.background.neutral,
+        bgcolor: '#161C24',
       }}
     >
       <Container>
@@ -137,19 +140,16 @@ export default function TravelRiskManagementView() {
 
   // Overview section
   const renderOverview = (
-    <Container component={MotionViewport} sx={{ py: { xs: 10, md: 15 } }}>
-      <Grid container spacing={{ xs: 3, md: 5 }} alignItems="center">
+    <Container component={MotionViewport} sx={{ py: { xs: 5, md: 8 } }}>
+      <Grid container spacing={4} alignItems="center">
         <Grid xs={12} md={6}>
           <m.div variants={varFade().inLeft}>
             <Typography
-              variant="h2"
+              variant="h4"
               sx={{
-                fontSize: { xs: '1.8rem', sm: '2.2rem', md: '2.5rem' },
                 color: 'primary.contrastText',
-                lineHeight: 1.3,
                 fontWeight: 700,
-                fontFamily: 'Orbitron, Arial, sans-serif',
-                mb: 3,
+                mb: 2,
               }}
             >
               {t('travel_risk.overview.title')}
@@ -157,11 +157,9 @@ export default function TravelRiskManagementView() {
 
             <HtmlText
               sx={{
-                fontSize: { xs: '0.9rem', md: '1.1rem' },
+                fontSize: { xs: '1rem', md: '1.1rem' },
                 color: alpha(theme.palette.primary.contrastText, 0.8),
-                mb: 3,
-                lineHeight: 1.6,
-                fontWeight: 400
+                lineHeight: 1.8,
               }}
             >
               {t('travel_risk.overview.description')}
@@ -177,7 +175,7 @@ export default function TravelRiskManagementView() {
               src="/assets/images/depositphotos_75876245-stock-illustration-world-map-with-shining-points.webp"
               sx={{
                 width: 1,
-                height: { xs: 280, md: 360 },
+                height: { xs: 250, md: 320 },
                 objectFit: 'cover',
                 borderRadius: 2,
                 boxShadow: (theme) => theme.customShadows.z8,
@@ -191,7 +189,7 @@ export default function TravelRiskManagementView() {
 
   // Expertise section
   const renderExpertise = (
-    <Box sx={{ py: { xs: 10, md: 15 }, bgcolor: 'background.neutral' }}>
+    <Box sx={{ py: { xs: 10, md: 15 } }}>
       <Container component={MotionViewport}>
         <Grid container spacing={{ xs: 3, md: 5 }} alignItems="center">
           <Grid xs={12} md={6} order={{ xs: 2, md: 1 }}>
@@ -246,19 +244,33 @@ export default function TravelRiskManagementView() {
 
   // Standards section  
   const renderStandards = (
-    <Container component={MotionViewport} sx={{ py: { xs: 10, md: 15 } }}>
-      <Grid container spacing={{ xs: 3, md: 5 }} alignItems="center">
+    <Container component={MotionViewport} sx={{ py: { xs: 5, md: 8 } }}>
+      <Grid container spacing={4} alignItems="center">
         <Grid xs={12} md={6}>
           <m.div variants={varFade().inLeft}>
-            <Typography
-              variant="h2"
+            <Box
+              component="img"
+              alt="Standard Internazionali"
+              src="/assets/images/glowing-europe-sunrise-space-illuminated-cities-roads-earth-day-hour-353108841.webp"
               sx={{
-                fontSize: { xs: '1.8rem', sm: '2.2rem', md: '2.5rem' },
+                width: 1,
+                height: { xs: 250, md: 320 },
+                objectFit: 'cover',
+                borderRadius: 2,
+                boxShadow: (theme) => theme.customShadows.z8,
+              }}
+            />
+          </m.div>
+        </Grid>
+
+        <Grid xs={12} md={6}>
+          <m.div variants={varFade().inRight}>
+            <Typography
+              variant="h4"
+              sx={{
                 color: 'primary.contrastText',
-                lineHeight: 1.3,
                 fontWeight: 700,
-                fontFamily: 'Orbitron, Arial, sans-serif',
-                mb: 3,
+                mb: 2,
               }}
             >
               {t('travel_risk.standards.title')}
@@ -266,31 +278,13 @@ export default function TravelRiskManagementView() {
 
             <HtmlText
               sx={{
-                fontSize: { xs: '0.9rem', md: '1.1rem' },
+                fontSize: { xs: '1rem', md: '1.1rem' },
                 color: alpha(theme.palette.primary.contrastText, 0.8),
-                lineHeight: 1.6,
-                fontWeight: 400
+                lineHeight: 1.8,
               }}
             >
               {t('travel_risk.standards.description')}
             </HtmlText>
-          </m.div>
-        </Grid>
-
-        <Grid xs={12} md={6}>
-          <m.div variants={varFade().inRight}>
-            <Box
-              component="img"
-              alt="Standard Internazionali"
-              src="/assets/images/glowing-europe-sunrise-space-illuminated-cities-roads-earth-day-hour-353108841.webp"
-              sx={{
-                width: 1,
-                height: { xs: 280, md: 360 },
-                objectFit: 'cover',
-                borderRadius: 2,
-                boxShadow: (theme) => theme.customShadows.z8,
-              }}
-            />
           </m.div>
         </Grid>
       </Grid>
@@ -299,199 +293,146 @@ export default function TravelRiskManagementView() {
 
   // Security Board & Travel Risk Officer section
   const renderSecurityBoard = (
-    <Container component={MotionViewport} sx={{ py: { xs: 10, md: 15 } }}>
+    <Container component={MotionViewport} sx={{ py: { xs: 5, md: 8 } }}>
+      {/* Team Specializzato Oracle - Titolo e Sottotitolo */}
       <m.div variants={varFade().inUp}>
         <Typography
-          variant="h2"
+          variant="h4"
           sx={{
-            fontSize: { xs: '1.8rem', sm: '2.2rem', md: '2.5rem' },
             color: 'primary.contrastText',
-            lineHeight: 1.3,
             fontWeight: 700,
-            fontFamily: 'Orbitron, Arial, sans-serif',
             textAlign: 'center',
-            mb: 3,
+            mb: 2,
           }}
         >
-          Team Specializzato Oracle
+          {t('travel_risk.team_intro.title')}
         </Typography>
 
-        <HtmlText
+        <Typography
           sx={{
-            mx: 'auto',
-            maxWidth: 700,
             color: alpha(theme.palette.primary.contrastText, 0.8),
             textAlign: 'center',
-            fontSize: { xs: '0.9rem', md: '1.1rem' },
-            lineHeight: 1.6,
-            fontWeight: 400,
-            mb: 5
+            fontSize: { xs: '1rem', md: '1.1rem' },
+            lineHeight: 1.8,
+            mb: 4,
+            maxWidth: 600,
+            mx: 'auto',
           }}
         >
-          Che sia un viaggio business o di vacanza: un Team specializzato di Oracle gestirà ogni dettaglio del tuo soggiorno.
-        </HtmlText>
+          {t('travel_risk.team_intro.description')}
+        </Typography>
       </m.div>
 
-      <Grid container spacing={{ xs: 3, md: 4 }} alignItems="stretch" sx={{ minHeight: { md: 400 } }}>
-        <Grid xs={12} md={4} sx={{ display: 'flex' }}>
-          <m.div variants={varFade().inLeft} style={{ width: '100%', display: 'flex' }}>
+      {/* 3 Card sulla stessa riga */}
+      <Grid container spacing={3}>
+        {/* Card 1 - Monitoriamo h24 */}
+        <Grid xs={12} md={4}>
+          <m.div variants={varFade().inLeft} style={{ height: '100%' }}>
             <Card
               sx={{
-                p: { xs: 3, md: 4 },
+                p: { xs: 3, md: 3 },
                 bgcolor: 'background.paper',
-                border: '2px solid',
+                border: '1px solid',
                 borderColor: 'primary.main',
-                boxShadow: (theme) => theme.customShadows.z12,
+                boxShadow: (theme) => theme.customShadows.z8,
                 height: 1,
-                width: 1,
-                display: 'flex',
-                flexDirection: 'column',
               }}
             >
-              <CardContent sx={{ p: 0, height: 1, display: 'flex', flexDirection: 'column' }}>
-                <Box sx={{ display: 'flex', alignItems: 'center', mb: 3 }}>
-                  <Box
-                    sx={{
-                      width: 4,
-                      height: 40,
-                      bgcolor: 'primary.main',
-                      borderRadius: 1,
-                      mr: 2
-                    }}
-                  />
-                  <Typography
-                    variant="h4"
-                    sx={{
-                      fontSize: { xs: '1.1rem', md: '1.3rem' },
-                      color: 'primary.contrastText',
-                      lineHeight: 1.3,
-                      fontWeight: 700,
-                      fontFamily: 'Orbitron, Arial, sans-serif',
-                    }}
-                  >
-                    {t('travel_risk.security_board.title')}
-                  </Typography>
-                </Box>
+              <CardContent sx={{ p: 0 }}>
+                <Typography
+                  variant="h6"
+                  sx={{
+                    color: 'primary.contrastText',
+                    fontWeight: 700,
+                    mb: 2,
+                  }}
+                >
+                  {t('travel_risk.monitoring.title')}
+                </Typography>
 
                 <HtmlText
                   sx={{
-                    fontSize: { xs: '0.9rem', md: '1.1rem' },
-                    lineHeight: 1.6,
+                    fontSize: { xs: '1rem', md: '1.1rem' },
                     color: alpha(theme.palette.primary.contrastText, 0.8),
-                    flex: 1,
-                    fontWeight: 400
+                    lineHeight: 1.8,
                   }}
                 >
-                  {t('travel_risk.security_board.description')}
+                  {t('travel_risk.monitoring.description')}
                 </HtmlText>
               </CardContent>
             </Card>
           </m.div>
         </Grid>
 
-        <Grid xs={12} md={4} sx={{ display: 'flex' }}>
-          <m.div variants={varFade().inUp} style={{ width: '100%', display: 'flex' }}>
+        {/* Card 2 - Travel Risk Manager */}
+        <Grid xs={12} md={4}>
+          <m.div variants={varFade().inUp} style={{ height: '100%' }}>
             <Card
               sx={{
-                p: { xs: 3, md: 4 },
+                p: { xs: 3, md: 3 },
                 bgcolor: 'background.paper',
-                border: '2px solid',
+                border: '1px solid',
                 borderColor: 'grey.300',
-                boxShadow: (theme) => theme.customShadows.z12,
+                boxShadow: (theme) => theme.customShadows.z8,
                 height: 1,
-                width: 1,
-                display: 'flex',
-                flexDirection: 'column',
               }}
             >
-              <CardContent sx={{ p: 0, height: 1, display: 'flex', flexDirection: 'column' }}>
-                <Box sx={{ display: 'flex', alignItems: 'center', mb: 3 }}>
-                  <Box
-                    sx={{
-                      width: 4,
-                      height: 40,
-                      bgcolor: 'grey.400',
-                      borderRadius: 1,
-                      mr: 2
-                    }}
-                  />
-                  <Typography
-                    variant="h4"
-                    sx={{
-                      fontSize: { xs: '1.1rem', md: '1.3rem' },
-                      color: 'primary.contrastText',
-                      lineHeight: 1.3,
-                      fontWeight: 700,
-                      fontFamily: 'Orbitron, Arial, sans-serif',
-                    }}
-                  >
-                    {t('travel_risk.travel_risk_officer.title')}
-                  </Typography>
-                </Box>
+              <CardContent sx={{ p: 0 }}>
+                <Typography
+                  variant="h6"
+                  sx={{
+                    color: 'primary.contrastText',
+                    fontWeight: 700,
+                    mb: 2,
+                  }}
+                >
+                  {t('travel_risk.travel_risk_manager.title')}
+                </Typography>
 
                 <HtmlText
                   sx={{
-                    fontSize: { xs: '0.9rem', md: '1.1rem' },
-                    lineHeight: 1.6,
+                    fontSize: { xs: '1rem', md: '1.1rem' },
                     color: alpha(theme.palette.primary.contrastText, 0.8),
-                    flex: 1,
-                    fontWeight: 400
+                    lineHeight: 1.8,
                   }}
                 >
-                  {t('travel_risk.travel_risk_officer.description')}
+                  {t('travel_risk.travel_risk_manager.description')}
                 </HtmlText>
               </CardContent>
             </Card>
           </m.div>
         </Grid>
 
-        <Grid xs={12} md={4} sx={{ display: 'flex' }}>
-          <m.div variants={varFade().inRight} style={{ width: '100%', display: 'flex' }}>
+        {/* Card 3 - Logistic Coordinator */}
+        <Grid xs={12} md={4}>
+          <m.div variants={varFade().inRight} style={{ height: '100%' }}>
             <Card
               sx={{
-                p: { xs: 3, md: 4 },
+                p: { xs: 3, md: 3 },
                 bgcolor: 'background.paper',
-                border: '2px solid',
+                border: '1px solid',
                 borderColor: 'company.main',
-                boxShadow: (theme) => theme.customShadows.z12,
+                boxShadow: (theme) => theme.customShadows.z8,
                 height: 1,
-                width: 1,
-                display: 'flex',
-                flexDirection: 'column',
               }}
             >
-              <CardContent sx={{ p: 0, height: 1, display: 'flex', flexDirection: 'column' }}>
-                <Box sx={{ display: 'flex', alignItems: 'center', mb: 3 }}>
-                  <Box
-                    sx={{
-                      width: 4,
-                      height: 40,
-                      bgcolor: 'company.main',
-                      borderRadius: 1,
-                      mr: 2
-                    }}
-                  />
-                  <Typography
-                    variant="h4"
-                    sx={{
-                      fontSize: { xs: '1.1rem', md: '1.3rem' },
-                      color: 'primary.contrastText',
-                      lineHeight: 1.3,
-                      fontWeight: 700,
-                      fontFamily: 'Orbitron, Arial, sans-serif',
-                    }}
-                  >
-                    {t('travel_risk.logistics_coordinator.title')}
-                  </Typography>
-                </Box>
+              <CardContent sx={{ p: 0 }}>
+                <Typography
+                  variant="h6"
+                  sx={{
+                    color: 'primary.contrastText',
+                    fontWeight: 700,
+                    mb: 2,
+                  }}
+                >
+                  {t('travel_risk.logistics_coordinator.title')}
+                </Typography>
 
                 <HtmlText
                   sx={{
-                    fontSize: { xs: '0.9rem', md: '1.1rem' },
-                    lineHeight: 1.6,
+                    fontSize: { xs: '1rem', md: '1.1rem' },
                     color: alpha(theme.palette.primary.contrastText, 0.8),
-                    flex: 1,
-                    fontWeight: 400
+                    lineHeight: 1.8,
                   }}
                 >
                   {t('travel_risk.logistics_coordinator.description')}
@@ -506,18 +447,15 @@ export default function TravelRiskManagementView() {
 
   // Travel Directions section
   const renderTravelDirections = (
-    <Container component={MotionViewport} sx={{ py: { xs: 8, md: 12 } }}>
+    <Container component={MotionViewport} sx={{ py: { xs: 5, md: 8 } }}>
       <m.div variants={varFade().inUp}>
         <Typography
-          variant="h2"
+          variant="h4"
           sx={{
-            fontSize: { xs: '1.8rem', sm: '2.2rem', md: '2.5rem' },
             color: 'primary.contrastText',
-            lineHeight: 1.3,
             fontWeight: 700,
-            fontFamily: 'Orbitron, Arial, sans-serif',
             textAlign: 'center',
-            mb: 3,
+            mb: 2,
           }}
         >
           {t('travel_risk.operations.title')}
@@ -529,160 +467,115 @@ export default function TravelRiskManagementView() {
             maxWidth: 700,
             color: alpha(theme.palette.primary.contrastText, 0.8),
             textAlign: 'center',
-            fontSize: { xs: '0.9rem', md: '1.1rem' },
-            lineHeight: 1.6,
-            fontWeight: 400,
-            mb: 5
+            fontSize: { xs: '1rem', md: '1.1rem' },
+            lineHeight: 1.8,
+            mb: 4
           }}
         >
           {t('travel_risk.operations.description')}
         </HtmlText>
       </m.div>
 
-      <Grid container spacing={{ xs: 3, md: 4 }} alignItems="stretch" sx={{ minHeight: { md: 300 } }}>
+      <Grid container spacing={{ xs: 3, md: 4 }} alignItems="stretch">
+        {/* Card 1 - Dall'estero in Italia */}
         <Grid xs={12} md={6} sx={{ display: 'flex' }}>
           <m.div variants={varFade().inLeft} style={{ width: '100%', display: 'flex' }}>
             <Card
               sx={{
-                p: { xs: 2, md: 2.5 },
+                p: { xs: 2.5, md: 3 },
                 bgcolor: 'background.paper',
                 border: '1px solid',
                 borderColor: 'primary.main',
                 boxShadow: (theme) => theme.customShadows.z8,
                 height: 1,
                 width: 1,
-                display: 'flex',
-                flexDirection: 'column',
               }}
             >
-              <CardContent sx={{ p: 0, height: 1, display: 'flex', flexDirection: 'column' }}>
-                <Box sx={{ display: 'flex', alignItems: 'center', mb: 2 }}>
-                  <Box
-                    sx={{
-                      width: 3,
-                      height: 24,
-                      bgcolor: 'primary.main',
-                      borderRadius: 0.5,
-                      mr: 1.5
-                    }}
-                  />
-                  <Typography 
-                    variant="h5" 
-                    sx={{ 
-                      color: theme.palette.primary.contrastText,
-                      fontWeight: 700,
-                      fontSize: { xs: '0.9rem', md: '1.1rem' },
-                      lineHeight: 1.6,
-                      textTransform: 'uppercase'
-                    }}
-                  >
-                    {t('travel_risk.from_abroad.title')}
-                  </Typography>
-                </Box>
+              <CardContent sx={{ p: 0 }}>
+                <Typography 
+                  variant="h6" 
+                  sx={{ 
+                    color: 'company.main',
+                    fontWeight: 700,
+                    mb: 1,
+                    textTransform: 'uppercase'
+                  }}
+                >
+                  {t('travel_risk.from_abroad.title')}
+                </Typography>
 
-                <Stack spacing={1.5} sx={{ flex: 1 }}>
-                  {(Array.isArray(t('travel_risk.from_abroad.items', { returnObjects: true })) 
-                    ? t('travel_risk.from_abroad.items', { returnObjects: true }) 
-                    : []
-                  ).map((item, index) => (
-                    <Box key={index} sx={{ display: 'flex', alignItems: 'flex-start' }}>
-                      <Iconify
-                        icon="carbon:checkmark-filled"
-                        sx={{ 
-                          color: 'primary.main',
-                          mt: 0.25,
-                          mr: 1.5,
-                          flexShrink: 0,
-                          fontSize: 14
-                        }}
-                      />
-                      <Typography 
-                        sx={{ 
-                          lineHeight: 1.6,
-                          color: alpha(theme.palette.primary.contrastText, 0.8),
-                          fontSize: { xs: '0.9rem', md: '1.1rem' },
-                          fontWeight: 400
-                        }}
-                      >
-                        {item}
-                      </Typography>
-                    </Box>
-                  ))}
-                </Stack>
+                <Typography 
+                  sx={{ 
+                    color: alpha(theme.palette.primary.contrastText, 0.8),
+                    fontStyle: 'italic',
+                    fontSize: { xs: '1rem', md: '1.1rem' },
+                    mb: 2,
+                  }}
+                >
+                  {t('travel_risk.from_abroad.subtitle')}
+                </Typography>
+
+                <HtmlText
+                  sx={{
+                    fontSize: { xs: '1rem', md: '1.1rem' },
+                    color: alpha(theme.palette.primary.contrastText, 0.8),
+                    lineHeight: 1.8,
+                  }}
+                >
+                  {t('travel_risk.from_abroad.description')}
+                </HtmlText>
               </CardContent>
             </Card>
           </m.div>
         </Grid>
 
+        {/* Card 2 - Dall'Italia nel mondo */}
         <Grid xs={12} md={6} sx={{ display: 'flex' }}>
           <m.div variants={varFade().inRight} style={{ width: '100%', display: 'flex' }}>
             <Card
               sx={{
-                p: { xs: 2, md: 2.5 },
+                p: { xs: 2.5, md: 3 },
                 bgcolor: 'background.paper',
                 border: '1px solid',
                 borderColor: 'grey.300',
                 boxShadow: (theme) => theme.customShadows.z8,
                 height: 1,
                 width: 1,
-                display: 'flex',
-                flexDirection: 'column',
               }}
             >
-              <CardContent sx={{ p: 0, height: 1, display: 'flex', flexDirection: 'column' }}>
-                <Box sx={{ display: 'flex', alignItems: 'center', mb: 2 }}>
-                  <Box
-                    sx={{
-                      width: 3,
-                      height: 24,
-                      bgcolor: 'grey.400',
-                      borderRadius: 0.5,
-                      mr: 1.5
-                    }}
-                  />
-                  <Typography 
-                    variant="h5" 
-                    sx={{ 
-                      color: theme.palette.primary.contrastText,
-                      fontWeight: 700,
-                      fontSize: { xs: '0.9rem', md: '1.1rem' },
-                      lineHeight: 1.6,
-                      textTransform: 'uppercase'
-                    }}
-                  >
-                    {t('travel_risk.to_abroad.title')}
-                  </Typography>
-                </Box>
+              <CardContent sx={{ p: 0 }}>
+                <Typography 
+                  variant="h6" 
+                  sx={{ 
+                    color: 'company.main',
+                    fontWeight: 700,
+                    mb: 1,
+                    textTransform: 'uppercase'
+                  }}
+                >
+                  {t('travel_risk.to_abroad.title')}
+                </Typography>
 
-                <Stack spacing={1.5} sx={{ flex: 1 }}>
-                  {(Array.isArray(t('travel_risk.to_abroad.items', { returnObjects: true })) 
-                    ? t('travel_risk.to_abroad.items', { returnObjects: true }) 
-                    : []
-                  ).map((item, index) => (
-                    <Box key={index} sx={{ display: 'flex', alignItems: 'flex-start' }}>
-                      <Iconify
-                        icon="carbon:checkmark-filled"
-                        sx={{ 
-                          color: 'grey.500',
-                          mt: 0.25,
-                          mr: 1.5,
-                          flexShrink: 0,
-                          fontSize: 14
-                        }}
-                      />
-                      <Typography 
-                        sx={{ 
-                          lineHeight: 1.6,
-                          color: alpha(theme.palette.primary.contrastText, 0.8),
-                          fontSize: { xs: '0.9rem', md: '1.1rem' },
-                          fontWeight: 400
-                        }}
-                      >
-                        {item}
-                      </Typography>
-                    </Box>
-                  ))}
-                </Stack>
+                <Typography 
+                  sx={{ 
+                    color: alpha(theme.palette.primary.contrastText, 0.8),
+                    fontStyle: 'italic',
+                    fontSize: { xs: '1rem', md: '1.1rem' },
+                    mb: 2,
+                  }}
+                >
+                  {t('travel_risk.to_abroad.subtitle')}
+                </Typography>
+
+                <HtmlText
+                  sx={{
+                    fontSize: { xs: '1rem', md: '1.1rem' },
+                    color: alpha(theme.palette.primary.contrastText, 0.8),
+                    lineHeight: 1.8,
+                  }}
+                >
+                  {t('travel_risk.to_abroad.description')}
+                </HtmlText>
               </CardContent>
             </Card>
           </m.div>
@@ -693,29 +586,26 @@ export default function TravelRiskManagementView() {
 
   // CTA section
   const renderCTA = (
-    <Container component={MotionViewport} sx={{ textAlign: 'center', py: { xs: 8, md: 12 } }}>
+    <Container component={MotionViewport} sx={{ textAlign: 'center', py: { xs: 5, md: 8 } }}>
       <m.div variants={varFade().inUp}>
         <Typography
-          variant="overline"
           sx={{ 
             color: 'company.main', 
-            fontWeight: 'fontWeightBold',
-            mb: 2,
-            display: 'block'
+            fontWeight: 500,
+            fontSize: { xs: '0.9rem', md: '1rem' },
+            fontStyle: 'italic',
+            mb: 1
           }}
         >
           {t('travel_risk.cta.overline')}
         </Typography>
 
         <Typography
-          variant="h2"
+          variant="h4"
           sx={{
-            fontSize: { xs: '1.8rem', sm: '2.2rem', md: '2.5rem' },
             color: 'primary.contrastText',
-            lineHeight: 1.3,
             fontWeight: 700,
-            fontFamily: 'Orbitron, Arial, sans-serif',
-            mb: 3,
+            mb: 2,
           }}
         >
           {t('travel_risk.cta.title')}
@@ -725,11 +615,10 @@ export default function TravelRiskManagementView() {
           sx={{
             mx: 'auto',
             maxWidth: 640,
-            fontSize: { xs: '0.9rem', md: '1.1rem' },
+            fontSize: { xs: '1rem', md: '1.1rem' },
             color: alpha(theme.palette.primary.contrastText, 0.8),
-            mb: 5,
-            lineHeight: 1.6,
-            fontWeight: 400
+            mb: 3,
+            lineHeight: 1.8,
           }}
         >
           {t('travel_risk.cta.description')}
@@ -762,12 +651,13 @@ export default function TravelRiskManagementView() {
     <MainLayout>
       {renderHero}
       {renderBreadcrumbs}
-      {renderOverview}
-      {renderExpertise}
-      {renderStandards}
-      {renderSecurityBoard}
-      {renderTravelDirections}
-      {renderCTA}
+      <Box sx={{ bgcolor: '#1A2332' }}>
+        {renderOverview}
+        {renderStandards}
+        {renderSecurityBoard}
+        {renderTravelDirections}
+        {renderCTA}
+      </Box>
     </MainLayout>
   );
 }

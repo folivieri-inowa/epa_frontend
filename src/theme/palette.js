@@ -19,13 +19,13 @@ export const grey = {
   900: '#161C24',
 };
 
-// Colore aziendale personalizzato - disponibile in tutta l'app
+// Colore aziendale personalizzato - Oro Metallico Oracle - disponibile in tutta l'app
 export const company = {
-  lighter: alpha(customColors.primaryCompany, 0.2),
-  light: alpha(customColors.primaryCompany, 0.7),
-  main: customColors.primaryCompany,
-  dark: alpha(customColors.primaryCompany, 1.2), // Versione più scura per hover
-  darker: alpha(customColors.primaryCompany, 1.4),
+  lighter: '#E8DFC8', // Oro chiaro
+  light: '#D4B46E',   // Oro luminoso
+  main: customColors.primaryCompany, // #C4A052 - Oro Metallico Oracle
+  dark: '#A88946',    // Oro scuro per hover
+  darker: '#8B7339',  // Oro molto scuro
   contrastText: '#FFFFFF', // Testo bianco su sfondo colorato
 };
 
@@ -145,7 +145,7 @@ export function palette(mode) {
     background: {
       paper: grey[800],
       default: grey[900],
-      neutral: alpha(grey[500], 0.12),
+      neutral: '#1A2332', // Blu Notte Oracle per alternanza sezioni
     },
     action: {
       ...base.action,

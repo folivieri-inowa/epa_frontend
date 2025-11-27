@@ -9,7 +9,7 @@ import Container from '@mui/material/Container';
 import Typography from '@mui/material/Typography';
 import CardContent from '@mui/material/CardContent';
 import Grid from '@mui/material/Unstable_Grid2';
-import { useTheme } from '@mui/material/styles';
+import { alpha, useTheme } from '@mui/material/styles';
 
 import { varFade, MotionViewport } from 'src/components/animate';
 
@@ -20,8 +20,17 @@ export default function HomeStandards() {
   const theme = useTheme();
 
   return (
-    <Box sx={{ py: { xs: 10, md: 15 } }}>
-      <Container component={MotionViewport}>
+    <Box sx={{ 
+      py: { xs: 4, md: 5 },
+    }}>
+      <Container 
+        component={MotionViewport}
+        sx={{
+          borderBottom: '1px solid',
+          borderColor: (theme) => alpha(theme.palette.divider, 0.3),
+          pb: { xs: 4, md: 5 },
+        }}
+      >
         <m.div variants={varFade().inUp}>
           <Typography
             variant="overline"
@@ -30,7 +39,7 @@ export default function HomeStandards() {
               fontWeight: 'fontWeightBold',
               textAlign: 'center',
               display: 'block',
-              mb: 2
+              mb: 1
             }}
           >
             {t('strategicProtection.certifications.overline')}
@@ -39,10 +48,10 @@ export default function HomeStandards() {
 
         <m.div variants={varFade().inUp}>
           <Typography 
-            variant="h3" 
+            variant="h4" 
             sx={{ 
               textAlign: 'center',
-              mb: 3,
+              mb: 2,
               fontWeight: 700,
               color: theme.palette.text.primary
             }}
@@ -54,11 +63,11 @@ export default function HomeStandards() {
         <m.div variants={varFade().inUp}>
           <Typography 
             sx={{ 
-              fontSize: { xs: '0.9rem', md: '1rem' },
+              fontSize: { xs: '1rem', md: '1.1rem' },
               textAlign: 'center',
               maxWidth: '900px',
               mx: 'auto',
-              mb: 6,
+              mb: 3,
               lineHeight: 1.8,
               color: theme.palette.text.primary
             }}
@@ -67,7 +76,7 @@ export default function HomeStandards() {
           </Typography>
         </m.div>
 
-        <Grid container spacing={3} alignItems="stretch" sx={{ minHeight: { md: 250 } }}>
+        <Grid container spacing={2} alignItems="stretch">
           {(Array.isArray(t('strategicProtection.certifications.items', { returnObjects: true })) 
             ? t('strategicProtection.certifications.items', { returnObjects: true }) 
             : []
@@ -76,10 +85,10 @@ export default function HomeStandards() {
               <m.div variants={varFade().inUp} style={{ width: '100%', display: 'flex' }}>
                 <Card 
                   sx={{ 
-                    p: 3, 
+                    p: 2.5, 
                     height: 1,
                     width: 1,
-                    minHeight: 180,
+                    minHeight: 150,
                     bgcolor: 'background.paper',
                     border: '2px solid',
                     borderColor: 'grey.300',
@@ -108,7 +117,7 @@ export default function HomeStandards() {
                       variant="body2" 
                       sx={{ 
                         color: 'company.main',
-                        fontSize: { xs: '0.9rem', md: '0.95rem' },
+                        fontSize: { xs: '1rem', md: '1.1rem' },
                         fontWeight: 500,
                         mb: 2
                       }}
@@ -119,8 +128,8 @@ export default function HomeStandards() {
                       variant="body2" 
                       sx={{ 
                         color: theme.palette.text.secondary,
-                        fontSize: { xs: '0.9rem', md: '0.95rem' },
-                        lineHeight: 1.5,
+                        fontSize: { xs: '1rem', md: '1.1rem' },
+                        lineHeight: 1.8,
                         flexGrow: 1
                       }}
                     >

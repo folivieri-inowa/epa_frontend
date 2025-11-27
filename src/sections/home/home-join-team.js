@@ -21,21 +21,32 @@ export default function HomeJoinTeam() {
   const theme = useTheme();
 
   return (
-    <Container component={MotionViewport} sx={{ py: { xs: 8, md: 12 } }}>
+    <Box
+      sx={{
+        py: { xs: 3, md: 4 },
+      }}
+    >
+      <Container 
+        component={MotionViewport}
+        sx={{
+          borderBottom: '1px solid',
+          borderColor: (theme) => alpha(theme.palette.divider, 0.3),
+          pb: { xs: 3, md: 4 },
+        }}
+      >
       <m.div variants={varFade().inUp}>
         <Box
           sx={{
             textAlign: 'center',
-            p: { xs: 4, md: 6 },
+            p: { xs: 2, md: 3 },
             borderRadius: 2,
-            // backgroundColor: alpha(theme.palette.company.main, 0.08),
           }}
         >
-          <Typography variant="h3" sx={{ mb: 3, color: 'primary.contrastText', fontWeight: 700 }}>
+          <Typography variant="h5" sx={{ mb: 1.5, color: 'primary.contrastText', fontWeight: 700 }}>
             {t('home.joinTeam.title')}
           </Typography>
           
-          <Typography sx={{ fontSize: { xs: '0.9rem', md: '1.1rem' }, mb: 4, maxWidth: '600px', mx: 'auto', color: alpha(theme.palette.primary.contrastText, 0.8), lineHeight: 1.6 }}>
+          <Typography sx={{ fontSize: { xs: '1rem', md: '1.1rem' }, mb: 2, maxWidth: '600px', mx: 'auto', color: alpha(theme.palette.primary.contrastText, 0.8), lineHeight: 1.8 }}>
             {t('home.joinTeam.description')}
           </Typography>
           
@@ -58,6 +69,7 @@ export default function HomeJoinTeam() {
           </Button>
         </Box>
       </m.div>
-    </Container>
+      </Container>
+    </Box>
   );
 }

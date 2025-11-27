@@ -54,10 +54,10 @@ export default function HomeContact() {
   ];
 
   return (
-    <Box sx={{ py: { xs: 8, md: 12 }, bgcolor: theme.palette.background.default }}>
+    <Box sx={{ py: { xs: 5, md: 6 } }}>
       <Container component={MotionViewport}>
         {/* Header */}
-        <Stack spacing={3} sx={{ textAlign: 'center', mb: 8 }}>
+        <Stack spacing={1.5} sx={{ textAlign: 'center', mb: 3 }}>
           <m.div variants={varFade().inUp}>
             <Typography
               variant="overline"
@@ -72,11 +72,11 @@ export default function HomeContact() {
 
           <m.div variants={varFade().inUp}>
             <Typography 
-              variant="h2" 
+              variant="h4" 
               sx={{ 
                 maxWidth: '800px',
                 mx: 'auto',
-                fontSize: { xs: '1.8rem', sm: '2.2rem', md: '2.5rem' }
+                fontSize: { xs: '1.3rem', sm: '1.5rem', md: '1.7rem' }
               }}
             >
               {t('home.contact.title')}
@@ -86,10 +86,11 @@ export default function HomeContact() {
           <m.div variants={varFade().inUp}>
             <Typography 
               sx={{ 
-                fontSize: { xs: '1.0rem', md: '1.2rem' },
+                fontSize: { xs: '1rem', md: '1.1rem' },
                 maxWidth: '700px',
                 mx: 'auto',
-                color: 'text.secondary'
+                color: 'text.secondary',
+                lineHeight: 1.8
               }}
             >
               {t('home.contact.description')}
@@ -98,13 +99,13 @@ export default function HomeContact() {
         </Stack>
 
         {/* Contact Cards */}
-        <Grid container spacing={3} sx={{ mb: 6 }}>
+        <Grid container spacing={2} sx={{ mb: 4 }}>
           {contactInfo.map((contact, index) => (
             <Grid key={contact.title} xs={12} md={3}>
               <m.div variants={varFade().inUp}>
                 <Card 
                   sx={{ 
-                    p: 3, 
+                    p: 2, 
                     height: '100%',
                     textAlign: 'center',
                     transition: 'all 0.3s ease',
@@ -118,11 +119,11 @@ export default function HomeContact() {
                     <Iconify 
                       icon={contact.icon} 
                       sx={{ 
-                        width: 48, 
-                        height: 48, 
+                        width: 40, 
+                        height: 40, 
                         color: contact.color || 'company.main',
                         mx: 'auto',
-                        mb: 2
+                        mb: 1.5
                       }} 
                     />
                     <Typography variant="h6" sx={{ mb: 1 }}>

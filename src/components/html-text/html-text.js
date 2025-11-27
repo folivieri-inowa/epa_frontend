@@ -13,8 +13,8 @@ export default function HtmlText({
   // Usa text se fornito, altrimenti children
   const content = text || children;
   
-  // Controlla se il contenuto contiene tag HTML complessi come <ul>, <li>, etc.
-  const hasComplexHtml = content && /<(ul|ol|li|strong|em|b|i)\b[^>]*>/i.test(content);
+  // Controlla se il contenuto contiene tag HTML complessi come <ul>, <li>, <span>, etc.
+  const hasComplexHtml = content && /<(ul|ol|li|strong|em|b|i|span)\b[^>]*>/i.test(content);
   
   const Component = component;
 
@@ -25,6 +25,28 @@ export default function HtmlText({
         {...other}
         sx={{
           ...other.sx,
+          // Stili per liste HTML interne
+          '& ul, & ol': {
+            pl: 0,
+            m: 0,
+            mt: 2,
+            listStyle: 'none',
+          },
+          '& li': {
+            position: 'relative',
+            pl: 2,
+            mb: 1,
+            '&::before': {
+              content: '"▸"',
+              color: 'company.main',
+              position: 'absolute',
+              left: 0,
+            },
+          },
+          '& ul ul, & ol ol': {
+            mt: 1,
+            ml: 2,
+          },
         }}
         dangerouslySetInnerHTML={{ __html: content }}
       />

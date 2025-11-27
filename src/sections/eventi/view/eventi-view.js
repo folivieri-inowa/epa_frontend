@@ -46,7 +46,7 @@ export default function EventiView() {
           width: '100%',
           height: '100%',
           position: 'absolute',
-          backgroundColor: alpha(theme.palette.grey[900], 0.6),
+          backgroundColor: alpha('#1A2332', 0.7),
         },
       }}
     >
@@ -62,14 +62,15 @@ export default function EventiView() {
             px: { xs: 2, md: 0 },
           }}
         >
-          <Typography
-            variant="h1"
-            sx={{
-              fontSize: { xs: '2rem', sm: '2.5rem', md: '3rem', lg: '3.5rem' },
-              fontWeight: 700,
+          <Typography 
+            variant="h1" 
+            component="h1" 
+            sx={{ 
+              color: 'common.white', 
+              textTransform: 'uppercase', 
               mb: 3,
-              color: 'primary.contrastText',
-              fontFamily: (theme) => theme.typography.fontSecondaryFamily,
+              fontSize: { xs: '2rem', sm: '2.5rem', md: '3rem', lg: '3.5rem' },
+              lineHeight: { xs: 1.2, md: 1.1 }
             }}
           >
             {t('events.hero.title')}
@@ -124,7 +125,7 @@ export default function EventiView() {
     <Box
       sx={{
         py: 2,
-        bgcolor: theme.palette.background.neutral,
+        bgcolor: '#161C24',
       }}
     >
       <Container>
@@ -138,468 +139,360 @@ export default function EventiView() {
     </Box>
   );
 
-  // Overview section
+  // Overview section - Full width intro centrato
   const renderOverview = (
-    <Container component={MotionViewport} sx={{ py: { xs: 8, md: 12 } }}>
-      <Grid container spacing={5} alignItems="center">
-        <Grid xs={12} md={6}>
-          <m.div variants={varFade().inLeft}>
-            <Image
-              alt="Eventi di lusso"
-              src="/assets/images/Dining-in-the-Clouds.jpg"
-              ratio="4/3"
-              sx={{ borderRadius: 2 }}
-            />
+    <Container component={MotionViewport} sx={{ py: { xs: 5, md: 8 } }}>
+      <Box sx={{ textAlign: 'center', maxWidth: 900, mx: 'auto' }}>
+        <m.div variants={varFade().inUp}>
+          <HtmlText
+            sx={{
+              fontSize: { xs: '1.5rem', md: '2rem' },
+              fontWeight: 700,
+              mb: 3,
+              color: 'primary.contrastText',
+            }}
+          >
+            {t('events.overview.title')}
+          </HtmlText>
+        </m.div>
+
+        <m.div variants={varFade().inUp}>
+          <HtmlText
+            sx={{
+              fontSize: { xs: '1rem', md: '1.1rem' },
+              color: alpha(theme.palette.primary.contrastText, 0.8),
+              lineHeight: 1.8,
+            }}
+          >
+            {t('events.overview.description')}
+          </HtmlText>
+        </m.div>
+      </Box>
+    </Container>
+  );
+
+  // Key Features section - 3 cards compatte
+  const renderKeyFeatures = (
+    <Container component={MotionViewport} sx={{ py: { xs: 5, md: 8 } }}>
+      {/* Titolo sezione */}
+      <Box sx={{ textAlign: 'center', mb: 5 }}>
+        <m.div variants={varFade().inUp}>
+          <Typography
+            variant="h4"
+            sx={{
+              color: 'primary.contrastText',
+              fontWeight: 700,
+            }}
+          >
+            {t('events.features.title')}
+          </Typography>
+        </m.div>
+      </Box>
+
+      <Grid container spacing={3} sx={{ alignItems: 'stretch' }}>
+        {/* Card Protocolli */}
+        <Grid xs={12} md={4} sx={{ display: 'flex' }}>
+          <m.div variants={varFade().inUp} style={{ width: '100%', display: 'flex' }}>
+            <Card
+              sx={{
+                p: 3,
+                width: '100%',
+                display: 'flex',
+                flexDirection: 'column',
+                bgcolor: alpha(theme.palette.background.default, 0.3),
+                border: `1px solid ${alpha(theme.palette.company.main, 0.2)}`,
+                '&:hover': {
+                  borderColor: 'company.main',
+                  boxShadow: theme.customShadows.z8,
+                },
+                transition: 'all 0.3s ease',
+              }}
+            >
+              <CardContent sx={{ p: 0, flexGrow: 1 }}>
+                <HtmlText
+                  sx={{
+                    fontSize: '1.1rem',
+                    fontWeight: 700,
+                    mb: 2,
+                    color: 'primary.contrastText',
+                  }}
+                >
+                  {t('events.protocols.title')}
+                </HtmlText>
+                <Box component="ul" sx={{ pl: 0, m: 0 }}>
+                  {t('events.protocols.items', { returnObjects: true }).map((item, index) => (
+                    <Box
+                      component="li"
+                      key={index}
+                      sx={{
+                        listStyle: 'none',
+                        position: 'relative',
+                        pl: 2,
+                        mb: 0.5,
+                        '&::before': {
+                          content: '"▸"',
+                          color: 'company.main',
+                          position: 'absolute',
+                          left: 0,
+                          top: 0,
+                        },
+                      }}
+                    >
+                      <HtmlText
+                        sx={{
+                          fontSize: { xs: '1rem', md: '1.1rem' },
+                          color: alpha(theme.palette.primary.contrastText, 0.8),
+                          lineHeight: 1.8,
+                        }}
+                      >
+                        {item}
+                      </HtmlText>
+                    </Box>
+                  ))}
+                </Box>
+              </CardContent>
+            </Card>
           </m.div>
         </Grid>
 
-        <Grid xs={12} md={6}>
-          <Stack spacing={3}>
-            <m.div variants={varFade().inRight}>
-              <Typography
-                variant="overline"
-                sx={{ color: 'company.main', fontWeight: 'fontWeightBold' }}
-              >
-                {t('events.overview.overline')}
-              </Typography>
-            </m.div>
-
-            <m.div variants={varFade().inRight}>
-              <Typography
-                variant="h2"
-                sx={{
-                  fontSize: { xs: '1.8rem', sm: '2.2rem', md: '2.5rem' },
-                  color: 'primary.contrastText',
-                  lineHeight: 1.3,
-                  fontWeight: 700,
-                  fontFamily: (theme) => theme.typography.fontSecondaryFamily,
-                  textAlign: 'left',
-                  mb: 3,
-                }}
-              >
-                {t('events.overview.title')}
-              </Typography>
-            </m.div>            <m.div variants={varFade().inRight}>
-              <HtmlText
-                sx={{
-                  fontSize: { xs: '0.9rem', md: '1.1rem' },
-                  color: alpha(theme.palette.primary.contrastText, 0.8),
-                  lineHeight: 1.6,
-                  fontWeight: 400
-                }}
-              >
-                {t('events.overview.description')}
-              </HtmlText>
-            </m.div>
-          </Stack>
-        </Grid>
-      </Grid>
-    </Container>
-  );
-
-  // Expertise section
-  const renderExpertise = (
-    <Box sx={{ py: { xs: 8, md: 12 }, bgcolor: theme.palette.background.neutral }}>
-      <Container component={MotionViewport}>
-        <Grid container spacing={5} alignItems="center">
-          <Grid xs={12} md={6}>
-            <Stack spacing={3}>
-              <m.div variants={varFade().inLeft}>
-                <Typography
-                  variant="overline"
-                  sx={{ color: 'company.main', fontWeight: 'fontWeightBold' }}
-                >
-                  {t('events.expertise.overline')}
-                </Typography>
-              </m.div>
-
-              <m.div variants={varFade().inLeft}>
-                <Typography
-                  variant="h2"
-                  sx={{
-                    fontSize: { xs: '1.8rem', sm: '2.2rem', md: '2.5rem' },
-                    color: 'primary.contrastText',
-                    lineHeight: 1.3,
-                    fontWeight: 700,
-                    fontFamily: (theme) => theme.typography.fontSecondaryFamily,
-                    textAlign: 'left',
-                    mb: 3,
-                  }}
-                >
-                  {t('events.expertise.title')}
-                </Typography>
-              </m.div>              <m.div variants={varFade().inLeft}>
+        {/* Card VIP Protection */}
+        <Grid xs={12} md={4} sx={{ display: 'flex' }}>
+          <m.div variants={varFade().inUp} style={{ width: '100%', display: 'flex' }}>
+            <Card
+              sx={{
+                p: 3,
+                width: '100%',
+                display: 'flex',
+                flexDirection: 'column',
+                bgcolor: alpha(theme.palette.background.default, 0.3),
+                border: `1px solid ${alpha(theme.palette.company.main, 0.2)}`,
+                '&:hover': {
+                  borderColor: 'company.main',
+                  boxShadow: theme.customShadows.z8,
+                },
+                transition: 'all 0.3s ease',
+              }}
+            >
+              <CardContent sx={{ p: 0, flexGrow: 1 }}>
                 <HtmlText
                   sx={{
-                    fontSize: { xs: '0.9rem', md: '1.1rem' },
-                    color: alpha(theme.palette.primary.contrastText, 0.8),
-                    lineHeight: 1.6,
-                    fontWeight: 400
-                  }}
-                >
-                  {t('events.expertise.description')}
-                </HtmlText>
-              </m.div>
-            </Stack>
-          </Grid>
-
-          <Grid xs={12} md={6}>
-            <m.div variants={varFade().inRight}>
-              <Image
-                alt="Expertise eventi"
-                src="/assets/images/team2.jpeg"
-                ratio="4/3"
-                sx={{ borderRadius: 2 }}
-              />
-            </m.div>
-          </Grid>
-        </Grid>
-      </Container>
-    </Box>
-  );
-
-  // Standards section
-  const renderStandards = (
-    <Container component={MotionViewport} sx={{ py: { xs: 8, md: 12 } }}>
-      <m.div variants={varFade().inUp}>
-        <Typography
-          variant="overline"
-          sx={{ 
-            color: 'company.main', 
-            fontWeight: 'fontWeightBold',
-            textAlign: 'center',
-            display: 'block',
-            mb: 2
-          }}
-        >
-          {t('events.standards.overline')}
-        </Typography>
-      </m.div>
-
-      <m.div variants={varFade().inUp}>
-        <Typography
-          variant="h2"
-          sx={{
-            fontSize: { xs: '1.8rem', sm: '2.2rem', md: '2.5rem' },
-            color: 'primary.contrastText',
-            lineHeight: 1.3,
-            fontWeight: 700,
-            fontFamily: (theme) => theme.typography.fontSecondaryFamily,
-            textAlign: 'center',
-            mb: 3,
-          }}
-        >
-          {t('events.standards.title')}
-        </Typography>
-      </m.div>
-
-      <m.div variants={varFade().inUp}>
-        <Typography
-          sx={{
-            fontSize: { xs: '0.9rem', md: '1.1rem' },
-            color: alpha(theme.palette.primary.contrastText, 0.8),
-            lineHeight: 1.6,
-            fontWeight: 400,
-            textAlign: 'center',
-            maxWidth: '800px',
-            mx: 'auto',
-            mb: 6
-          }}
-        >
-          {t('events.standards.subtitle')}
-        </Typography>
-      </m.div>
-
-      <Grid container spacing={3} alignItems="stretch" sx={{ minHeight: { md: 280 } }}>
-        {t('events.standards.items', { returnObjects: true }).map((standard, index) => (
-          <Grid key={standard.title} xs={12} sm={6} md={3} sx={{ display: 'flex' }}>
-            <m.div variants={varFade().inUp} style={{ width: '100%', display: 'flex' }}>
-              <Card 
-                sx={{ 
-                  p: 3, 
-                  height: '100%',
-                  width: '100%',
-                  minHeight: 200,
-                  display: 'flex',
-                  flexDirection: 'column',
-                  textAlign: 'center',
-                  border: `2px solid ${theme.palette.company.main}`,
-                  '&:hover': {
-                    boxShadow: theme.customShadows.z24,
-                    transform: 'translateY(-4px)',
-                    transition: 'all 0.3s ease'
-                  }
-                }}
-              >
-                <CardContent sx={{ flexGrow: 1, display: 'flex', flexDirection: 'column', p: 0 }}>
-                  <Typography 
-                    variant="h6"
-                    sx={{
-                      fontSize: { xs: '1.1rem', md: '1.2rem' },
-                      fontWeight: 600,
-                      lineHeight: 1.3,
-                      color: 'company.main',
-                      mb: 2,
-                      minHeight: 32
-                    }}
-                  >
-                    {standard.title}
-                  </Typography>
-                  <Typography 
-                    sx={{
-                      fontSize: { xs: '0.95rem', md: '1rem' },
-                      lineHeight: 1.5,
-                      color: alpha(theme.palette.primary.contrastText, 0.8),
-                      flexGrow: 1,
-                      display: 'flex',
-                      alignItems: 'flex-start'
-                    }}
-                  >
-                    {standard.description}
-                  </Typography>
-                </CardContent>
-              </Card>
-            </m.div>
-          </Grid>
-        ))}
-      </Grid>
-    </Container>
-  );
-
-  // VIP Protection section
-  const renderVipProtection = (
-    <Box sx={{ py: { xs: 8, md: 12 }, bgcolor: theme.palette.background.neutral }}>
-      <Container component={MotionViewport}>
-        <Grid container spacing={5} alignItems="center">
-          <Grid xs={12} md={6}>
-            <m.div variants={varFade().inLeft}>
-              <Image
-                alt="VIP Protection"
-                src="/assets/images/team3.png"
-                ratio="4/3"
-                sx={{ borderRadius: 2 }}
-              />
-            </m.div>
-          </Grid>
-
-          <Grid xs={12} md={6}>
-            <Stack spacing={3}>
-              <m.div variants={varFade().inRight}>
-                <Typography
-                  variant="overline"
-                  sx={{ color: 'company.main', fontWeight: 'fontWeightBold' }}
-                >
-                  {t('events.vip_protection.overline')}
-                </Typography>
-              </m.div>
-
-              <m.div variants={varFade().inRight}>
-                <Typography
-                  variant="h2"
-                  sx={{
-                    fontSize: { xs: '1.8rem', sm: '2.2rem', md: '2.5rem' },
-                    color: 'primary.contrastText',
-                    lineHeight: 1.3,
+                    fontSize: '1.1rem',
                     fontWeight: 700,
-                    fontFamily: (theme) => theme.typography.fontSecondaryFamily,
-                    textAlign: 'left',
-                    mb: 3,
+                    mb: 2,
+                    color: 'primary.contrastText',
                   }}
                 >
                   {t('events.vip_protection.title')}
-                </Typography>
-              </m.div>
+                </HtmlText>
+                <Box component="ul" sx={{ pl: 0, m: 0 }}>
+                  {t('events.vip_protection.items', { returnObjects: true }).map((item, index) => (
+                    <Box
+                      component="li"
+                      key={index}
+                      sx={{
+                        listStyle: 'none',
+                        position: 'relative',
+                        pl: 2,
+                        mb: 0.5,
+                        '&::before': {
+                          content: '"▸"',
+                          color: 'company.main',
+                          position: 'absolute',
+                          left: 0,
+                          top: 0,
+                        },
+                      }}
+                    >
+                      <HtmlText
+                        sx={{
+                          fontSize: { xs: '1rem', md: '1.1rem' },
+                          color: alpha(theme.palette.primary.contrastText, 0.8),
+                          lineHeight: 1.8,
+                        }}
+                      >
+                        {item}
+                      </HtmlText>
+                    </Box>
+                  ))}
+                </Box>
+              </CardContent>
+            </Card>
+          </m.div>
+        </Grid>
 
-              <m.div variants={varFade().inRight}>
+        {/* Card Standards */}
+        <Grid xs={12} md={4} sx={{ display: 'flex' }}>
+          <m.div variants={varFade().inUp} style={{ width: '100%', display: 'flex' }}>
+            <Card
+              sx={{
+                p: 3,
+                width: '100%',
+                display: 'flex',
+                flexDirection: 'column',
+                bgcolor: alpha(theme.palette.background.default, 0.3),
+                border: `1px solid ${alpha(theme.palette.company.main, 0.2)}`,
+                '&:hover': {
+                  borderColor: 'company.main',
+                  boxShadow: theme.customShadows.z8,
+                },
+                transition: 'all 0.3s ease',
+              }}
+            >
+              <CardContent sx={{ p: 0, flexGrow: 1 }}>
                 <HtmlText
                   sx={{
-                    fontSize: { xs: '0.9rem', md: '1.1rem' },
-                    color: alpha(theme.palette.primary.contrastText, 0.8),
-                    lineHeight: 1.6,
-                    fontWeight: 400
+                    fontSize: '1.1rem',
+                    fontWeight: 700,
+                    mb: 2,
+                    color: 'primary.contrastText',
                   }}
                 >
-                  {t('events.vip_protection.description')}
+                  {t('events.standards.title')}
                 </HtmlText>
-              </m.div>
-            </Stack>
-          </Grid>
+                <HtmlText
+                  sx={{
+                    fontSize: { xs: '1rem', md: '1.1rem' },
+                    color: alpha(theme.palette.primary.contrastText, 0.8),
+                    lineHeight: 1.8,
+                    mb: 1.5,
+                  }}
+                >
+                  {t('events.standards.description')}
+                </HtmlText>
+                <Box component="ul" sx={{ pl: 0, m: 0 }}>
+                  {t('events.standards.items', { returnObjects: true }).map((item, index) => (
+                    <Box
+                      component="li"
+                      key={index}
+                      sx={{
+                        listStyle: 'none',
+                        position: 'relative',
+                        pl: 2,
+                        mb: 0.5,
+                        '&::before': {
+                          content: '"▸"',
+                          color: 'company.main',
+                          position: 'absolute',
+                          left: 0,
+                          top: 0,
+                        },
+                      }}
+                    >
+                      <HtmlText
+                        sx={{
+                          fontSize: { xs: '1rem', md: '1.1rem' },
+                          color: alpha(theme.palette.primary.contrastText, 0.8),
+                          lineHeight: 1.8,
+                        }}
+                      >
+                        {item}
+                      </HtmlText>
+                    </Box>
+                  ))}
+                </Box>
+              </CardContent>
+            </Card>
+          </m.div>
         </Grid>
-      </Container>
-    </Box>
-  );
-
-  // Antiterrorismo section
-  const renderAntiterrorismo = (
-    <Container component={MotionViewport} sx={{ py: { xs: 8, md: 12 } }}>
-      <m.div variants={varFade().inUp}>
-        <Typography
-          variant="overline"
-          sx={{ 
-            color: 'company.main', 
-            fontWeight: 'fontWeightBold',
-            textAlign: 'center',
-            display: 'block',
-            mb: 2
-          }}
-        >
-          {t('events.antiterrorism.overline')}
-        </Typography>
-      </m.div>
-
-      <m.div variants={varFade().inUp}>
-        <Typography
-          variant="h2"
-          sx={{
-            fontSize: { xs: '1.8rem', sm: '2.2rem', md: '2.5rem' },
-            color: 'primary.contrastText',
-            lineHeight: 1.3,
-            fontWeight: 700,
-            fontFamily: (theme) => theme.typography.fontSecondaryFamily,
-            textAlign: 'center',
-            mb: 3,
-          }}
-        >
-          {t('events.antiterrorism.title')}
-        </Typography>
-      </m.div>
-
-      <m.div variants={varFade().inUp}>
-        <Typography
-          sx={{
-            fontSize: { xs: '0.9rem', md: '1.1rem' },
-            color: alpha(theme.palette.primary.contrastText, 0.8),
-            lineHeight: 1.6,
-            fontWeight: 400,
-            textAlign: 'center',
-            maxWidth: '900px',
-            mx: 'auto',
-            mb: 6
-          }}
-        >
-          {t('events.antiterrorism.subtitle')}
-        </Typography>
-      </m.div>
-
-      <Grid container spacing={3} justifyContent="center" alignItems="stretch" sx={{ minHeight: { md: 220 } }}>
-        {t('events.antiterrorism.roles', { returnObjects: true }).map((ruolo, index) => (
-          <Grid key={ruolo.title} xs={12} sm={6} md={3} sx={{ display: 'flex' }}>
-            <m.div variants={varFade().inUp} style={{ width: '100%', display: 'flex' }}>
-              <Card 
-                sx={{ 
-                  p: 3, 
-                  height: '100%',
-                  width: '100%',
-                  minHeight: 160,
-                  display: 'flex',
-                  flexDirection: 'column',
-                  textAlign: 'center',
-                  border: `1px solid ${alpha(theme.palette.company.main, 0.2)}`,
-                  '&:hover': {
-                    borderColor: 'company.main',
-                    boxShadow: theme.customShadows.z8,
-                    transition: 'all 0.3s ease'
-                  }
-                }}
-              >
-                <CardContent sx={{ flexGrow: 1, display: 'flex', flexDirection: 'column', p: 0 }}>
-                  <Typography 
-                    variant="h6"
-                    sx={{
-                      fontSize: { xs: '1.1rem', md: '1.2rem' },
-                      fontWeight: 600,
-                      lineHeight: 1.3,
-                      color: 'company.main',
-                      mb: 1,
-                      minHeight: 32
-                    }}
-                  >
-                    {ruolo.title}
-                  </Typography>
-                  <Typography 
-                    sx={{
-                      fontSize: { xs: '0.95rem', md: '1rem' },
-                      lineHeight: 1.5,
-                      color: alpha(theme.palette.primary.contrastText, 0.8),
-                      flexGrow: 1,
-                      display: 'flex',
-                      alignItems: 'flex-start'
-                    }}
-                  >
-                    {ruolo.description}
-                  </Typography>
-                </CardContent>
-              </Card>
-            </m.div>
-          </Grid>
-        ))}
       </Grid>
     </Container>
   );
 
-  // Citazione section
-  const renderCitazione = (
-    <Box sx={{ py: { xs: 8, md: 12 }, bgcolor: theme.palette.background.neutral }}>
-      <Container component={MotionViewport}>
-        <m.div variants={varFade().inUp}>
-          <Typography
-            sx={{
-              fontSize: { xs: '0.9rem', md: '1.1rem' },
-              color: alpha(theme.palette.primary.contrastText, 0.8),
-              lineHeight: 1.6,
-              fontWeight: 400,
-              textAlign: 'center',
-              mb: 4,
-              fontStyle: 'italic',
-            }}
-          >
-            "{t('events.quote')}"
-          </Typography>
-        </m.div>
+  // Assessment section - Banner style compatto con immagine di sfondo
+  const renderAssessment = (
+    <Box
+      sx={{
+        position: 'relative',
+        py: { xs: 6, md: 10 },
+        backgroundImage: 'url(/assets/images/team3.png)',
+        backgroundSize: 'cover',
+        backgroundPosition: 'center',
+        '&::before': {
+          content: '""',
+          position: 'absolute',
+          top: 0,
+          left: 0,
+          right: 0,
+          bottom: 0,
+          bgcolor: alpha('#1A2332', 0.85),
+        },
+      }}
+    >
+      <Container component={MotionViewport} sx={{ position: 'relative', zIndex: 1 }}>
+        <Grid container spacing={4} alignItems="center" justifyContent="center">
+          <Grid xs={12} md={8} sx={{ textAlign: 'center' }}>
+            <m.div variants={varFade().inUp}>
+              <Typography
+                variant="overline"
+                sx={{ color: 'company.main', letterSpacing: 2, mb: 2, display: 'block' }}
+              >
+                {t('events.assessment.overline')}
+              </Typography>
+            </m.div>
+            <m.div variants={varFade().inUp}>
+              <HtmlText
+                sx={{
+                  fontSize: { xs: '1.5rem', md: '2rem' },
+                  fontWeight: 700,
+                  mb: 3,
+                  color: 'primary.contrastText',
+                }}
+              >
+                {t('events.assessment.title')}
+              </HtmlText>
+            </m.div>
+            <m.div variants={varFade().inUp}>
+              <HtmlText
+                sx={{
+                  fontSize: { xs: '1rem', md: '1.1rem' },
+                  color: alpha(theme.palette.primary.contrastText, 0.8),
+                  lineHeight: 1.8,
+                }}
+              >
+                {t('events.assessment.description')}
+              </HtmlText>
+            </m.div>
+          </Grid>
+        </Grid>
       </Container>
     </Box>
   );
 
   // Call to action
   const renderCTA = (
-    <Container component={MotionViewport} sx={{ py: { xs: 8, md: 12 } }}>
+    <Container component={MotionViewport} sx={{ py: { xs: 5, md: 8 } }}>
       <m.div variants={varFade().inUp}>
         <Box
           sx={{
             textAlign: 'center',
             p: { xs: 4, md: 6 },
             borderRadius: 2,
-            // backgroundColor: alpha(theme.palette.company.main, 0.08),
           }}
         >
           <Typography
-            variant="h2"
+            variant="h4"
             sx={{
-              fontSize: { xs: '1.8rem', sm: '2.2rem', md: '2.5rem' },
               color: 'primary.contrastText',
-              lineHeight: 1.3,
               fontWeight: 700,
-              fontFamily: (theme) => theme.typography.fontSecondaryFamily,
-              mb: 3,
+              mb: 2,
             }}
           >
             {t('events.cta.title')}
           </Typography>
-          
+
           <Typography
             sx={{
-              fontSize: { xs: '0.9rem', md: '1.1rem' },
+              fontSize: { xs: '1rem', md: '1.1rem' },
               color: alpha(theme.palette.primary.contrastText, 0.8),
-              lineHeight: 1.6,
-              fontWeight: 400,
+              lineHeight: 1.8,
               mb: 4,
               maxWidth: '600px',
-              mx: 'auto'
+              mx: 'auto',
             }}
           >
             {t('events.cta.subtitle')}
           </Typography>
-          
+
           <Button
             size="large"
             variant="contained"
@@ -610,7 +503,7 @@ export default function EventiView() {
               bgcolor: 'company.main',
               color: 'black',
               '&:hover': {
-                bgcolor: (theme) => alpha(theme.palette.company.main, 0.8),
+                bgcolor: (thm) => alpha(thm.palette.company.main, 0.8),
                 color: 'black',
               },
             }}
@@ -627,13 +520,12 @@ export default function EventiView() {
     <MainLayout>
       {renderHero}
       {renderBreadcrumbs}
-      {renderOverview}
-      {renderExpertise}
-      {renderStandards}
-      {renderVipProtection}
-      {renderAntiterrorismo}
-      {renderCitazione}
-      {renderCTA}
+      <Box sx={{ bgcolor: '#1A2332' }}>
+        {renderOverview}
+        {renderKeyFeatures}
+        {renderAssessment}
+        {renderCTA}
+      </Box>
     </MainLayout>
   );
 }

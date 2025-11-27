@@ -216,7 +216,7 @@ export default function HomeHeroEnhanced() {
                   color: 'company.main',
                   border: `1px solid ${alpha(theme.palette.company.main, 0.3)}`,
                   fontWeight: 600,
-                  fontSize: '0.875rem',
+                  fontSize: '1rem',
                   px: 1,
                 }}
                 icon={<Iconify icon="mdi:star" />}
@@ -390,7 +390,7 @@ export default function HomeHeroEnhanced() {
                           sx={{
                             color: 'text.secondary',
                             fontWeight: 500,
-                            fontSize: '0.85rem',
+                            fontSize: '1rem',
                           }}
                         >
                           {stat.label}

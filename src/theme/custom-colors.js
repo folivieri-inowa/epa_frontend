@@ -4,12 +4,19 @@
 // ----------------------------------------------------------------------
 
 export const customColors = {
-  // Colore primario aziendale (oro)
-  primaryCompany: 'rgb(255, 215, 0)',
+  // Colore primario aziendale (Oro Metallico - dal logo Oracle)
+  primaryCompany: 'rgb(196, 160, 82)',
   
-  // Versione precedente del colore (arancione)
+  // Varianti per gradient e effetti
+  primaryCompanyLight: 'rgb(212, 180, 110)',
+  primaryCompanyDark: 'rgb(168, 137, 70)',
+  
+  // Background alternato (Blu Notte - dal logo Oracle)
+  backgroundAlternate: 'rgb(26, 35, 50)',
+  
+  // Versione precedente del colore (oro giallo)
   // Mantenuto per riferimento o eventuali necessità di rollback
-  legacyPrimary: 'rgb(246,142,59)'
+  legacyPrimary: 'rgb(255, 215, 0)'
 };
 
 // Funzione helper per ottenere il colore con diversi livelli di opacità

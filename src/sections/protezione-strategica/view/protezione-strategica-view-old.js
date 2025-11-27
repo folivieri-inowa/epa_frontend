@@ -215,13 +215,13 @@ export default function ProtezioneStrategicaView() {
                       height: '100%',
                       backgroundColor: 'rgba(0, 0, 0, 0.6)',
                       backdropFilter: 'blur(10px)',
-                      border: '2px solid #FFD700',
+                      border: '2px solid #C4A052',
                       borderRadius: 2,
                       transition: 'all 0.3s cubic-bezier(0.4, 0, 0.2, 1)',
                       '&:hover': {
                         transform: 'translateY(-8px)',
-                        borderColor: '#FFA500',
-                        boxShadow: '0 20px 40px rgba(255, 215, 0, 0.15)',
+                        borderColor: '#D4B46E',
+                        boxShadow: '0 20px 40px rgba(196, 160, 82, 0.25)',
                       },
                       display: 'flex',
                       flexDirection: 'column',
@@ -234,12 +234,12 @@ export default function ProtezioneStrategicaView() {
                         width: 80,
                         height: 80,
                         borderRadius: '50%',
-                        background: 'linear-gradient(135deg, #FFD700, #FFA500)',
+                        background: 'linear-gradient(135deg, #D4B46E, #A88946)',
                         display: 'flex',
                         alignItems: 'center',
                         justifyContent: 'center',
                         mb: 3,
-                        boxShadow: '0 8px 24px rgba(255, 215, 0, 0.3)',
+                        boxShadow: '0 8px 24px rgba(196, 160, 82, 0.4)',
                       }}
                     >
                       <Iconify 

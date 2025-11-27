@@ -46,7 +46,7 @@ export default function ChiSiamoView() {
           width: '100%',
           height: '100%',
           position: 'absolute',
-          backgroundColor: alpha(theme.palette.grey[900], 0.6),
+          backgroundColor: alpha('#1A2332', 0.7),
         },
       }}
     >
@@ -125,7 +125,7 @@ export default function ChiSiamoView() {
     <Box
       sx={{
         py: 2,
-        bgcolor: theme.palette.background.neutral,
+        bgcolor: '#161C24',
       }}
     >
       <Container>
@@ -141,41 +141,24 @@ export default function ChiSiamoView() {
 
   // Content section - Main content with image (bianco)
   const renderContent = (
-    <Container component={MotionViewport} sx={{ py: { xs: 10, md: 15 } }}>
-      <Grid container spacing={5} alignItems="center">
+    <Container component={MotionViewport} sx={{ py: { xs: 5, md: 8 } }}>
+      <Grid container spacing={4} alignItems="center">
         <Grid xs={12} md={6}>
-          <Stack spacing={4}>
-            <m.div variants={varFade().inLeft}>
-              <Typography variant="h3" sx={{ mb: 3, color: 'primary.contrastText', fontWeight: 700 }}>
-                {t('about.page.content.title')}
-              </Typography>
-            </m.div>
+          <m.div variants={varFade().inLeft}>
+            <Typography variant="h4" sx={{ mb: 2, color: 'primary.contrastText', fontWeight: 700 }}>
+              {t('about.page.content.title')}
+            </Typography>
 
-            <m.div variants={varFade().inLeft}>
-              <Typography 
-                variant="h6"
-                sx={{ 
-                  color: 'company.main',
-                  fontWeight: 500,
-                  mb: 3
-                }}
-              >
-                {t('about.page.content.subtitle')}
-              </Typography>
-            </m.div>
-
-            <m.div variants={varFade().inLeft}>
-              <HtmlText 
-                sx={{ 
-                  fontSize: { xs: '0.9rem', md: '1.1rem' },
-                  lineHeight: 1.6,
-                  color: alpha(theme.palette.primary.contrastText, 0.8)
-                }}
-              >
-                {t('about.page.content.description')}
-              </HtmlText>
-            </m.div>
-          </Stack>
+            <HtmlText 
+              sx={{ 
+                fontSize: { xs: '1rem', md: '1.1rem' },
+                lineHeight: 1.8,
+                color: alpha(theme.palette.primary.contrastText, 0.8)
+              }}
+            >
+              {t('about.page.content.description')}
+            </HtmlText>
+          </m.div>
         </Grid>
 
         <Grid xs={12} md={6}>
@@ -192,128 +175,142 @@ export default function ChiSiamoView() {
     </Container>
   );
 
-  // Expertise section (grigio neutro per alternanza)
+  // Expertise section
   const renderExpertise = (
-    <Box sx={{ py: { xs: 10, md: 15 }, position: 'relative', bgcolor: 'background.neutral' }}>
-      <Container>
-        <Grid container spacing={{ xs: 3, md: 5 }} alignItems="center">
-          <Grid xs={12} md={6}>
-            <m.div variants={varFade().inLeft}>
-              <Typography variant="h3" sx={{ mb: 3, color: 'primary.contrastText', fontWeight: 700 }}>
-                {t('about.page.expertise.title')}
-              </Typography>
+    <Container component={MotionViewport} sx={{ py: { xs: 5, md: 8 } }}>
+      <Grid container spacing={4} alignItems="center">
+        <Grid xs={12} md={6}>
+          <m.div variants={varFade().inLeft}>
+            <Box
+              component="img"
+              alt="Expertise in Security"
+              src="/assets/images/about2.jpg"
+              sx={{
+                width: { xs: '90%', md: '85%' },
+                height: { xs: 400, md: 520 },
+                objectFit: 'cover',
+                borderRadius: 2,
+                boxShadow: (theme) => theme.customShadows.z8,
+                mx: 'auto',
+                display: 'block',
+              }}
+            />
+          </m.div>
+        </Grid>
 
-              <HtmlText
-                sx={{
+        <Grid xs={12} md={6}>
+          <m.div variants={varFade().inRight}>
+            <HtmlText
+              variant="h4"
+              sx={{ mb: 2, color: 'primary.contrastText', fontWeight: 700 }}
+            >
+              {t('about.page.expertise.title')}
+            </HtmlText>
+
+            <HtmlText
+              sx={{
+                color: alpha(theme.palette.primary.contrastText, 0.8),
+                lineHeight: 1.8,
+                fontSize: { xs: '1rem', md: '1.1rem' },
+              }}
+            >
+              {t('about.page.expertise.description')}
+            </HtmlText>
+          </m.div>
+        </Grid>
+      </Grid>
+    </Container>
+  );
+
+  // Technology section
+  const renderTechnology = (
+    <Container component={MotionViewport} sx={{ py: { xs: 5, md: 8 } }}>
+      <Grid container spacing={4} alignItems="center">
+        <Grid xs={12} md={6}>
+          <Stack spacing={2} sx={{ textAlign: { xs: 'center', md: 'left' } }}>
+            <m.div variants={varFade().inLeft}>
+              <Typography variant="h4" sx={{ mb: 2, color: 'primary.contrastText', fontWeight: 700 }}>
+                {t('about.page.technology.title')}
+              </Typography>
+            </m.div>
+
+            <m.div variants={varFade().inLeft}>
+              <HtmlText 
+                sx={{ 
+                  fontSize: { xs: '1rem', md: '1.1rem' },
+                  lineHeight: 1.8,
                   color: alpha(theme.palette.primary.contrastText, 0.8),
-                  mb: 3,
-                  lineHeight: 1.6,
-                  fontSize: { xs: '0.9rem', md: '1.1rem' },
                 }}
               >
-                {t('about.page.expertise.description')}
+                {t('about.page.technology.description')}
               </HtmlText>
             </m.div>
-          </Grid>
-
-          <Grid xs={12} md={6}>
-            <m.div variants={varFade().inRight}>
-              <Box
-                component="img"
-                alt="Expertise in Security"
-                src="/assets/images/about2.jpg"
-                sx={{
-                  width: { xs: '90%', md: '85%' },
-                  height: { xs: 400, md: 520 },
-                  objectFit: 'cover',
-                  borderRadius: 2,
-                  boxShadow: (theme) => theme.customShadows.z8,
-                  mx: 'auto',
-                  display: 'block',
-                }}
-              />
-            </m.div>
-          </Grid>
+          </Stack>
         </Grid>
-      </Container>
-    </Box>
+
+        <Grid xs={12} md={6}>
+          <m.div variants={varFade().inRight}>
+            <Box
+              component="img"
+              alt="Advanced Technology"
+              src="/assets/images/team4.jpg"
+              sx={{
+                width: 1,
+                height: { xs: 280, md: 360 },
+                objectFit: 'cover',
+                borderRadius: 2,
+                boxShadow: (theme) => theme.customShadows.z8,
+              }}
+            />
+          </m.div>
+        </Grid>
+      </Grid>
+    </Container>
   );
 
-  // Technology section (bianco per alternanza)
-  const renderTechnology = (
-    <Box sx={{ py: { xs: 10, md: 15 } }}>
-      <Container component={MotionViewport}>
-        <Grid container spacing={{ xs: 3, md: 5 }} alignItems="center">
-          <Grid xs={12} md={6} order={{ xs: 2, md: 1 }}>
-            <m.div variants={varFade().inLeft}>
-              <Box
-                component="img"
-                alt="Advanced Technology"
-                src="/assets/images/team4.jpg"
-                sx={{
-                  width: 1,
-                  height: { xs: 280, md: 360 },
-                  objectFit: 'cover',
-                  borderRadius: 2,
-                  boxShadow: (theme) => theme.customShadows.z8,
-                }}
-              />
-            </m.div>
-          </Grid>
-
-          <Grid xs={12} md={6} order={{ xs: 1, md: 2 }}>
-            <Stack spacing={4} sx={{ textAlign: { xs: 'center', md: 'left' } }}>
-              <m.div variants={varFade().inUp}>
-                <Typography
-                  variant="overline"
-                  sx={{ color: 'company.main', fontWeight: 'fontWeightBold' }}
-                >
-                  {t('about.page.technology.overline')}
-                </Typography>
-              </m.div>
-
-              <m.div variants={varFade().inUp}>
-                <Typography variant="h3" sx={{ mb: 3, color: 'primary.contrastText', fontWeight: 700 }}>
-                  {t('about.page.technology.title')}
-                </Typography>
-              </m.div>
-
-              <m.div variants={varFade().inUp}>
-                <HtmlText 
-                  sx={{ 
-                    fontSize: { xs: '0.9rem', md: '1.1rem' },
-                    lineHeight: 1.6,
-                    color: alpha(theme.palette.primary.contrastText, 0.8),
-                  }}
-                >
-                  {t('about.page.technology.description')}
-                </HtmlText>
-              </m.div>
-            </Stack>
-          </Grid>
-        </Grid>
-      </Container>
-    </Box>
+  // Compliance section
+  const renderCompliance = (
+    <Container component={MotionViewport} sx={{ py: { xs: 5, md: 8 } }}>
+      <m.div variants={varFade().inUp}>
+        <HtmlText 
+          sx={{ 
+            fontSize: { xs: '1rem', md: '1.1rem' },
+            lineHeight: 1.8,
+            color: alpha(theme.palette.primary.contrastText, 0.8),
+            fontStyle: 'italic',
+            textAlign: 'center',
+            maxWidth: 900,
+            mx: 'auto',
+          }}
+        >
+          {t('about.page.compliance.description')}
+        </HtmlText>
+      </m.div>
+    </Container>
   );
 
-  // Team section (grigio neutro per alternanza)
+  // Team section
   const renderTeam = (
-    <Box sx={{ py: { xs: 10, md: 15 }, bgcolor: 'background.neutral' }}>
-      <Container component={MotionViewport}>
-        <Grid container spacing={5} alignItems="center">
-          <Grid xs={12} md={6}>
-            <Stack spacing={4}>
-              <m.div variants={varFade().inLeft}>
-                <Typography
-                  variant="overline"
-                  sx={{ color: 'company.main', fontWeight: 'fontWeightBold' }}
-                >
-                  {t('about.page.team.overline')}
-                </Typography>
-              </m.div>
+    <Container component={MotionViewport} sx={{ py: { xs: 5, md: 8 } }}>
+      <Grid container spacing={4} alignItems="center">
+        <Grid xs={12} md={6}>
+          <Stack spacing={2}>
+            <m.div variants={varFade().inLeft}>
+              <Typography
+                sx={{ 
+                  color: 'company.main', 
+                  fontWeight: 500,
+                  fontSize: { xs: '0.9rem', md: '1rem' },
+                  fontStyle: 'italic',
+                  mb: 1
+                }}
+              >
+                {t('about.page.team.overline')}
+              </Typography>
+            </m.div>
 
-              <m.div variants={varFade().inLeft}>
-                <Typography variant="h3" sx={{ mb: 3, color: 'primary.contrastText', fontWeight: 700 }}>
+            <m.div variants={varFade().inLeft}>
+              <Typography variant="h4" sx={{ mb: 2, color: 'primary.contrastText', fontWeight: 700 }}>
                   {t('about.page.team.title')}
                 </Typography>
               </m.div>
@@ -344,88 +341,83 @@ export default function ChiSiamoView() {
           </Grid>
         </Grid>
       </Container>
-    </Box>
   );
 
-  // Standards section (bianco per alternanza) 
+  // Standards section
   const renderStandards = (
-    <Box sx={{ py: { xs: 10, md: 15 } }}>
-      <Container component={MotionViewport}>
-        <Grid container spacing={5} alignItems="center">
-          <Grid xs={12} md={6}>
-            <m.div variants={varFade().inLeft}>
-              <Image
-                alt="Standards Oracle"
-                src="/assets/images/image9.jpeg"
-                ratio="4/3"
-                sx={{ borderRadius: 2 }}
-              />
-            </m.div>
-          </Grid>
-
-          <Grid xs={12} md={6}>
-            <Stack spacing={4}>
-              <m.div variants={varFade().inRight}>
-                <Typography
-                  variant="overline"
-                  sx={{ 
-                    color: 'company.main', 
-                    fontWeight: 'fontWeightBold'
-                  }}
-                >
-                  {t('about.page.standards.overline')}
-                </Typography>
-              </m.div>
-
-              <m.div variants={varFade().inRight}>
-                <Typography 
-                  variant="h3" 
-                  sx={{ 
-                    mb: 3,
-                    color: 'primary.contrastText',
-                    fontWeight: 700
-                  }}
-                >
-                  {t('about.page.standards.title')}
-                </Typography>
-              </m.div>
-
-              <m.div variants={varFade().inRight}>
-                <HtmlText 
-                  sx={{ 
-                    fontSize: { xs: '0.9rem', md: '1.1rem' },
-                    lineHeight: 1.6,
-                    color: alpha(theme.palette.primary.contrastText, 0.8)
-                  }}
-                >
-                  {t('about.page.standards.description')}
-                </HtmlText>
-              </m.div>
-            </Stack>
-          </Grid>
+    <Container component={MotionViewport} sx={{ py: { xs: 5, md: 8 } }}>
+      <Grid container spacing={4} alignItems="center">
+        <Grid xs={12} md={6}>
+          <m.div variants={varFade().inLeft}>
+            <Image
+              alt="Standards Oracle"
+              src="/assets/images/image9.jpeg"
+              ratio="4/3"
+              sx={{ borderRadius: 2 }}
+            />
+          </m.div>
         </Grid>
-      </Container>
-    </Box>
+
+        <Grid xs={12} md={6}>
+          <Stack spacing={2}>
+            <m.div variants={varFade().inRight}>
+              <Typography
+                sx={{ 
+                  color: 'company.main', 
+                  fontWeight: 500,
+                  fontSize: { xs: '0.9rem', md: '1rem' },
+                  fontStyle: 'italic',
+                  mb: 1
+                }}
+              >
+                {t('about.page.standards.overline')}
+              </Typography>
+            </m.div>
+
+            <m.div variants={varFade().inRight}>
+              <Typography 
+                variant="h4" 
+                sx={{ 
+                  mb: 2,
+                  color: 'primary.contrastText',
+                  fontWeight: 700
+                }}
+              >
+                {t('about.page.standards.title')}
+              </Typography>
+            </m.div>
+
+            <m.div variants={varFade().inRight}>
+              <HtmlText 
+                sx={{ 
+                  fontSize: { xs: '1rem', md: '1.1rem' },
+                  lineHeight: 1.8,
+                  color: alpha(theme.palette.primary.contrastText, 0.8)
+                }}
+              >
+                {t('about.page.standards.description')}
+              </HtmlText>
+            </m.div>
+          </Stack>
+        </Grid>
+      </Grid>
+    </Container>
   );
 
-  // Call to action (grigio neutro per alternanza)
+  // Call to action
   const renderCTA = (
-    <Box sx={{ py: { xs: 10, md: 15 }, bgcolor: 'background.neutral' }}>
-      <Container component={MotionViewport}>
-        <m.div variants={varFade().inUp}>
-          <Box
-            sx={{
-              textAlign: 'center',
-              p: { xs: 4, md: 6 },
-              borderRadius: 2,
-              // backgroundColor: alpha(theme.palette.company.main, 0.08),
-            }}
-          >
-          <Typography variant="h3" sx={{ mb: 3, color: 'primary.contrastText', fontWeight: 700 }}>
+    <Container component={MotionViewport} sx={{ py: { xs: 5, md: 8 } }}>
+      <m.div variants={varFade().inUp}>
+        <Box
+          sx={{
+            textAlign: 'center',
+          }}
+        >
+          <Typography variant="h4" sx={{ mb: 2, color: 'primary.contrastText', fontWeight: 700 }}>
             {t('about.page.cta.title')}
           </Typography>
           
-          <Typography sx={{ fontSize: { xs: '0.9rem', md: '1.1rem' }, mb: 4, maxWidth: '600px', mx: 'auto', lineHeight: 1.6, color: alpha(theme.palette.primary.contrastText, 0.8) }}>
+          <Typography sx={{ fontSize: { xs: '1rem', md: '1.1rem' }, mb: 3, maxWidth: '600px', mx: 'auto', lineHeight: 1.8, color: alpha(theme.palette.primary.contrastText, 0.8) }}>
             {t('about.page.cta.description')}
           </Typography>
           
@@ -446,21 +438,23 @@ export default function ChiSiamoView() {
             startIcon={<Iconify icon="carbon:send" />}
           >
             {t('about.page.cta.button')}
-            </Button>
-          </Box>
-        </m.div>
-      </Container>
-    </Box>
-  );  return (
-    <>
+          </Button>
+        </Box>
+      </m.div>
+    </Container>
+  );
+
+  return (
+    <MainLayout>
       {renderHero}
-      {renderBreadcrumbs}
-      {renderContent}
-      {renderExpertise}
-      {renderTechnology}
-      {renderTeam}
-      {renderStandards}
-      {renderCTA}
-    </>
+      <Box sx={{ bgcolor: 'background.neutral' }}>
+        {renderBreadcrumbs}
+        {renderContent}
+        {renderExpertise}
+        {renderTechnology}
+        {renderCompliance}
+        {renderCTA}
+      </Box>
+    </MainLayout>
   );
 }

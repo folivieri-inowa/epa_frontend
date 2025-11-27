@@ -73,7 +73,7 @@
   "home": {
     "hero": {
       "title": "Oracle Executive Protection",
-      "subtitle": "See the invisible and do the impossible",
+      "subtitle": "See the invisible, do the impossible",
       "description": "Elite protection for an ever-evolving world",
       "subdescription": "Founded on experience, driven by innovation: we protect your world with discretion and professionalism, wherever you are.",
       "badge": "Global security leaders",
@@ -91,11 +91,14 @@
     },
     "split_section": {
       "title": "Travel Risk Management",
-      "description": "Oracle Executive Protection represents one of the most important international realities in Travel Risk Management. <br /><br /> We offer an excellent service, highly personalized to ensure that every trip of yours: business or vacation, anywhere in the world, is safe, smooth and worry-free. <br /><br />",
+      "quote": "Your journey, anywhere in the world, must be perfect. We make it safe.",
+      "description": "Through the experience of our Operators and Managers and with the advanced technology at our disposal, we are global leaders in Travel Risk Management. <br /><br /> We offer excellent, tailored solutions to make every trip of yours – business or pleasure – safe, smooth and worry-free, anywhere in the world.",
       "button": "Learn More"
     },
     "pillars": {
-      "title": "The 4 Pillars of Our Philosophy:",
+      "overline": "Our Philosophy",
+      "title": "The 4 Pillars of Oracle Security",
+      "subtitle": "Our task is to \"Predict the future\". Solving problems when they manifest is already too late.",
       "items": [
         {
           "title": "Preventive Security:",
@@ -127,6 +130,7 @@
     },
     "split_section_reversed": {
       "title": "VIP Events",
+      "quote": "We protect your guests, your event, your reputation.",
       "description": "We guarantee discrete and elite security for exclusive events and high-profile VIP executive protection. <br /><br /> From planning to execution, every detail is studied with professionalism and precision. We protect your guests, their reputation and every valuable communication with cutting-edge technology and over 30 years of experience in anti-terrorism and security.",
       "button": "Learn More"
     },
@@ -142,7 +146,8 @@
     },
     "aboutSection": {
       "title": "About Us",
-      "description": "Oracle - Executive Protection is a leading company in consulting, analysis and risk mitigation, specialized in the security, defense and physical, technological and communications protection sector.",
+      "subtitle": "Founded on the experience of those who have served in the most complex and prestigious contexts in the world. Driven by the innovation of those who look to the future of security. We protect your world with discretion and professionalism, wherever you are.",
+      "description": "Oracle - Executive Protection is a leader in consulting, analysis and risk mitigation, offering physical, technological and communications security solutions for VIPs, companies and exclusive events.",
       "activities_title": "What we do:",
       "activities": [
         "Risk Analysis and Mitigation",
@@ -237,18 +242,21 @@
       },
       "content": {
         "title": "Oracle Executive Protection",
-        "subtitle": "Founded on experience, driven by innovation",
-        "description": "Oracle - Executive Protection is a global reference point in the field of Risk Analysis and Mitigation. <br /><br /> We specialize in: <ul><li>Security Management</li><li>Travel Risk Management</li><li>High-value VIP Events</li><li>Executive Protection</li><li>Anti-terrorism and anti-crime Analysis</li><li>Counter surveillance</li><li>Environmental debugging and encrypted communications</li></ul> As one of the first Global security agencies in Europe to develop Travel Risk Management, we collaborate with an international network of partners to ensure impeccable protection in every scenario."
+        "subtitle": "",
+        "description": "<span class='gold'>Oracle – Executive Protection</span> is an international reference point in the field of <span class='gold'>Risk Analysis and Mitigation</span>, specializing in <span class='gold'>Security Management, Travel Risk Management, VIP Events, Executive Protection, Diplomatic Protection and Counter-Terrorism</span>.<br/><br/>We were <span class='gold'>one of the first global security Agencies in Europe</span> to deal with <span class='gold'>Travel Risk Management</span>, becoming leaders thanks to <span class='gold'>national and international partnerships and collaborations</span>, institutional and private, in the <span class='gold'>most complex contexts</span> — both <span class='gold'>high risk</span> and <span class='gold'>ultimate luxury</span>.<br/><br/><span class='gold'>Our areas of excellence</span><ul><li>Risk Analysis and Mitigation</li><li>Security Management</li><li>Travel Risk Management<ul><li>Executive Protection</li><li>VIP Security Event</li><li>Diplomatic Protection</li><li>Critical Infrastructure Protection</li><li>Investigations</li></ul></li><li>Counter-surveillance</li><li>Environmental Sweeps</li><li>Encrypted Communications</li><li>Counter-Terrorism Analysis</li></ul>"
       },
       "expertise": {
         "overline": "Our Team",
-        "title": "Global security professionals",
-        "description": "Our main strength is absolutely the Team. <br /><br /> A team with an unparalleled synergy between prestigious academic certifications and field experience, strategic Intelligence and Cybersecurity. <br /><br /> Our Team is composed of (Ret.) Operators from the Armed Forces and Law Enforcement, Global Security Operators, Analysts and Investigators. <br /><br /> We boast Operators and Analysts with international experience in global security operations, specialized in physical protection and management of high-risk contexts, experts in Counter-Terrorism and anti-crime, field medicine, first aid and natural emergency management. <br /><br /> Each of our security operators is trained according to the highest international Operational and Academic standards to ensure a smooth experience, maintaining security that is always professional, functional, elegant and discreet."
+        "title": "THE TEAM",
+        "description": "A know-how of <span class='gold'>over 30 years of experience</span> and a Team with <span class='gold'>unparalleled synergy</span> between <span class='gold'>prestigious academic certifications, licenses and field experience</span>.<br/><br/>Our Team is composed of:<ul><li><span class='gold'>Operators (Ret.) from the Armed Forces and Law Enforcement</span> (<em>Carabinieri, State Police, Finance Guard, Army, Navy, Air Force, Special Units</em>)</li><li><span class='gold'>Global Security Operators</span> with international experience in <span class='gold'>VIP and Diplomatic Executive Protection</span>, management of <span class='gold'>high-risk contexts</span>, infrastructures and sensitive sites</li><li><span class='gold'>Risk Analysts and Private Investigators</span> with <span class='gold'>Public Security License</span></li><li><span class='gold'>Specialists in Strategic Intelligence and Cybersecurity</span></li><li><span class='gold'>Experts in Counter-Terrorism, Anti-crime and Counter-surveillance</span></li><li><span class='gold'>Professionals in Field Medicine, Tactical First Aid and Natural Emergency Management</span></li></ul>Each of our security operators is trained according to the highest international Operational and Academic standards to guarantee a smooth experience, maintaining always professional, functional, elegant and discreet security."
       },
       "technology": {
-        "overline": "Advanced technology",
+        "overline": "",
         "title": "At the forefront of security",
-        "description": "Oracle - Executive Protection goes beyond physical security, integrating cutting-edge technologies for predictive and proactive real-time protection. <br /><br /> We use: <ul><li>OSINT and CLOSINT analysis</li><li>Integrated Artificial Intelligence systems</li><li>Encrypted communications</li><li>Environmental debugging and advanced counter-surveillance systems</li><li>UAV and tracking systems</li></ul> Our task is to \"Predict the future\"! Solving problems when they manifest is already too late. <br /><br /> Our mission is to ensure the safety of our clients with discretion, innovation and a personalized functional approach."
+        "description": "Oracle - Executive Protection goes beyond physical security, integrating cutting-edge technologies for predictive and proactive real-time protection.<br/><br/>We use:<ul><li><span class='gold'>OSINT and CLOSINT Analysis</span></li><li>Integrated <span class='gold'>Artificial Intelligence</span> Systems</li><li><span class='gold'>Encrypted Communications</span></li><li><span class='gold'>Environmental Sweeps and Advanced Counter-surveillance Systems</span></li><li><span class='gold'>UAV and Tracking Systems</span></li></ul>Our mission is to ensure the safety of our clients with discretion, innovation and a personalized functional approach."
+      },
+      "compliance": {
+        "description": "In full compliance with current Italian legislation, Oracle-EP does not offer professional figures such as bodyguards, PSD (Protective Security Detail) or Close Protection Officers on the national market. The company instead operates through a team of highly qualified and specialized <span class='gold'>Risk Analysts and Private Investigators</span>, dedicated to constant monitoring — on-site and remotely — of the evolution of <span class='gold'>Risk Assessment and Risk Management, Counter-surveillance and pro-active security</span> processes.<br/><br/>This activity, fundamental in <span class='gold'>Travel Risk Management (TRM)</span> contexts, allows for timely identification of risk level variations and the adoption of adequate prevention and mitigation measures. All operations are carried out in full compliance with the highest international standards, particularly the <span class='gold'>UNI ISO 31000:2018 and UNI ISO 31030:2021</span> standards."
       },
       "team": {
         "overline": "Our team",

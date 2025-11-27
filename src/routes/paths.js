@@ -23,7 +23,7 @@ export const paths = {
   //
   security_management: '/security-management',
   hotel_security_management: '/hotel-security-management',
-  luxury_security: '/luxury-security',
+  luxury_security: '/contro-sorveglianza',
   risk_travel_management: '/risk-travel-management',
   travel_risk_management: '/travel-risk-management',
   protezione_strategica: '/protezione-strategica',

@@ -18,6 +18,7 @@ import Link from '@mui/material/Link';
 import { RouterLink } from 'src/routes/components';
 import { varFade, MotionViewport } from 'src/components/animate';
 import Iconify from 'src/components/iconify';
+import MainLayout from 'src/layouts/main';
 
 import ContactHero from '../contact-hero';
 import ContactForm from '../contact-form';
@@ -79,7 +80,7 @@ export default function ContactView() {
     <Box
       sx={{
         py: 2,
-        bgcolor: theme.palette.background.neutral,
+        bgcolor: '#161C24',
       }}
     >
       <Container>
@@ -95,7 +96,7 @@ export default function ContactView() {
 
   // Contact info cards
   const renderContactInfo = (
-    <Container component={MotionViewport} sx={{ py: { xs: 6, md: 8 } }}>
+    <Container component={MotionViewport} sx={{ py: { xs: 5, md: 8 } }}>
       <m.div variants={varFade().inUp}>
         <Typography
           variant="overline"
@@ -113,10 +114,12 @@ export default function ContactView() {
 
       <m.div variants={varFade().inUp}>
         <Typography 
-          variant="h3" 
+          variant="h4" 
           sx={{ 
             textAlign: 'center',
-            mb: 6
+            mb: 5,
+            color: 'primary.contrastText',
+            fontWeight: 700
           }}
         >
           {t('contact.page.info.title')}
@@ -182,7 +185,10 @@ export default function ContactView() {
 
   // Why contact us section
   const renderWhyContactUs = (
-    <Box sx={{ py: { xs: 6, md: 8 }, bgcolor: theme.palette.background.neutral }}>
+    <Box sx={{ 
+      py: { xs: 5, md: 8 }, 
+      bgcolor: '#1A2332',
+    }}>
       <Container component={MotionViewport}>
         <m.div variants={varFade().inUp}>
           <Typography
@@ -201,10 +207,12 @@ export default function ContactView() {
 
         <m.div variants={varFade().inUp}>
           <Typography 
-            variant="h3" 
+            variant="h4" 
             sx={{ 
               textAlign: 'center',
-              mb: 2
+              mb: 2,
+              color: 'primary.contrastText',
+              fontWeight: 700
             }}
           >
             {t('contact.page.why.title')}
@@ -214,12 +222,13 @@ export default function ContactView() {
         <m.div variants={varFade().inUp}>
           <Typography 
             sx={{ 
-              fontSize: '1.2rem',
+              fontSize: { xs: '1rem', md: '1.1rem' },
               textAlign: 'center',
               maxWidth: '700px',
               mx: 'auto',
-              mb: 6,
-              color: 'text.secondary'
+              mb: 5,
+              lineHeight: 1.8,
+              color: alpha(theme.palette.primary.contrastText, 0.8)
             }}
           >
             {t('contact.page.why.subtitle')}
@@ -231,8 +240,8 @@ export default function ContactView() {
 
   // Main form section
   const renderMainForm = (
-    <Container sx={{ py: { xs: 8, md: 12 } }}>
-      <Grid container spacing={8} alignItems="center">
+    <Container sx={{ py: { xs: 5, md: 8 } }}>
+      <Grid container spacing={6} alignItems="center">
         {/* Form Column */}
         <Grid xs={12} md={7}>
           <ContactForm />
@@ -248,10 +257,10 @@ export default function ContactView() {
               >
                 {t('contact.page.form.overline')}
               </Typography>
-              <Typography variant="h4" sx={{ mt: 1, mb: 2 }}>
+              <Typography variant="h4" sx={{ mt: 1, mb: 2, fontWeight: 700 }}>
                 {t('contact.page.form.title')}
               </Typography>
-              <Typography sx={{ color: 'text.secondary', fontSize: '1.1rem' }}>
+              <Typography sx={{ color: alpha(theme.palette.primary.contrastText, 0.8), fontSize: { xs: '1rem', md: '1.1rem' }, lineHeight: 1.8 }}>
                 {t('contact.page.form.description')}
               </Typography>
             </Box>
@@ -268,7 +277,7 @@ export default function ContactView() {
                 <Link 
                   href="tel:+393929264907" 
                   sx={{ 
-                    fontSize: '1.1rem',
+                    fontSize: { xs: '1rem', md: '1.1rem' },
                     fontWeight: 'fontWeightMedium',
                     textDecoration: 'none',
                     color: 'text.primary',
@@ -286,12 +295,14 @@ export default function ContactView() {
   );
 
   return (
-    <>
+    <MainLayout>
       <ContactHero />
       {renderBreadcrumbs}
-      {renderContactInfo}
-      {renderWhyContactUs}
-      {renderMainForm}
-    </>
+      <Box sx={{ bgcolor: '#1A2332' }}>
+        {renderContactInfo}
+        {renderWhyContactUs}
+        {renderMainForm}
+      </Box>
+    </MainLayout>
   );
 }

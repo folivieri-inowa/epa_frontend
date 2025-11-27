@@ -1,3 +1,4 @@
+import PageWithLoading from 'src/components/page-with-loading';
 import { EventiView } from 'src/sections/eventi/view';
 
 // ----------------------------------------------------------------------
@@ -9,5 +10,9 @@ export const metadata = {
 };
 
 export default function EventiPage() {
-  return <EventiView />;
+  return (
+    <PageWithLoading>
+      <EventiView />
+    </PageWithLoading>
+  );
 }

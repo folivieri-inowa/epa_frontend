@@ -8,12 +8,14 @@ import { usePathname } from 'src/routes/hooks';
 
 import Footer from './footer';
 import Header from './header';
+import StandardsPreFooter from 'src/components/standards-prefooter';
 
 // ----------------------------------------------------------------------
 
 export default function MainLayout({ children }) {
   const pathname = usePathname();
   const homePage = pathname === '/';
+  const isPrivacyPage = pathname === '/privacy-policy';
 
   return (
     <Box sx={{ display: 'flex', flexDirection: 'column', height: 1 }}>
@@ -30,6 +32,8 @@ export default function MainLayout({ children }) {
       >
         {children}
       </Box>
+      
+      {!isPrivacyPage && <StandardsPreFooter />}
       <Footer />
     </Box>
   );

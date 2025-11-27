@@ -33,7 +33,7 @@ export const getNavConfig = (t) => [
     icon: <Iconify icon="mdi:shield-account" />,
   },
   {
-    title: t('navigation.luxury_security'),
+    title: t('navigation.counter_surveillance'),
     path: paths.luxury_security,
     icon: <Iconify icon="mdi:security" />,
   }

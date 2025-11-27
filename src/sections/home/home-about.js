@@ -39,7 +39,7 @@ export default function HomeAbout() {
     <Container
       component={MotionViewport}
       sx={{
-        py: { xs: 8, md: 12 },
+        py: { xs: 6, md: 10 },
       }}
     >
       <Grid container spacing={4} alignItems="stretch">
@@ -52,8 +52,8 @@ export default function HomeAbout() {
               sx={{ 
                 borderRadius: 2, 
                 boxShadow: shadow,
-                height: { xs: 300, sm: 400, md: '100%' },
-                minHeight: { md: 500 },
+                height: { xs: 250, sm: 320, md: '100%' },
+                minHeight: { md: 380 },
                 objectFit: 'cover'
               }}
             />
@@ -62,18 +62,31 @@ export default function HomeAbout() {
 
         {/* Text content */}
         <Grid xs={12} md={6}>
-          <Stack spacing={3} sx={{ height: '100%', justifyContent: 'center' }}>
+          <Stack spacing={2} sx={{ height: '100%', justifyContent: 'center' }}>
             <m.div variants={varFade().inRight}>
-              <Typography variant="h3" sx={{ mb: 3, color: 'primary.contrastText', fontWeight: 700 }}>
+              <Typography variant="h4" sx={{ mb: 2, color: 'primary.contrastText', fontWeight: 700 }}>
                 {t('home.aboutSection.title')}              
               </Typography>
             </m.div>
 
             <m.div variants={varFade().inRight}>
+              <Typography sx={{ 
+                fontSize: { xs: '0.9rem', md: '1rem' },
+                color: 'company.main',
+                lineHeight: 1.6,
+                fontWeight: 500,
+                fontStyle: 'italic',
+                mb: 1
+              }}>
+                {t('home.aboutSection.subtitle')}
+              </Typography>
+            </m.div>
+
+            <m.div variants={varFade().inRight}>
               <HtmlText sx={{ 
-                fontSize: { xs: '0.9rem', md: '1.1rem' },
+                fontSize: { xs: '1rem', md: '1.1rem' },
                 color: alpha(theme.palette.primary.contrastText, 0.8),
-                lineHeight: 1.6
+                lineHeight: 1.8
               }}>
                 {t('home.aboutSection.description')}
               </HtmlText>
@@ -84,9 +97,9 @@ export default function HomeAbout() {
               <Typography 
                 variant="h6" 
                 sx={{ 
-                  mb: 2, 
-                  mt: 2,
-                  fontSize: { xs: '1.1rem', md: '1.2rem' },
+                  mb: 1, 
+                  mt: 1,
+                  fontSize: { xs: '1rem', md: '1.1rem' },
                   fontWeight: 'bold',
                   color: 'company.main'
                 }}
@@ -98,7 +111,7 @@ export default function HomeAbout() {
                 pl: 2, 
                 margin: 0,
                 '& li': {
-                  fontSize: { xs: '0.9rem', md: '1rem' },
+                  fontSize: { xs: '1rem', md: '1.1rem' },
                   mb: 0.5,
                   color: alpha(theme.palette.primary.contrastText, 0.8)
                 }
@@ -118,7 +131,7 @@ export default function HomeAbout() {
                 variant="contained"
                 endIcon={<Iconify icon="carbon:chevron-right" />}
                 sx={{
-                  mt: 3,
+                  mt: 2,
                   bgcolor: 'company.main',
                   color: 'common.black',
                   '&:hover': {

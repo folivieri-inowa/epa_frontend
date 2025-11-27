@@ -27,7 +27,7 @@ export default function ContactHero({title, subtitle}) {
           width: '100%',
           height: '100%',
           position: 'absolute',
-          backgroundColor: alpha(theme.palette.grey[900], 0.6),
+          backgroundColor: alpha('#1A2332', 0.7),
         },
       }}
     >
@@ -40,29 +40,33 @@ export default function ContactHero({title, subtitle}) {
             textAlign: { xs: 'center', md: 'left' },
             pt: { xs: 15, md: 0 },
             pb: { xs: 8, md: 4 },
+            px: { xs: 2, md: 0 },
           }}
         >
           <Typography 
             variant="h1" 
             component="h1" 
             sx={{ 
-              color: 'common.white', 
-              textTransform: 'uppercase', 
+              color: 'primary.contrastText', 
               mb: 3,
               fontSize: { xs: '2rem', sm: '2.5rem', md: '3rem', lg: '3.5rem' },
-              lineHeight: { xs: 1.2, md: 1.1 }
+              fontWeight: 700,
+              fontFamily: 'Orbitron, Arial, sans-serif',
             }}
           >
             {t('contact.hero.title')}
           </Typography>
 
           <Typography
-            variant="h4"
+            variant="h6"
             sx={{
               color: 'common.white',
-              fontWeight: theme.typography.fontWeightMedium,
-              fontSize: { xs: '1rem', sm: '1.1rem', md: '1.25rem' },
-              lineHeight: { xs: 1.4, md: 1.3 },
+              mb: 2,
+              textAlign: 'left',
+              textShadow: '2px 2px 4px rgba(0,0,0,0.5)',
+              fontFamily: theme.typography.fontSecondaryFamily,
+              letterSpacing: 2,
+              fontWeight: 600,
               maxWidth: { xs: '100%', md: '80%' }
             }}
           >

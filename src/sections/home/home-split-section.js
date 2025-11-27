@@ -23,7 +23,15 @@ export default function HomeSplitSection() {
 
   return (
     <Box component={MotionViewport} sx={{ width: '100%' }}>
-      <Grid container sx={{ minHeight: { xs: 'auto', md: '70vh' } }}>
+      {/* Linea divisoria orizzontale */}
+      <Box
+        sx={{
+          width: '100%',
+          height: '1px',
+          bgcolor: 'divider',
+        }}
+      />
+      <Grid container sx={{ minHeight: { xs: 'auto', md: '55vh' } }}>
         {/* Box con testo e sfondo colorato */}
         <Grid item xs={12} md={6}>
           <Box
@@ -34,16 +42,16 @@ export default function HomeSplitSection() {
               justifyContent: 'center',
               bgcolor: 'background.neutral', // Puoi cambiare questo colore
               py: { xs: 8, md: 0 },
-              px: { xs: 3, md: 6 },
+              px: { xs: 3, md: 5 },
             }}
           >
             <Box sx={{ maxWidth: 480, textAlign: 'center' }}>
               <m.div variants={varFade().inUp}>
                 <Typography
-                  variant="h3"
+                  variant="h4"
                   sx={{
                     color: 'primary.contrastText',
-                    mb: 3,
+                    mb: 2,
                     fontWeight: 700,
                   }}
                 >
@@ -52,11 +60,26 @@ export default function HomeSplitSection() {
               </m.div>
 
               <m.div variants={varFade().inUp}>
+                <Typography
+                  sx={{
+                    fontSize: { xs: '1rem', md: '1.1rem' },
+                    color: 'company.main',
+                    fontWeight: 600,
+                    fontStyle: 'italic',
+                    mb: 2,
+                    lineHeight: 1.4,
+                  }}
+                >
+                  "{t('home.split_section.quote')}"
+                </Typography>
+              </m.div>
+
+              <m.div variants={varFade().inUp}>
                 <HtmlText
                   sx={{
-                    fontSize: { xs: '0.9rem', md: '1.1rem' },
+                    fontSize: { xs: '1rem', md: '1.1rem' },
                     color: alpha(theme.palette.primary.contrastText, 0.8),
-                    lineHeight: 1.6,
+                    lineHeight: 1.8,
                     whiteSpace: 'pre-line',
                   }}
                 >
@@ -73,7 +96,7 @@ export default function HomeSplitSection() {
                   variant="contained"
                   endIcon={<Iconify icon="carbon:chevron-right" />}
                   sx={{
-                    mt: 3,
+                    mt: 2,
                     bgcolor: 'company.main',
                     color: 'common.black',
                     '&:hover': {
@@ -93,7 +116,7 @@ export default function HomeSplitSection() {
         <Grid item xs={12} md={6}>
           <Box
             sx={{
-              height: { xs: 300, md: '100%' },
+              height: { xs: 220, md: '100%' },
               backgroundImage: 'url(/assets/images/1675965408174.png)', // Travel Risk Management
               backgroundSize: 'cover',
               backgroundPosition: 'center',

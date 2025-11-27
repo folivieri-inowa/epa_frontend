@@ -23,7 +23,7 @@ export default function HomeLuxurySecuritySection() {
 
   return (
     <Box component={MotionViewport} sx={{ width: '100%' }}>
-      <Grid container sx={{ minHeight: { xs: 'auto', md: '70vh' } }}>
+      <Grid container sx={{ minHeight: { xs: 'auto', md: '50vh' } }}>
         {/* Box con testo e sfondo colorato - Prima posizione */}
         <Grid item xs={12} md={6}>
           <Box
@@ -33,18 +33,18 @@ export default function HomeLuxurySecuritySection() {
               alignItems: 'center',
               justifyContent: 'center',
               bgcolor: 'background.neutral',
-              py: { xs: 8, md: 0 },
-              px: { xs: 3, md: 6 },
+              py: { xs: 5, md: 0 },
+              px: { xs: 3, md: 5 },
             }}
           >
             <Box sx={{ maxWidth: 480, textAlign: 'center' }}>
               <m.div variants={varFade().inUp}>
                 <Typography
-                  variant="h3"
+                  variant="h4"
                   sx={{
                     color: 'secondary.contrastText',
-                    mb: 3,
-                    mt: 3,
+                    mb: 2,
+                    mt: 2,
                     fontWeight: 700,
                     px: 2,
                   }}
@@ -56,12 +56,12 @@ export default function HomeLuxurySecuritySection() {
               <m.div variants={varFade().inUp}>
                 <Typography
                   sx={{
-                    fontSize: { xs: '0.9rem', md: '1.1rem' },
+                    fontSize: { xs: '1rem', md: '1.1rem' },
                     color: alpha(theme.palette.secondary.contrastText, 0.8),
-                    lineHeight: 1.6,
+                    lineHeight: 1.8,
                     whiteSpace: 'pre-line',
                     px: 2,
-                    mb: 2,
+                    mb: 1,
                   }}
                 >
                   {t('home.luxury_security_section.description')}
@@ -77,8 +77,8 @@ export default function HomeLuxurySecuritySection() {
                   variant="contained"
                   endIcon={<Iconify icon="carbon:chevron-right" />}
                   sx={{
-                    mt: 4,
-                    mb: 3,
+                    mt: 2,
+                    mb: 2,
                     bgcolor: 'company.main',
                     color: 'common.black',
                     '&:hover': {
@@ -98,7 +98,7 @@ export default function HomeLuxurySecuritySection() {
         <Grid item xs={12} md={6}>
           <Box
             sx={{
-              height: { xs: 300, md: '100%' },
+              height: { xs: 220, md: '100%' },
               backgroundImage: 'url(/assets/images/ab5b15_d2c841fdde8743b3b4eff80254c92661~mv2.avif)',
               backgroundSize: 'cover',
               backgroundPosition: 'center',

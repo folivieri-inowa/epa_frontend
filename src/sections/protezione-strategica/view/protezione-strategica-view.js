@@ -25,6 +25,7 @@ import { varFade, MotionViewport } from 'src/components/animate';
 import Iconify from 'src/components/iconify';
 import Image from 'src/components/image';
 import HtmlText from 'src/components/html-text';
+import MainLayout from 'src/layouts/main';
 
 // ----------------------------------------------------------------------
 
@@ -49,7 +50,7 @@ export default function ProtezioneStrategicaView() {
           width: '100%',
           height: '100%',
           position: 'absolute',
-          backgroundColor: alpha(theme.palette.grey[900], 0.6),
+          backgroundColor: alpha('#1A2332', 0.7),
         },
       }}
     >
@@ -128,7 +129,7 @@ export default function ProtezioneStrategicaView() {
     <Box
       sx={{
         py: 2,
-        bgcolor: theme.palette.background.neutral,
+        bgcolor: '#161C24',
       }}
     >
       <Container>
@@ -144,13 +145,13 @@ export default function ProtezioneStrategicaView() {
 
   // Main content section (bianco)
   const renderContent = (
-    <Container component={MotionViewport} sx={{ py: { xs: 10, md: 15 } }}>
-      <Grid container spacing={5} alignItems="center">
+    <Container component={MotionViewport} sx={{ py: { xs: 5, md: 8 } }}>
+      <Grid container spacing={4} alignItems="center">
         <Grid xs={12} md={7}>
-          <Stack spacing={4}>
+          <Stack spacing={3}>
             <m.div variants={varFade().inLeft}>
               <Typography 
-                variant="h3" 
+                variant="h4" 
                 sx={{ 
                   mb: 3,
                   color: theme.palette.primary.contrastText,
@@ -164,10 +165,10 @@ export default function ProtezioneStrategicaView() {
             <m.div variants={varFade().inLeft}>
               <HtmlText 
                 sx={{ 
-                  fontSize: { xs: '0.9rem', md: '1.1rem' },
-                  lineHeight: 1.6,
+                  fontSize: { xs: '1rem', md: '1.1rem' },
+                  lineHeight: 1.8,
                   color: alpha(theme.palette.primary.contrastText, 0.8),
-                  mb: 4,
+                  mb: 3,
                   fontWeight: 400
                 }}
               >
@@ -178,10 +179,10 @@ export default function ProtezioneStrategicaView() {
             <m.div variants={varFade().inLeft}>
               <HtmlText 
                 sx={{ 
-                  fontSize: { xs: '0.9rem', md: '1.1rem' },
-                  lineHeight: 1.6,
+                  fontSize: { xs: '1rem', md: '1.1rem' },
+                  lineHeight: 1.8,
                   color: alpha(theme.palette.primary.contrastText, 0.8),
-                  mb: 3,
+                  mb: 2,
                   fontWeight: 400
                 }}
               >
@@ -192,10 +193,10 @@ export default function ProtezioneStrategicaView() {
             <m.div variants={varFade().inLeft}>
               <HtmlText 
                 sx={{ 
-                  fontSize: { xs: '0.9rem', md: '1.1rem' },
-                  lineHeight: 1.6,
+                  fontSize: { xs: '1rem', md: '1.1rem' },
+                  lineHeight: 1.8,
                   color: alpha(theme.palette.primary.contrastText, 0.8),
-                  mb: 3,
+                  mb: 2,
                   fontWeight: 400
                 }}
               >
@@ -222,11 +223,10 @@ export default function ProtezioneStrategicaView() {
     </Container>
   );
 
-  // Overview section with services list (grigio neutro per alternanza)
+  // Overview section with services list
   const renderOverview = (
-    <Box sx={{ py: { xs: 10, md: 15 }, bgcolor: 'background.neutral' }}>
-      <Container component={MotionViewport}>
-        <Grid container spacing={{ xs: 3, md: 5 }} alignItems="center">
+    <Container component={MotionViewport} sx={{ py: { xs: 5, md: 8 } }}>
+        <Grid container spacing={4} alignItems="center">
           <Grid xs={12} md={6}>
             <m.div variants={varFade().inLeft}>
               <Image
@@ -244,7 +244,7 @@ export default function ProtezioneStrategicaView() {
           <Grid xs={12} md={6}>
             <m.div variants={varFade().inRight}>
               <Typography 
-                variant="h3" 
+                variant="h4" 
                 sx={{ 
                   mb: 3,
                   color: theme.palette.primary.contrastText,
@@ -257,9 +257,9 @@ export default function ProtezioneStrategicaView() {
               <HtmlText
                 sx={{
                   color: alpha(theme.palette.primary.contrastText, 0.8),
-                  mb: 4,
-                  lineHeight: 1.6,
-                  fontSize: { xs: '0.9rem', md: '1.1rem' },
+                  mb: 3,
+                  lineHeight: 1.8,
+                  fontSize: { xs: '1rem', md: '1.1rem' },
                   fontWeight: 400
                 }}
               >
@@ -268,7 +268,7 @@ export default function ProtezioneStrategicaView() {
 
               {/* Services as bulleted list */}
               <Typography 
-                variant="h4" 
+                variant="h5" 
                 sx={{ 
                   mb: 2, 
                   color: theme.palette.primary.contrastText,
@@ -287,7 +287,7 @@ export default function ProtezioneStrategicaView() {
                       primary={service}
                       primaryTypographyProps={{
                         sx: { 
-                          fontSize: { xs: '0.9rem', md: '1.1rem' },
+                          fontSize: { xs: '1rem', md: '1.1rem' },
                           fontWeight: 400,
                           color: alpha(theme.palette.primary.contrastText, 0.8)
                         }
@@ -299,14 +299,12 @@ export default function ProtezioneStrategicaView() {
             </m.div>
           </Grid>
         </Grid>
-      </Container>
-    </Box>
+    </Container>
   );
 
-  // Standards and Certifications section (bianco)
+  // Standards and Certifications section
   const renderCertifications = (
-    <Box sx={{ py: { xs: 10, md: 15 } }}>
-      <Container component={MotionViewport}>
+    <Container component={MotionViewport} sx={{ py: { xs: 5, md: 8 } }}>
         <m.div variants={varFade().inUp}>
           <Typography
             variant="overline"
@@ -324,7 +322,7 @@ export default function ProtezioneStrategicaView() {
 
         <m.div variants={varFade().inUp}>
           <Typography 
-            variant="h3" 
+            variant="h4" 
             sx={{ 
               textAlign: 'center',
               mb: 3,
@@ -339,14 +337,15 @@ export default function ProtezioneStrategicaView() {
         <m.div variants={varFade().inUp}>
           <HtmlText 
             sx={{ 
-              fontSize: { xs: '0.9rem', md: '1.1rem' },
+              fontSize: { xs: '1rem', md: '1.1rem' },
               textAlign: 'center',
               maxWidth: '900px',
               mx: 'auto',
-              mb: 6,
-              lineHeight: 1.6,
-              color: alpha(theme.palette.primary.contrastText, 0.8),
-              fontWeight: 400
+              mb: 5,
+              lineHeight: 1.8,
+              color: 'company.main',
+              fontWeight: 500,
+              fontStyle: 'italic',
             }}
           >
             {t('strategicProtection.certifications.subtitle')}
@@ -366,10 +365,10 @@ export default function ProtezioneStrategicaView() {
                     height: 1,
                     width: 1,
                     minHeight: 180,
-                    bgcolor: 'background.paper',
+                    bgcolor: 'transparent',
                     border: '2px solid',
-                    borderColor: 'grey.300',
-                    boxShadow: (theme) => theme.customShadows.z12
+                    borderColor: 'grey.700',
+                    boxShadow: 'none',
                   }}
                 >
                   <CardContent sx={{ p: 0, height: 1, display: 'flex', flexDirection: 'column' }}>
@@ -379,7 +378,7 @@ export default function ProtezioneStrategicaView() {
                         color: theme.palette.primary.contrastText,
                         fontWeight: 700,
                         mb: 1,
-                        fontSize: { xs: '0.9rem', md: '1.1rem' }
+                        fontSize: { xs: '1rem', md: '1.1rem' }
                       }}
                     >
                       {certification.title}
@@ -388,7 +387,7 @@ export default function ProtezioneStrategicaView() {
                       variant="body2" 
                       sx={{ 
                         color: 'company.main',
-                        fontSize: { xs: '0.8rem', md: '0.85rem' },
+                        fontSize: { xs: '0.75rem', md: '0.8rem' },
                         fontWeight: 500,
                         mb: 2
                       }}
@@ -399,8 +398,8 @@ export default function ProtezioneStrategicaView() {
                       variant="body2" 
                       sx={{ 
                         color: alpha(theme.palette.primary.contrastText, 0.8),
-                        fontSize: { xs: '0.9rem', md: '1.1rem' },
-                        lineHeight: 1.6,
+                        fontSize: { xs: '1rem', md: '1.1rem' },
+                        lineHeight: 1.8,
                         flexGrow: 1,
                         fontWeight: 400
                       }}
@@ -413,14 +412,12 @@ export default function ProtezioneStrategicaView() {
             </Grid>
           ))}
         </Grid>
-      </Container>
-    </Box>
+    </Container>
   );
 
-  // Call to action (grigio neutro per alternanza)
+  // Call to action
   const renderCTA = (
-    <Box sx={{ py: { xs: 10, md: 15 }, bgcolor: 'background.neutral' }}>
-      <Container component={MotionViewport}>
+    <Container component={MotionViewport} sx={{ py: { xs: 5, md: 8 } }}>
         <m.div variants={varFade().inUp}>
           <Box
             sx={{
@@ -431,7 +428,7 @@ export default function ProtezioneStrategicaView() {
             }}
           >
           <Typography 
-            variant="h3" 
+            variant="h4" 
             sx={{ 
               mb: 3,
               color: theme.palette.primary.contrastText,
@@ -443,11 +440,11 @@ export default function ProtezioneStrategicaView() {
           
           <HtmlText 
             sx={{ 
-              fontSize: { xs: '0.9rem', md: '1.1rem' }, 
+              fontSize: { xs: '1rem', md: '1.1rem' }, 
               mb: 4, 
               maxWidth: '600px', 
               mx: 'auto', 
-              lineHeight: 1.6,
+              lineHeight: 1.8,
               color: alpha(theme.palette.primary.contrastText, 0.8),
               fontWeight: 400
             }}
@@ -475,18 +472,19 @@ export default function ProtezioneStrategicaView() {
             </Button>
           </Box>
         </m.div>
-      </Container>
-    </Box>
+    </Container>
   );
 
   return (
-    <>
+    <MainLayout>
       {renderHero}
       {renderBreadcrumbs}
-      {renderContent}
-      {renderOverview}
-      {renderCertifications}
-      {renderCTA}
-    </>
+      <Box sx={{ bgcolor: '#1A2332' }}>
+        {renderContent}
+        {renderOverview}
+        {renderCertifications}
+        {renderCTA}
+      </Box>
+    </MainLayout>
   );
 }

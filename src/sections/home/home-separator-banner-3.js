@@ -20,10 +20,10 @@ export default function HomeSeparatorBanner3() {
     <Box
       component={MotionViewport}
       sx={{
-        py: { xs: 6, md: 8 },
+        py: { xs: 4, md: 5 },
         position: 'relative',
-        bgcolor: 'rgba(147, 160, 167, 0.8)',
-        backgroundImage: 'linear-gradient(rgba(0, 0, 0, 0.6), rgba(0, 0, 0, 0.6)), url(/assets/images/roadmap3.png)',
+        bgcolor: '#2D3748',
+        backgroundImage: 'linear-gradient(135deg, rgba(45, 55, 72, 0.92) 0%, rgba(35, 45, 60, 0.95) 100%), url(/assets/images/roadmap3.png)',
         backgroundPosition: 'center',
         backgroundSize: 'cover',
         backgroundRepeat: 'no-repeat',
@@ -43,8 +43,8 @@ export default function HomeSeparatorBanner3() {
               sx={{
                 color: '#FFFFFF !important',
                 fontWeight: 700,
-                mb: 2,
-                fontSize: { xs: '1.5rem', md: '2rem' },
+                mb: 1.5,
+                fontSize: { xs: '1.3rem', md: '1.6rem' },
                 letterSpacing: '-0.01em',
                 textShadow: '2px 2px 4px rgba(0,0,0,0.7)', // Ombra ancora più forte
                 maxWidth: 800,
@@ -60,7 +60,7 @@ export default function HomeSeparatorBanner3() {
           <m.div variants={varFade().inUp}>
             <Box
               sx={{
-                mt: 4,
+                mt: 2.5,
                 display: 'flex',
                 justifyContent: 'center',
                 alignItems: 'center',

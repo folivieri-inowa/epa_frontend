@@ -11,7 +11,7 @@ const StyledCookieButton = styled(Button)(({ theme }) => ({
   bottom: '20px',
   right: '20px',
   zIndex: 99999, // Aumentato lo z-index
-  backgroundColor: 'rgb(255, 215, 0)', // Colore oro per mantenere coerenza con altri pulsanti
+  backgroundColor: 'rgb(196, 160, 82)', // Colore Oro Metallico Oracle
   color: '#000',
   padding: '10px 15px',
   borderRadius: '4px',
@@ -20,7 +20,7 @@ const StyledCookieButton = styled(Button)(({ theme }) => ({
   alignItems: 'center',
   gap: '8px',
   '&:hover': {
-    backgroundColor: 'rgba(246,142,59, 0.85)',
+    backgroundColor: 'rgba(196, 160, 82, 0.8)', // Stesso gold con alpha 0.8
     color: '#000',
   },
   // Aggiunta di stili più specifici per assicurare il corretto posizionamento
