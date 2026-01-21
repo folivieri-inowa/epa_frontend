@@ -35,7 +35,7 @@ export default function HomeView() {
         <HomeAbout />
       </Box>
 
-      <Box sx={{ position: 'relative', zIndex: 1, mt: 0, bgcolor: 'background.neutral' }}>
+      <Box sx={{ position: 'relative', zIndex: 1, mt: 0 }}>
         <HomePillars />
       </Box>
 
