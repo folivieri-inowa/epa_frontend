@@ -21,13 +21,13 @@ const viewportConfig = { once: true, amount: 0.6 };
 // Standard e Linee guida
 const STANDARDS = [
   { code: 'ISO 31000', name: 'Standard internazionale per la gestione del rischio' },
-  { code: 'UNI ISO 31030', name: 'Linee guida per la gestione dei rischi legati ai viaggi d\'affari' },
+  { code: 'ISO 31030', name: 'Linee guida per la gestione dei rischi legati ai viaggi d\'affari' },
+  { code: 'ISO 22301', name: 'Standard internazionale per i sistemi di gestione della continuità operativa: protegge le organizzazioni da eventi disruptivi garantendo la resilienza e il recupero' },
   { code: 'ISO 27002 ATAB', name: 'Linee guida per la gestione della sicurezza delle informazioni' },
-  { code: 'ISO 27005', name: 'Standard per la gestione del rischio nella sicurezza delle informazioni' },
   { code: 'ICAO', name: 'International Civil Aviation Organization: agenzia ONU per gli standard internazionali della navigazione aerea civile' },
   { code: 'ISPS Code', name: 'International Ship and Port Facility Security Code: codice IMO per la sicurezza delle navi e strutture portuali' },
-  { code: 'TCCC', name: 'Tactical Combat Casualty Care: linee guida per il soccorso traumatologico preospedaliero in ambienti operativi' },
-  { code: 'TECC', name: 'Tactical Emergency Casualty Care: protocolli per l\'assistenza ai pazienti in ambienti tattici civili' },
+  { code: 'TCCC - Tactical Combat Casualty Care', name: 'Linee guida per il soccorso traumatologico preospedaliero in ambienti operativi' },
+  { code: 'TECC - Tactical Emergency Casualty Care', name: 'Protocolli per l\'assistenza ai pazienti in ambienti tattici civili' },
 ];
 
 // Certificazioni
