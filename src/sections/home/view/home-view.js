@@ -17,6 +17,7 @@ import HomeSeparatorBanner from '../home-separator-banner';
 import HomeSplitSectionReversed from '../home-split-section-reversed';
 import HomeSeparatorBanner2 from '../home-separator-banner-2';
 import HomeStrategicProtectionSection from '../home-strategic-protection-section';
+import HomeCounterSurveillanceSection from '../home-counter-surveillance-section';
 
 // ----------------------------------------------------------------------
 
@@ -57,6 +58,10 @@ export default function HomeView() {
 
       <Box sx={{ position: 'relative', zIndex: 1, mt: 0 }}>
         <HomeStrategicProtectionSection />
+      </Box>
+
+      <Box sx={{ position: 'relative', zIndex: 1, mt: 0 }}>
+        <HomeCounterSurveillanceSection />
       </Box>
 
       {/* Sezione finale con sfondo scuro continuo */}

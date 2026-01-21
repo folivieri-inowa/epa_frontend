@@ -9,6 +9,7 @@ import Container from '@mui/material/Container';
 import Typography from '@mui/material/Typography';
 import Stack from '@mui/material/Stack';
 import Collapse from '@mui/material/Collapse';
+import Image from 'next/image';
 
 import Iconify from 'src/components/iconify';
 import { varFade } from 'src/components/animate';
@@ -33,14 +34,16 @@ const STANDARDS = [
 // Certificazioni
 const CERTIFICATIONS = [
   { 
-    title: 'Advanced Certificate in Terrorism Studies',
-    org: 'University of St Andrews - Handa Centre for the Study of Terrorism and Political Violence',
-    description: 'La più importante certificazione sullo studio e i protocolli di sicurezza, difesa e protezione anti terrorismo.'
+    title: 'Certificazione Anti Terrorismo',
+    org: 'Detective Service - Investigazioni e Sicurezza',
+    description: 'Certificazione sullo studio e i protocolli di sicurezza, difesa e protezione anti terrorismo.',
+    image: '/assets/images/certifications/detective-service-terrorism.jpg'
   },
   { 
     title: 'Tactical Casualty Care - Crisis Medicine',
-    org: 'CAPCE Accredited',
-    description: 'The evaluation and treatment of the tactical casualty during the Care Under Fire/Direct Threat and Tactical Field Care/Indirect Threat phases.'
+    org: 'Accreditato CAPCE',
+    description: 'The evaluation and treatment of the tactical casualty during the Care Under Fire/Direct Threat and Tactical Field Care/Indirect Threat phases.',
+    image: '/assets/images/certifications/tc2-tactical-casualty-care.jpg'
   },
 ];
 
@@ -324,6 +327,28 @@ export default function StandardsPreFooter() {
                         borderColor: 'grey.200',
                       }}
                     >
+                      {/* Immagine della certificazione */}
+                      {cert.image && (
+                        <Box
+                          sx={{
+                            position: 'relative',
+                            width: '100%',
+                            height: { xs: 180, md: 200 },
+                            mb: 2,
+                            borderRadius: 1,
+                            overflow: 'hidden',
+                            bgcolor: 'grey.100',
+                          }}
+                        >
+                          <Image
+                            src={cert.image}
+                            alt={cert.title}
+                            fill
+                            style={{ objectFit: 'contain', padding: '12px' }}
+                          />
+                        </Box>
+                      )}
+                      
                       <Typography 
                         variant="body2" 
                         sx={{ 

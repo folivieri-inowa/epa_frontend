@@ -130,6 +130,11 @@
       "description": "Offriamo soluzioni avanzate di sicurezza antiterrorismo e anticrimine per istituzioni, aziende e infrastrutture sensibili. <br /><br /> Preveniamo, proteggiamo e rispondiamo alle minacce, garantendo conformità ai più alti standard internazionali.",
       "button": "Scopri di più"
     },
+    "counter_surveillance_section": {
+      "title": "Contro-sorveglianza",
+      "description": "Attraverso la divisione Detective Service, con Licenza di Pubblica Sicurezza, proteggiamo le tue informazioni più sensibili e la tua reputazione da ogni minaccia:<br /><br /><div style='text-align: left; display: inline-block;'><span class='gold'>• Investigazioni private</span><br /><span class='gold'>• Bonifiche ambientali</span><br /><span class='gold'>• Comunicazioni criptate</span></div><br /><br />Ogni riunione, viaggio o comunicazione diventa un ambiente sicuro sotto la protezione dei nostri specialisti certificati.",
+      "button": "Scopri di più"
+    },
     "luxury_security_section": {
       "title": "Luxury Hotel Security Management e Dimore Private",
       "description": "Proteggiamo hotel di lusso e dimore private attraverso un'analisi completa delle vulnerabilità e l'implementazione di sistemi di sicurezza all'avanguardia.\n\nTrasformiamo la sicurezza in un punto di forza per la vostra struttura, garantendo protezione discreta e di alto livello per clienti VIP, personale e reputazione aziendale.",
