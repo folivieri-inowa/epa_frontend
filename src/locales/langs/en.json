@@ -19,7 +19,7 @@
   "navigation": {
     "menu": "Menu",
     "home": "Home",
-    "about": "About Us", 
+    "about": "About Us",
     "team": "Our Team",
     "travel_risk_management": "Travel Risk Management",
     "strategic_protection": "Strategic Protection",
@@ -50,7 +50,7 @@
       "keywords": "travel risk management, business travel risk management, international travel protection"
     },
     "events": {
-      "title": "VIP Events | Oracle Executive Protection", 
+      "title": "VIP Events | Oracle Executive Protection",
       "description": "VIP event security Oracle Executive Protection: discreet and effective protection for exclusive events, private ceremonies and high-profile events.",
       "keywords": "VIP event security, exclusive event protection, event security management, private ceremony security"
     },
@@ -74,7 +74,7 @@
       "stats": {
         "experience": "Years of Experience",
         "clients": "Protected Clients",
-        "support": "Continuous Support", 
+        "support": "Continuous Support",
         "countries": "Countries Covered"
       },
       "scroll": "Scroll to explore"
@@ -125,6 +125,11 @@
       "description": "Advanced anti-terrorism and anti-crime security solutions for institutions, companies, corporations, public and private infrastructure and sensitive sites, designed to prevent, protect and respond to threats, compliant with the highest international standards",
       "button": "Learn More"
     },
+    "counter_surveillance_section": {
+      "title": "Counter-Surveillance",
+      "description": "Through our Detective Service division, with Public Security License, we protect your most sensitive information and reputation from any threat:<br /><br /><div style='text-align: left; display: inline-block;'><span class='gold'>• Private investigations</span><br /><span class='gold'>• Environmental sweeping</span><br /><span class='gold'>• Encrypted communications</span></div><br /><br />Every meeting, trip or communication becomes a secure environment under the protection of our certified specialists.",
+      "button": "Learn More"
+    },
     "luxury_security_section": {
       "title": "Luxury Hotel Security Management and Private Residences",
       "description": "We protect luxury hotels and private residences through comprehensive vulnerability analysis and implementation of cutting-edge security systems.\n\nWe transform security into a strength for your facility, ensuring discreet and high-level protection for VIP guests, staff and corporate reputation.",
@@ -134,6 +139,20 @@
       "title": "About Us",
       "subtitle": "Founded on the experience of those who have served in the most complex and prestigious contexts in the world. Driven by the innovation of those who look to the future of security. We protect your world with discretion and professionalism, wherever you are.",
       "description": "Oracle - Executive Protection is a leader in consulting, analysis and risk mitigation, offering physical, technological and communications security solutions for VIPs, companies and exclusive events.",
+      "activities_title": "What we do:",
+      "activities": [
+        "Risk Analysis and Mitigation",
+        "Security Management",
+        "Travel Risk Management",
+        "Counter Surveillance",
+        "VIP Events",
+        "Counter-terrorism Analysis and Protection",
+        "Executive Protection",
+        "Diplomatic Protection",
+        "Investigations",
+        "Environmental Sweeping",
+        "Encrypted Communications"
+      ],
       "button": "Learn More"
     },
     "contact": {
@@ -142,14 +161,6 @@
       "description": "Our team of experts is ready to evaluate your specific needs and offer you customized solutions for your security.",
       "button": "Request Information",
       "info": {
-        "whatsapp": {
-          "title": "WhatsApp",
-          "value": "+39 392 926 4907"
-        },
-        "signal": {
-          "title": "Signal", 
-          "value": "+39 392 926 4907"
-        },
         "1": {
           "title": "Email",
           "value": "info@oracleprotection.it"
@@ -157,6 +168,14 @@
         "2": {
           "title": "Availability",
           "value": "24/7 Emergency Service"
+        },
+        "whatsapp": {
+          "title": "WhatsApp",
+          "value": "+39 392 926 4907"
+        },
+        "signal": {
+          "title": "Signal",
+          "value": "+39 392 926 4907"
         }
       }
     },
@@ -252,7 +271,7 @@
     "certifications_title": "Our Certifications",
     "contact": {
       "headline": "Contact",
-      "email": "Email: info@oracleprotection.it", 
+      "email": "Email: info@oracleprotection.it",
       "phone": "Phone: +39 392 926 4907"
     },
     "copyright": "© 2025 Oracle Executive Protection. All rights reserved.",
@@ -287,7 +306,7 @@
     "certifications": {
       "certificate": "Certification",
       "iso31000": "ISO 31000",
-      "iso27001": "ISO 27001", 
+      "iso27001": "ISO 27001",
       "iso28000": "ISO 28000"
     }
   },
@@ -356,7 +375,7 @@
       "title": "Strategic Protection Against Global Threats",
       "shortSubtitle": "Advanced security solutions to protect what matters most",
       "subtitle": "Advanced security solutions for Counter-terrorism and Anti-crime for institutions, companies, corporate, public and private infrastructures and sensitive sites, designed to prevent, protect and respond to threats, compliant with the highest international standards.",
-      "cta": "Discover Our Services"
+      "cta": "Request Consultation"
     },
     "content": {
       "mainTitle": "Experts in Global Strategic Protection",
@@ -372,7 +391,7 @@
       "title": "Our Services",
       "items": [
         "Risk Analysis and Management",
-        "Executive Protection", 
+        "Executive Protection",
         "Security Management",
         "Intelligence and Advanced physical security and communications technology",
         "Cybersecurity",
@@ -434,63 +453,84 @@
       "cta": "Request Consultation"
     },
     "overview": {
-      "overline": "Our Service",
-      "title": "Security Management for Exclusive Events",
-      "description": "Whether it's a luxury wedding or a meeting with high-profile personalities, our Security Management service is designed to integrate seamlessly with the exclusivity of your event.\n\nWe design customized security protocols, including Risk Assessment and Risk Management, access control, VIP protection, environmental clearances and emergency plans. From physical security to Cybersecurity, we protect every aspect of your event."
+      "overline": "Security Management",
+      "title": "<span class='gold'>Security Management</span> for Exclusive Events",
+      "description": "Whether it's a Business Meeting with high-profile personalities, an exclusive gala, a VIP event, a luxury wedding or an international summit, our <span class='gold'>Security Management</span> service ensures discreet and impeccable protection and is designed to seamlessly integrate with the exclusivity of your event.<br/><br/><span class='gold'>We make your event unforgettable and safe.</span>"
     },
-    "expertise": {
-      "overline": "Our Expertise",
-      "title": "Specialized Team and Advanced Technologies",
-      "description": "Our team of professionals will assess every vulnerability of the structure and organization and every possible threat, external and internal, to the success and security of the event.\n\nOur field team, constantly supported by our Security Board, will ensure discreet and unparalleled protection for your VIP event using cutting-edge technologies, such as drones and encrypted communications, for real-time security."
+    "features": {
+      "title": "Our Approach to Security"
     },
-    "standards": {
-      "overline": "Standards of Excellence",
-      "title": "Compliance and Quality",
-      "subtitle": "Each of our security operators is trained to very high standards and accustomed to collaborating with your teams to ensure a smooth experience, keeping security elegant and discreet for guests.",
+    "protocols": {
+      "overline": "Our Protocols",
+      "title": "<span class='gold'>Customized security protocols</span>",
       "items": [
-        {
-          "title": "UNI ISO 31000",
-          "description": "Risk management according to international standards for a scientific approach to security."
-        },
-        {
-          "title": "Advanced Training",
-          "description": "Highly specialized team with professional certifications in the security and VIP protection sector."
-        },
-        {
-          "title": "Custom Protocols",
-          "description": "We develop tailored procedures for every type of event, from exclusive weddings to corporate summits."
-        },
-        {
-          "title": "Innovative Technologies",
-          "description": "We use drones, encrypted communications and advanced monitoring systems for maximum effectiveness."
-        }
+        "Risk Assessment and Risk Management",
+        "Discreet and technologically advanced access control",
+        "VIP Executive Protection for high-profile guests",
+        "Environmental clearances",
+        "Encrypted Communications",
+        "Emergency plans"
       ]
     },
-    "vip_protection": {
-      "overline": "Exclusive Service",
-      "title": "Elite VIP Protection",
-      "description": "We can ensure elite protection for VIPs, celebrities and high-profile guests at your event, preserving the exclusive atmosphere of the event.\n\nWe design custom solutions for galas, corporate summits, exclusive weddings and luxury events."
+    "assessment": {
+      "overline": "Complete Analysis",
+      "title": "What we evaluate",
+      "description": "From <span class='gold'>physical security</span> to <span class='gold'>communications security</span>, we protect <span class='gold'>every aspect</span> of your event.<br/><br/>Our team of professionals analyzes <span class='gold'>every vulnerability</span> of the structure and organization and <span class='gold'>every possible threat, external or internal</span>, to the success and security of the event."
     },
-    "antiterrorism": {
-      "overline": "Specialized Expertise", 
-      "title": "Anti-terrorism Competencies",
-      "subtitle": "Oracle is one of the most recognized agencies in anti-terrorism thanks to the know-how of its analysts and operators. In high-profile events, our team works exclusively for unparalleled global security.",
-      "roles": [
+    "vip_protection": {
+      "overline": "VIP Protection",
+      "title": "<span class='gold'>Elite protection for VIPs and celebrities</span>",
+      "items": [
+        "Dedicated operators with <span class='gold'>international training</span>",
+        "<span class='gold'>Invisible presence</span>, but <span class='gold'>absolute effectiveness</span>",
+        "<span class='gold'>We preserve the exclusive atmosphere</span> of the event",
+        "Management of flows, entrances, exits, reserved areas"
+      ]
+    },
+    "standards": {
+      "overline": "Operational Excellence",
+      "title": "<span class='gold'>Our operational standard</span>",
+      "description": "Every operator is trained according to the <span class='gold'>highest international standards — operational and academic</span> — to guarantee:",
+      "items": [
+        "<span class='gold'>Seamless experience</span> for guests",
+        "<span class='gold'>Professional security</span>",
+        "<span class='gold'>Elegance and absolute discretion</span>"
+      ]
+    },
+    "services": {
+      "overline": "Our Services",
+      "title": "Complete Solutions for Your Event",
+      "subtitle": "An integrated approach that covers every aspect of security, from planning to execution, ensuring an impeccable experience.",
+      "items": [
         {
-          "title": "Security Manager",
-          "description": "Strategic supervision and general coordination of event security operations."
+          "icon": "solar:shield-star-bold",
+          "title": "Risk Assessment",
+          "description": "Complete analysis of location vulnerabilities, threat identification and development of customized mitigation strategies."
         },
         {
-          "title": "Risk Analyst", 
-          "description": "In-depth threat analysis and risk assessment specific to each event."
+          "icon": "solar:users-group-rounded-bold",
+          "title": "Access Control",
+          "description": "Advanced accreditation systems, discreet guest verification and flow management to ensure security without compromising elegance."
         },
         {
-          "title": "Counter Terrorism Analyst",
-          "description": "Specialists in preventing and managing terrorist threats and critical situations."
+          "icon": "solar:user-check-bold",
+          "title": "VIP Protection",
+          "description": "Elite protection for high-profile guests with dedicated operators trained to international standards."
         },
         {
-          "title": "Field Operators",
-          "description": "Highly trained personnel for direct interventions and discreet physical protection."
+          "icon": "solar:shield-warning-bold",
+          "title": "Emergency Plans",
+          "description": "Customized protocols for managing critical situations with professional and discreet intervention."
+        },
+        {
+          "icon": "solar:eye-bold",
+          "title": "Environmental Clearances",
+          "description": "Technical inspections to detect surveillance devices and ensure privacy and security of communications."
+        },
+        {
+          "icon": "solar:lock-password-bold",
+          "title": "Encrypted Communications",
+          "description": "Secure communication systems to protect sensitive information during the event."
         }
       ]
     },
@@ -558,6 +598,66 @@
       "button": "Request Free Assessment"
     }
   },
+  "counterSurveillance": {
+    "hero": {
+      "title": "Counter Surveillance",
+      "subtitle": "INVESTIGATIONS | ENVIRONMENTAL SWEEPS | ENCRYPTED COMMUNICATIONS",
+      "cta": "Request Consultation"
+    },
+    "breadcrumbs": {
+      "home": "Home",
+      "current": "Counter Surveillance"
+    },
+    "intro": {
+      "title": "Detective Service",
+      "description": "Oracle EP through its Detective Service division, with <span class='gold'>Public Security License for Private Investigations</span>, specializes in <span class='gold'>investigations and counter-surveillance</span> for <span class='gold'>VIPs, Institutions and companies</span>."
+    },
+    "sweeping": {
+      "title": "Environmental Sweeps",
+      "subtitle": "Protect your reputation in every circumstance",
+      "description": "Transform every meeting, your offices, your car, your home and your events into the safest place in the world for your communications.",
+      "items": [
+        "<span class='gold'>Physical and environmental sweeps</span> with the <span class='gold'>best technology on the market</span>",
+        "<span class='gold'>Detection and neutralization</span> of bugs, hidden cameras, microphones and recording devices",
+        "<span class='gold'>Blocking any interception attempt</span> via mobile phones or unauthorized equipment"
+      ]
+    },
+    "encrypted": {
+      "title": "Encrypted Communications",
+      "subtitle": "Silent Phone – National Exclusive",
+      "description": "The most secure communication system in the world. <span class='gold'>Military-grade</span> software for <span class='gold'>100% encrypted calls, messaging and video calls</span>:",
+      "items": [
+        "No hardware device",
+        "No physical SIM",
+        "Registration in <span class='gold'>total anonymity</span>",
+        "<span class='gold'>Zero metadata leakage</span>",
+        "<span class='gold'>Impossible to track, intercept or decrypt</span>"
+      ]
+    },
+    "proactive": {
+      "title": "Proactive Counter Surveillance",
+      "description": "A team of certified counter-surveillance specialists from executive security to cyber security at your side from planning to execution of every trip or meeting will protect your every piece of information, every sensitive data and your reputation from any physical and cyber attack."
+    },
+    "services": {
+      "corporate": {
+        "title": "Corporate Investigations",
+        "description": "Investigations on unfair competition, employee infidelity, internal theft, absenteeism and protection of company assets. Legal support for commercial disputes."
+      },
+      "private": {
+        "title": "Private Investigations",
+        "description": "Investigations for marital infidelity, stalking, harassment, protection of minors, missing person searches and verification of reliability of collaborators or partners."
+      },
+      "cyber": {
+        "title": "Cyber Security",
+        "description": "Protection from cyber attacks, digital forensic analysis, data recovery, dark web monitoring and online reputation protection."
+      }
+    },
+    "cta": {
+      "title": "Protect Your Information",
+      "subtitle": "Contact our experts for a confidential consultation on counter surveillance services and protection of sensitive information.",
+      "button": "Contact Us Now"
+    }
+  },
   "contact": {
     "hero": {
       "overline": "Contact Us",
@@ -612,7 +712,7 @@
     "title": "We use cookies to improve your experience",
     "message": "This site uses technical and analytical cookies to provide a better browsing experience. By continuing to browse you accept the use of cookies.",
     "acceptAll": "Accept all",
-    "acceptSelection": "Accept selection", 
+    "acceptSelection": "Accept selection",
     "rejectAll": "Reject all",
     "moreInfo": "Manage preferences",
     "preferences": {
@@ -623,7 +723,7 @@
         "description": "These cookies are essential for the website to function and cannot be disabled."
       },
       "analytics": {
-        "title": "Analytics cookies", 
+        "title": "Analytics cookies",
         "description": "These cookies help us understand how visitors interact with the website by collecting and providing information anonymously."
       },
       "marketing": {
@@ -658,12 +758,12 @@
         "overline": "Organizational Structure",
         "title": "Organization chart of our company roles",
         "security_board": "Security Board",
-        "field_direction": "Field Direction", 
+        "field_direction": "Field Direction",
         "field_operators": "Field Operators",
         "support_staff": "Support Staff",
         "roles": {
           "chief_security_manager": "Chief Security Manager",
-          "security_manager": "Security Manager", 
+          "security_manager": "Security Manager",
           "risk_analyst": "Risk Analyst",
           "counter_terrorism_analyst": "Counter Terrorism Analyst",
           "operative_security_manager": "Operative Security Manager",
@@ -696,5 +796,57 @@
         "button": "Request a consultation"
       }
     }
+  },
+  "standards_prefooter": {
+    "overline_standards": "Our Standards",
+    "title_standards": "Standards and Guidelines",
+    "overline_certifications": "Our Certifications",
+    "title_certifications": "Certified by",
+    "standards": [
+      {
+        "code": "ISO 31000",
+        "name": "International standard for risk management"
+      },
+      {
+        "code": "ISO 31030",
+        "name": "Guidelines for travel risk management"
+      },
+      {
+        "code": "ISO 22301",
+        "name": "International standard for business continuity management systems"
+      },
+      {
+        "code": "ISO 27002 ATAB",
+        "name": "Guidelines for information security management"
+      },
+      {
+        "code": "ICAO",
+        "name": "International Civil Aviation Organization"
+      },
+      {
+        "code": "ISPS Code",
+        "name": "International Ship and Port Facility Security Code"
+      },
+      {
+        "code": "TCCC - Tactical Combat Casualty Care",
+        "name": "Guidelines for prehospital trauma care"
+      },
+      {
+        "code": "TECC - Tactical Emergency Casualty Care",
+        "name": "Protocols for patient care in civilian tactical environments"
+      }
+    ],
+    "certifications": [
+      {
+        "title": "Anti-Terrorism Certification",
+        "org": "Detective Service",
+        "description": "Anti-terrorism certification"
+      },
+      {
+        "title": "Tactical Casualty Care",
+        "org": "Accredited CAPCE",
+        "description": "Crisis Medicine"
+      }
+    ]
   }
 }

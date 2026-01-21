@@ -1,0 +1,824 @@
+{
+  "common": {
+    "contact_us": "Contattaci",
+    "home": "Home",
+    "about": "Chi Siamo",
+    "services": "Servizi",
+    "contact": "Contatti",
+    "menu": "Menu",
+    "cookie_preferences": "Preferenze Cookie",
+    "read_more": "Leggi di più",
+    "learn_more": "Scopri di più",
+    "get_quote": "Richiedi preventivo",
+    "phone": "Telefono",
+    "email": "Email",
+    "address": "Indirizzo",
+    "years_experience": "anni di esperienza",
+    "cta_consultation": "Richiedi Consulenza"
+  },
+  "navigation": {
+    "menu": "Menu",
+    "home": "Home",
+    "about": "Chi siamo", 
+    "team": "Il Team",
+    "travel_risk_management": "Travel Risk Management",
+    "strategic_protection": "Protezione Strategica",
+    "events": "Eventi",
+    "counter_surveillance": "Contro Sorveglianza",
+    "luxury_security": "Luxury Security",
+    "contact": "Contatti",
+    "privacy_policy": "Privacy Policy"
+  },
+  "meta": {
+    "home": {
+      "title": "Oracle Executive Protection | Sicurezza e Protezione Globale",
+      "description": "Oracle Executive Protection: leader nella sicurezza d'élite con oltre 30 anni di esperienza. Protezione esecutiva, travel risk management, security management e servizi di sicurezza globale.",
+      "keywords": "oracle Executive Protection, sicurezza globale, protezione esecutiva, executive protection, security management, travel risk management"
+    },
+    "about": {
+      "title": "Chi siamo | Oracle Executive Protection",
+      "description": "Scopri Oracle Executive Protection: oltre 30 anni di esperienza nella security management e protezione esecutiva. Protezione predittiva, preventiva, proattiva e multilivello.",
+      "keywords": "chi siamo oracle Executive Protection, sicurezza globale, esperienza security management, protezione esecutiva storia"
+    },
+    "team": {
+      "title": "Il Team | Oracle Executive Protection",
+      "description": "Incontra il team di Oracle Executive Protection: esperti internazionali nella sicurezza esecutiva e gestione del rischio. Professionalità, esperienza e dedizione al servizio della tua sicurezza.",
+      "keywords": "team oracle Executive Protection, esperti sicurezza, professionisti protezione esecutiva, specialisti security management"
+    },
+    "travel_risk_seo": {
+      "title": "Travel Risk Management | Oracle Executive Protection",
+      "description": "Travel Risk Management Oracle Executive Protection: gestione completa del rischio viaggi business e leisure. Protezione, intelligence e supporto H24 in tutto il mondo.",
+      "keywords": "travel risk management, gestione rischio viaggi, sicurezza viaggi business, protezione travel internazionale"
+    },
+    "events": {
+      "title": "Eventi VIP | Oracle Executive Protection", 
+      "description": "Sicurezza eventi VIP Oracle Executive Protection: protezione discreta ed efficace per eventi esclusivi, cerimonie private e manifestazioni di alto profilo.",
+      "keywords": "sicurezza eventi VIP, protezione eventi esclusivi, security management eventi, sicurezza cerimonie private"
+    },
+    "contact": {
+      "title": "Contattaci | Oracle Executive Protection",
+      "description": "Contatta Oracle Executive Protection per soluzioni di sicurezza personalizzate. Consulenza specializzata, protezione esecutiva e gestione sicurezza globale.",
+      "keywords": "contatti oracle Executive Protection, consulenza sicurezza, richiesta informazioni protezione esecutiva, preventivo security management"
+    }
+  },
+  "home": {
+    "hero": {
+      "title": "Oracle Executive Protection",
+      "subtitle": "Vedere l'invisibile, fare l'impossibile",
+      "description": "Protezione d'élite per un mondo in continua evoluzione",
+      "subdescription": "Fondata sull'esperienza, guidata dall'innovazione: proteggiamo il tuo mondo con discrezione e professionalità, ovunque tu sia.",
+      "badge": "Leader nella sicurezza globale",
+      "cta": {
+        "primary": "Richiedi Consulenza",
+        "secondary": "Scopri di più"
+      },
+      "stats": {
+        "experience": "Anni di Esperienza",
+        "clients": "Clienti Protetti",
+        "support": "Supporto Continuo", 
+        "countries": "Paesi Coperti"
+      },
+      "scroll": "Scorri per esplorare"
+    },
+"split_section": {
+      "title": "Travel Risk Management",
+      "quote": "Il tuo viaggio, ovunque nel mondo, deve essere perfetto. Noi lo rendiamo sicuro.",
+      "description": "Attraverso l'esperienza dei nostri Operatori e Manager e con la tecnologia avanzata di cui disponiamo siamo leader globali nel Travel Risk Management. <br /><br /> Offriamo soluzioni d'eccellenza, su misura per rendere ogni tuo viaggio – d'affari o di piacere – sicuro, fluido e senza pensieri, ovunque nel mondo.",
+      "button": "Scopri di più"
+    },
+    "pillars": {
+      "overline": "La Nostra Filosofia",
+      "title": "I 4 Pilastri della Sicurezza Oracle",
+      "subtitle": "Il nostro compito è \"Prevedere il futuro\". Risolvere i problemi quando si manifestano è già tardi.",
+      "items": [
+        {
+          "title": "Sicurezza Preventiva:",
+          "description": "Attraverso un meticoloso Risk Assessment analizziamo i rischi in maniera personalizzata e mitighiamo le vulnerabilità implementando le misure specifiche necessarie prima che i rischi identificati si trasformino in realtà."
+        },
+        {
+          "title": "Sicurezza Pro-attiva:",
+          "description": "Agiamo per anticipare e gestire i rischi prima che si manifestino. Costruiamo resilienza basandoci sulla profilazione e la nostra esperienza al fine di anticipare ed evitare ogni possibile rischio."
+        },
+        {
+          "title": "Sicurezza Predittiva:",
+          "description": "Utilizziamo l’analisi basandoci su tecnologie avanzate e fonti di intelligence. I nostri Risk Analyst incrociando informazioni di IA, OSINT, closint, map site Risk e deep web per studiare possibili scenari, anticipare minacce emergenti e prevedere potenziali rischi prima che si verifichino."
+        },
+        {
+          "title": "Sicurezza Profonda:",
+          "description": "Abbiamo un approccio multilivello della sicurezza per gestire ogni nostro cliente, la sua reputazione, i suoi asset e proxi combinando sicurezza fisica, informatica, organizzativa e attraverso la formazione costante per creare un sistema resiliente anche alle minacce piu complesse."
+        }
+      ]
+    },
+    "separator_banner": {
+      "title": "30+ anni di eccellenza nella sicurezza globale",
+      "subtitle": "La tua sicurezza è la nostra missione"
+    },
+    "separator_banner_2": {
+      "title": "La sicurezza come arte, la protezione come missione"
+    },
+    "separator_banner_3": {
+      "title": "La sicurezza non è un prodotto, ma un processo continuo di evoluzione e miglioramento"
+    },
+"split_section_reversed": {
+      "title": "Eventi VIP",
+      "quote": "Proteggiamo i tuoi ospiti, il tuo evento, la tua reputazione.",
+      "description": "Garantiamo sicurezza discreta e d'élite per eventi esclusivi e protezione esecutiva di alto profilo e VIP. <br /><br /> Dalla pianificazione all'esecuzione, ogni dettaglio è studiato con professionalità e precisione. Proteggiamo i vostri ospiti, la loro reputazione e ogni vostra comunicazione di valore con tecnologie all'avanguardia e oltre 30 anni di esperienza in antiterrorismo e sicurezza.",
+      "button": "Scopri di più"
+    },
+    "strategic_protection_section": {
+      "title": "Protezione Strategica Contro le Minacce Globali",
+      "description": "Offriamo soluzioni avanzate di sicurezza antiterrorismo e anticrimine per istituzioni, aziende e infrastrutture sensibili. <br /><br /> Preveniamo, proteggiamo e rispondiamo alle minacce, garantendo conformità ai più alti standard internazionali.",
+      "button": "Scopri di più"
+    },
+    "counter_surveillance_section": {
+      "title": "Contro-sorveglianza",
+      "description": "Attraverso la divisione Detective Service, con Licenza di Pubblica Sicurezza, proteggiamo le tue informazioni più sensibili e la tua reputazione da ogni minaccia:<br /><br /><div style='text-align: left; display: inline-block;'><span class='gold'>• Investigazioni private</span><br /><span class='gold'>• Bonifiche ambientali</span><br /><span class='gold'>• Comunicazioni criptate</span></div><br /><br />Ogni riunione, viaggio o comunicazione diventa un ambiente sicuro sotto la protezione dei nostri specialisti certificati.",
+      "button": "Scopri di più"
+    },
+    "luxury_security_section": {
+      "title": "Luxury Hotel Security Management e Dimore Private",
+      "description": "Proteggiamo hotel di lusso e dimore private attraverso un'analisi completa delle vulnerabilità e l'implementazione di sistemi di sicurezza all'avanguardia.\n\nTrasformiamo la sicurezza in un punto di forza per la vostra struttura, garantendo protezione discreta e di alto livello per clienti VIP, personale e reputazione aziendale.",
+      "button": "Scopri di più"
+    },
+    "aboutSection": {
+      "title": "Chi siamo",
+      "subtitle": "Fondata sull'esperienza di chi ha servito nei contesti più complessi e prestigiosi del mondo. Guidata dall'innovazione di chi guarda al futuro della sicurezza. Proteggiamo il tuo mondo con discrezione e professionalità, ovunque tu sia.",
+      "description": "Oracle - Executive Protection è leader nella consulenza, analisi e mitigazione dei Rischi, offrendo soluzioni di sicurezza fisica, tecnologica e delle comunicazioni per VIP, aziende ed eventi esclusivi.",
+      "activities_title": "Di cosa ci occupiamo:",
+      "activities": [
+        "Analisi e mitigazione del Rischio",
+        "Security Management",
+        "Travel Risk Management",
+        "Contro sorveglianza",
+        "Eventi Vip",
+        "Analisi e protezione Contro-terrorismo",
+        "Executive Protection",
+        "Protezione Diplomatica",
+        "Investigazioni",
+        "Bonifiche ambientali",
+        "Comunicazioni criptate"
+      ],
+      "button": "Scopri di più"
+    },
+    "contact": {
+      "overline": "Contattaci",
+      "title": "Hai bisogno di una consulenza?",
+      "description": "Il nostro team di esperti è pronto a valutare le tue esigenze specifiche e offrirti soluzioni su misura per la tua sicurezza.",
+      "button": "Richiedi informazioni",
+      "info": {
+        "whatsapp": {
+          "title": "WhatsApp",
+          "value": "+39 392 926 4907"
+        },
+        "signal": {
+          "title": "Signal", 
+          "value": "+39 392 926 4907"
+        },
+        "1": {
+          "title": "Email",
+          "value": "info@oracleprotection.it"
+        },
+        "2": {
+          "title": "Disponibilità",
+          "value": "Servizio di emergenza 24/7"
+        }
+      }
+    },
+    "alternatingSection": {
+      "items": [
+        {
+          "title": "Ville e Residenze di Lusso",
+          "description": "Soluzioni di security management su misura per ville, residenze e dimore esclusive, conformi agli standard internazionali, per garantire serenità e privacy."
+        },
+        {
+          "title": "Hotel e Hospitality",
+          "description": "Soluzioni di Security Management su misura per garantire protezione e serenità ai tuoi ospiti VIP, conformi agli standard internazionali."
+        },
+        {
+          "title": "Travel Risk Management",
+          "description": "Protezione personalizzata per viaggi d'affari e di piacere, con competenza globale e standard internazionali."
+        },
+        {
+          "title": "Eventi VIP",
+          "description": "Sicurezza discreta e coordinata per eventi d'élite con protezione specializzata per VIP e celebrità, preservando l'atmosfera esclusiva dell'evento."
+        },
+        {
+          "title": "Corporate, Infrastrutture e Siti Sensibili",
+          "description": "Soluzioni di sicurezza integrate per aziende, infrastrutture critiche e siti sensibili, conformi ai più elevati standard internazionali."
+        },
+        {
+          "title": "Anti Terrorismo",
+          "description": "Expertise specializzata in antiterrorismo con analisi delle minacce, valutazione dei rischi e implementazione di misure di sicurezza avanzate."
+        }
+      ]
+    },
+    "joinTeam": {
+      "overline": "Carriere",
+      "title": "Entra nel Team",
+      "description": "Contattaci per partecipare ai nostri corsi di formazione per entrare nel Team di Oracle - EP come Analisti e mitigatori dei Rischi nei ruoli di Security Officer, Protection Security Specialist, Travel Risk Officer o i nostri ruoli tecnici",
+      "button": "Scopri le Opportunità"
+    }
+  },
+  "about": {
+    "home_section": {
+      "title": "Eccellenza nella Sicurezza Globale",
+      "description": "Fondata sull'esperienza, guidata dall'innovazione: proteggiamo il tuo mondo con discrezione e professionalità, ovunque tu sia. <br /><br /> Oracle Executive Protection è un punto di riferimento globale nel settore dell’analisi e mitigazione dei rischi: una società che si occupa di Analisi del Rischio, Security Management, Eventi Vip, Executive Protection e Controterrorismo. <br /><br /> Oracle è una delle prime Agenzie di sicurezza globale in Europa ad occuparsi del Travel Risk Management, diventando leader nel settore anche grazie alle sue prestigiose partnership e collaborazioni nazionali e internazionali.",
+      "button": "Scopri di più su di noi"
+    },
+    "page": {
+      "hero": {
+        "title": "Chi siamo",
+        "subtitle": "Oltre 30+ anni di eccellenza nella sicurezza globale",
+        "breadcrumb": "Chi siamo",
+        "cta": "Richiedi Consulenza"
+      },
+      "breadcrumbs": {
+        "home": "Home",
+        "about": "Chi siamo"
+      },
+      "content": {
+        "title": "Oracle Executive Protection",
+        "subtitle": "",
+        "description": "<span class='gold'>Oracle – Executive Protection</span> è un punto di riferimento internazionale nel settore dell'<span class='gold'>Analisi e Mitigazione dei Rischi</span>, specializzata in <span class='gold'>Security Management, Travel Risk Management, Eventi VIP, Executive Protection, Protezione Diplomatica e Contro-Terrorismo</span>.<br/><br/>Siamo stati <span class='gold'>una delle prime Agenzie di sicurezza globale in Europa</span> ad occuparci del <span class='gold'>Travel Risk Management</span>, diventando leader grazie a <span class='gold'>partnership e collaborazioni nazionali e internazionali</span>, istituzionali e private, nei <span class='gold'>contesti più complessi</span> — sia ad <span class='gold'>alto rischio</span> sia di <span class='gold'>massimo lusso</span>.<br/><br/><span class='gold'>Le nostre aree di eccellenza</span><ul><li>Analisi e Mitigazione del Rischio</li><li>Security Management</li><li>Travel Risk Management<ul><li>Executive Protection</li><li>VIP Security Event</li><li>Protezione Diplomatica</li><li>Protezione Infrastrutture Critiche</li><li>Investigazioni</li></ul></li><li>Contro-sorveglianza</li><li>Bonifiche Ambientali</li><li>Comunicazioni Criptate</li><li>Analisi Contro-Terrorismo</li></ul>"
+      },
+      "expertise": {
+        "overline": "Il nostro Team",
+        "title": "Il Team",
+        "description": "Un know-how di <span class='gold'>oltre 30 anni di esperienza</span> e un Team con <span class='gold'>impareggiabile sinergia</span> tra <span class='gold'>certificazioni accademiche prestigiose, licenze ed esperienza sul campo</span>.<br/><br/>Il nostro Team è composto da:<ul><li><span class='gold'>Operatori (Ret.) delle Forze Armate e delle Forze dell'Ordine</span> (<em>Carabinieri, Polizia di Stato, Guardia di Finanza, Esercito, Marina, Aeronautica, Reparti Speciali</em>)</li><li><span class='gold'>Operatori della Sicurezza Globale</span> con esperienza internazionale in <span class='gold'>Protezione Esecutiva VIP e Diplomatica</span>, gestione di <span class='gold'>contesti ad alto rischio</span>, infrastrutture e siti sensibili</li><li><span class='gold'>Analisti del Rischio e Investigatori Privati</span> con <span class='gold'>Licenza di Pubblica Sicurezza</span></li><li><span class='gold'>Specialisti in Intelligence Strategica e Cybersecurity</span></li><li><span class='gold'>Esperti in Contro-Terrorismo, Anticrimine e Contro-sorveglianza</span></li><li><span class='gold'>Professionisti in Medicina da Campo, Primo Soccorso Tattico e Gestione delle Emergenze Naturali</span></li></ul>Ogni nostro operatore della sicurezza è formato secondo i più alti standard internazionali Operativi e Accademici per garantire un'esperienza fluida, mantenendo una sicurezza sempre professionale, funzionale, elegante e discreta."
+      },
+      "technology": {
+        "overline": "",
+        "title": "All'avanguardia nella sicurezza",
+        "description": "Oracle - Executive Protection va oltre la sicurezza fisica, integrando tecnologie all'avanguardia per una protezione predittiva e proattiva in tempo reale.<br/><br/>Utilizziamo:<ul><li><span class='gold'>Analisi OSINT e CLOSINT</span></li><li>Sistemi integrati di <span class='gold'>Intelligenza Artificiale</span></li><li><span class='gold'>Comunicazioni criptate</span></li><li><span class='gold'>Bonifiche ambientali e Sistemi avanzati di contro sorveglianza</span></li><li><span class='gold'>UAV e sistemi di tracciamento</span></li></ul>La nostra missione è garantire la sicurezza dei nostri clienti con discrezione, innovazione e un approccio funzionale personalizzato."
+      },
+      "compliance": {
+        "description": "In piena conformità con la normativa italiana vigente, Oracle-EP non propone sul mercato nazionale figure professionali quali bodyguard, PSD (Protective Security Detail) o Close Protection Officer. L'azienda opera invece attraverso un team di <span class='gold'>Analisti del Rischio e Investigatori privati</span> altamente qualificati e specializzati, dedicati al monitoraggio costante — in presenza e da remoto — dell'evoluzione dei processi di <span class='gold'>Risk Assessment e Risk Management, Contro-sorveglianza e sicurezza pro-attiva</span>.<br/><br/>Tale attività, fondamentale nei contesti di <span class='gold'>Travel Risk Management (TRM)</span>, consente di individuare tempestivamente le variazioni del livello di rischio e di adottare misure di prevenzione e mitigazione adeguate. Tutte le operazioni vengono svolte nel pieno rispetto dei più elevati standard internazionali, in particolare delle norme <span class='gold'>UNI ISO 31000:2018 e UNI ISO 31030:2021</span>."
+      },
+      "team": {
+        "overline": "Il nostro team",
+        "title": "Professionisti della sicurezza globale",
+        "description": "Il nostro principale punto di forza è assolutamente il Team. \n\n Il nostro Team è composto da ex Operatori delle Forze dell'Ordine e Militari e da Operatori della Sicurezza Globale. Vantiamo Operatori e Analisti con oltre 30 anni di esperienza in operazioni di sicurezza globale, specializzati in protezione fisica e gestione di contesti ad alto rischio, esperti in Counter-Terrorism e anticrimine."
+      },
+      "standards": {
+        "overline": "I nostri standard",
+        "title": "Sistema sicurezza professionale",
+        "description": "Oracle Executive Protection è composta da professionisti esperti nei ruoli chiave del \"Sistema Sicurezza\": Security Manager, Risk Analyst, Protective Security Specialist, Travel Risk Manager, Analisti anti terrorismo, Coordinatori Logistici, Driver, Skipper, Operatori di Cyber Sicurezza, piloti UAV. <br /><br /> <strong>In piena conformità con la normativa italiana, Oracle EP non propone sul mercato nazionale figure come bodyguard, PSD o close protector, ma un team di Analisti del Rischio altamente qualificati e specializzati. Questo team monitora costantemente, sia in presenza sia da remoto, l’evoluzione del Risk Assessment e Management, fattori in continuo cambiamento durante eventi e attività di Travel Risk Management (TRM), con l’obiettivo di prevenire e mitigare i rischi per i nostri clienti, nel rispetto dei più alti standard internazionali come le norme ISO 31000 e ISO 31030.</strong>"
+      },
+      "cta": {
+        "title": "Pronto a migliorare la tua sicurezza?",
+        "description": "Contattaci per una consulenza personalizzata",
+        "button": "Contattaci"
+      }
+    }
+  },
+  "footer": {
+    "description": "Società di consulenza, analisi e formazione nel settore sicurezza, difesa e protezione fisica e tecnologica.",
+    "certifications_title": "Le nostre Certificazioni",
+    "contact": {
+      "headline": "Contatti",
+      "email": "Email: info@oracleprotection.it", 
+      "phone": "Telefono: +39 392 926 4907"
+    },
+    "copyright": "© 2025 Oracle Executive Protection. Tutti i diritti riservati.",
+    "privacyPolicy": "Privacy Policy",
+    "company_description": "Oracle Executive Protection: il tuo partner di fiducia per la sicurezza globale. Oltre 30 anni di esperienza nella protezione di dirigenti, VIP e aziende in tutto il mondo.",
+    "quick_links": {
+      "title": "Link Rapidi",
+      "home": "Home",
+      "about": "Chi Siamo",
+      "services": "Servizi",
+      "contact": "Contatti"
+    },
+    "services": {
+      "title": "Servizi",
+      "executive_protection": "Protezione Esecutiva",
+      "travel_risk": "Travel Risk Management",
+      "security_consulting": "Consulenza Sicurezza",
+      "event_security": "Sicurezza Eventi"
+    },
+    "legal": {
+      "title": "Note Legali",
+      "privacy": "Privacy Policy",
+      "terms": "Termini di Servizio",
+      "cookies": "Cookie Policy"
+    },
+    "social": {
+      "follow": "Seguici",
+      "linkedin": "LinkedIn",
+      "twitter": "Twitter",
+      "facebook": "Facebook"
+    },
+    "certifications": {
+      "certificate": "Certificazione",
+      "iso31000": "ISO 31000",
+      "iso27001": "ISO 27001", 
+      "iso28000": "ISO 28000"
+    }
+  },
+  "travel_risk": {
+    "hero": {
+      "title": "Travel Risk Management",
+      "subtitle": "Servizio d'Eccellenza Personalizzato"
+    },
+    "overview": {
+      "title": "Servizio d'Eccellenza Personalizzato",
+      "description": "<span class='gold'>Oracle – Executive Protection</span> rappresenta una delle più importanti realtà internazionali nel <span class='gold'>Travel Risk Management</span>.<br/>Offriamo un servizio <span class='gold'>d'eccellenza, altamente personalizzato</span> per garantire che <span class='gold'>ogni tuo viaggio — business o vacanza, ovunque nel mondo — sia sicuro, fluido e privo di preoccupazioni</span>.<br/><br/>Specializzati nella gestione dei rischi di viaggio, combiniamo <span class='gold'>esperienza operativa d'élite, intelligence avanzata e pianificazione strategica</span> per proteggere <span class='gold'>te, la tua famiglia, i tuoi collaboratori e i tuoi interessi</span>, in ogni contesto.<br/><br/>Analizziamo minacce, pianifichiamo itinerari sicuri e forniamo supporto in tempo reale, 24/7.<br/><br/><span class='gold'>La tua tranquillità è la nostra missione.</span><br/>Anticipiamo ogni situazione. Rispondiamo a ogni imprevisto con <span class='gold'>esperienza, tecnologia e professionalità senza pari</span>."
+    },
+    "expertise": {
+      "title": "Esperienza Operativa d'Élite",
+      "description": "Specializzati nella gestione dei rischi di viaggio, combiniamo esperienza operativa d'élite, intelligence avanzata e pianificazione strategica per proteggere te, i tuoi collaboratori e i tuoi interessi, in ogni contesto.\n\nAnalizziamo minacce, pianifichiamo itinerari sicuri e forniamo supporto in tempo reale, 24/7."
+    },
+    "standards": {
+      "title": "Standard Internazionali",
+      "description": "Il nostro servizio di Travel Risk Management si basa su un processo strutturato e personalizzato. Valutiamo ogni aspetto del viaggio utilizzando i più alti standard e protocolli internazionali e tutta la nostra esperienza per rendere ogni momento del tuo viaggio protetto e armonioso.<br/><br/>Con un approccio discreto ma altamente efficace e l'utilizzo della tecnologia e delle metodologie più avanzate il nostro team di esperti si occupa di ogni dettaglio.<br/><br/>Il nostro compito è anticipare ogni possibile situazione di rischio e rispondere ad ogni imprevisto con esperienza e professionalità senza pari. La tua tranquillità è la nostra missione."
+    },
+    "team_intro": {
+      "title": "Team Specializzato Oracle",
+      "description": "Che sia un viaggio business o di vacanza: un Team specializzato di Oracle gestirà ogni dettaglio del tuo soggiorno."
+    },
+    "monitoring": {
+      "title": "Monitoriamo h24",
+      "description": "<ul><li>Risk Map</li><li>Analisi OSINT in tempo reale</li><li>Tracciamento degli spostamenti</li><li>Comunicazioni criptate</li></ul>"
+    },
+    "field_team": {
+      "title": "Il Team sul Campo"
+    },
+    "travel_risk_manager": {
+      "title": "Travel Risk Manager",
+      "description": "Al tuo fianco con massima discrezione e professionalità.<br/><br/>Team d'élite con esperienza nei più importanti contesti internazionali, esperti in:<br/><ul><li>Antiterrorismo</li><li>Close Protection VIP</li><li>Contro-sorveglianza</li><li>Analisi e mitigazione dei rischi</li><li>Intelligence Operativa</li></ul>"
+    },
+    "logistics_coordinator": {
+      "title": "Logistic Coordinator",
+      "description": "Personale dedicato alla pianificazione logistica:<br/><ul><li>Gestione di hotel, ristoranti, sale meeting</li><li>Coordinamento trasferimenti e relazioni con terzi</li><li>Permettono a te, al tuo team o alla tua famiglia di concentrarsi solo sul viaggio</li></ul>"
+    },
+    "security_board": {
+      "title": "Security Board",
+      "description": "Composto dal Chief Security Manager, analisti del rischio e specialisti antiterrorismo, il nostro Security Board monitora ogni dettaglio del tuo viaggio 24/7. Utilizziamo analisi OSINT, mappe di rischio e tecnologie avanzate per anticipare e gestire ogni possibile scenario."
+    },
+    "travel_risk_officer": {
+      "title": "Travel Risk Officer (TRO)",
+      "description": "I nostri Travel Risk Officer, sono professionisti d'élite con esperienza internazionale in antiterrorismo, close protection vip e intelligence.<br><br>Con discrezione e professionalità, si occupano di:<br><ul><li>Analisi e mitigazione dei Rischi.</li><li>Bonifiche ambientali di hotel, ristoranti e sale meeting.</li><li>Pianificazione e gestione di spostamenti sicuri.</li><li>Protezione ravvicinata per te o il tuo team.</li></ul>"
+    },
+    "operations": {
+      "title": "Come operiamo",
+      "description": "garantiamo la massima sicurezza per viaggi d'affari, vacanze in Italia o trasferte in destinazioni ad alto rischio"
+    },
+    "from_abroad": {
+      "title": "Dall'estero in Italia",
+      "subtitle": "Il lusso italiano, protetto con standard globali.",
+      "description": "<ul><li><span class='gold'>Prelievo in aeroporto</span> con protocolli di sicurezza</li><li><span class='gold'>Bonifiche fisiche e ambientali</span> di:<ul><li>Hotel, suite, ville</li><li>Sale conferenze e meeting room</li><li>Ristoranti e location private</li><li>Veicoli (auto, yacht, jet)</li></ul></li><li><span class='gold'>Risk Assessment continuo</span> durante tutto il soggiorno</li><li><span class='gold'>Supporto logistico personalizzato</span> in ogni dettaglio</li></ul>"
+    },
+    "to_abroad": {
+      "title": "Dall'Italia nel mondo",
+      "subtitle": "Da Roma a Riyadh, da Milano a Tel Aviv: il mondo è tuo. Noi lo rendiamo sicuro.",
+      "description": "<ul><li><span class='gold'>Pianificazione preventiva</span> con:<ul><li>Ambasciate, consolati, forze dell'ordine locali</li><li>Partner internazionali certificati</li></ul></li><li><span class='gold'>Analisi del rischio</span> con team di <span class='gold'>Analisti Antiterrorismo</span></li><li><span class='gold'>Team operativo sul campo</span> e supporto remoto h24</li><li>Operiamo in tutti i continenti, inclusi:<ul><li><span class='gold'>Destinazioni ad alto rischio</span></li><li><span class='gold'>Contesti di massimo lusso</span></li></ul></li></ul>"
+    },
+    "cta": {
+      "overline": "La tua tranquillità è la nostra missione",
+      "title": "Contattaci per una consulenza personalizzata",
+      "description": "I nostri esperti sono pronti a valutare le tue esigenze di sicurezza nei viaggi e sviluppare un piano di protezione su misura."
+    }
+  },
+  "strategicProtection": {
+    "breadcrumb": "Protezione Strategica",
+    "hero": {
+      "title": "Protezione Strategica Contro Le Minacce Globali",
+      "shortSubtitle": "Soluzioni avanzate di sicurezza per proteggere ciò che conta di più",
+      "subtitle": "Soluzioni avanzate di sicurezza Antiterrorismo e Anti crimine per istituzioni, aziende, corporate, infrastrutture pubbliche e private e siti sensibili, progettate per prevenire, proteggere e rispondere alle minacce, conformi ai più alti standard internazionali.",
+      "cta": "Scopri i Nostri Servizi"
+    },
+    "content": {
+      "mainTitle": "Esperti nella Protezione Strategica Globale",
+      "description1": "Con oltre 30 anni di esperienza nel settore della sicurezza, forniamo servizi specializzati di protezione strategica per istituzioni, aziende e infrastrutture critiche.",
+      "description2": "I nostri team di esperti combinano competenze accademiche avanzate con esperienza operativa sul campo, garantendo la massima efficacia nelle operazioni di sicurezza.",
+      "description3": "Operiamo secondo i più rigorosi standard internazionali per garantire protezione completa contro minacce terroristiche e criminali."
+    },
+    "overview": {
+      "title": "Oracle Executive Protection Partner di Fiducia",
+      "description": "Oracle Executive Protection è il partner di fiducia per soggetti istituzionali, organizzazioni internazionali e aziende che richiedono protezione avanzata contro le minacce di terrorismo politico, sociale o religioso e le minacce di stampo criminale.\n\nCon team di esperti con oltre 30 anni di esperienza in operazioni di sicurezza globale, specializzato in protezione fisica, gestione di contesti ad alto rischio, gestione delle crisi ed esperti in Counter-Terrorism e anti criminalità, con un impareggiabile sinergia tra certificazioni accademiche prestigiose ed esperienza sul campo, ed un importante struttura di intelligence strategica, cybersecurity, offriamo soluzioni di sicurezza integrate combinando la nostra esperienza personale con i più alti standard internazionali in materia di sicurezza e antiterrorismo e garantendo protezione e resilienza globale."
+    },
+    "services": {
+      "title": "I Nostri Servizi",
+      "items": [
+        "Analisi e Gestione dei Rischi",
+        "Executive Protection", 
+        "Security Management",
+        "Intelligence e Tecnologia di sicurezza fisica e delle comunicazioni avanzata",
+        "Cybersecurity",
+        "Formazione d'eccellenza specializzata"
+      ]
+    },
+    "certifications": {
+      "overline": "I nostri standard",
+      "title": "Standard e Certificazioni Internazionali",
+      "subtitle": "In collaborazione con prestigiosi partner internazionali, operiamo nel rispetto dei più rigorosi protocolli di sicurezza e protezione, conformi ai più elevati standard internazionali:",
+      "items": [
+        {
+          "title": "Advanced Certificate in Terrorism Studies",
+          "organization": "The Handa Centre for the Study of Terrorism and Political Violence e University of St Andrews",
+          "description": "La più importante certificazione sullo studio e i protocolli di sicurezza, difesa e protezione anti terrorismo."
+        },
+        {
+          "title": "ISO 31000",
+          "organization": "Standard internazionale per la gestione del rischio",
+          "description": "Fornisce principi e linee guida per identificare, valutare e gestire i rischi in modo sistematico a livello globale."
+        },
+        {
+          "title": "UNI ISO 31030",
+          "organization": "Linee guida per la gestione dei rischi legati ai viaggi d'affari",
+          "description": "Focalizzata sulla sicurezza e il benessere dei dipendenti in trasferta."
+        },
+        {
+          "title": "Hospitality Security Guidelines",
+          "organization": "Linee guida per la sicurezza nel settore dell'ospitalità",
+          "description": "Mirate a proteggere ospiti, personale e strutture attraverso misure preventive e gestionali."
+        },
+        {
+          "title": "ISO 27002",
+          "organization": "Linee guida per la gestione della sicurezza delle informazioni",
+          "description": "Pratiche consigliate per proteggere dati e sistemi aziendali."
+        },
+        {
+          "title": "ISO 27005",
+          "organization": "Standard per la gestione del rischio nella sicurezza delle informazioni",
+          "description": "Fornisce un approccio strutturato per identificare, valutare e mitigare i rischi."
+        }
+      ]
+    },
+    "cta": {
+      "title": "Hai Bisogno di Protezione Strategica?",
+      "description": "Contatta i nostri esperti per una consulenza personalizzata sui nostri servizi di protezione strategica avanzata.",
+      "button": "Contattaci Ora"
+    }
+  },
+  "events": {
+    "hero": {
+      "title": "Eventi VIP",
+      "subtitle": "Proteggiamo i tuoi ospiti, il tuo evento e la tua reputazione con servizi di security management su misura per eventi esclusivi.",
+      "cta": "Richiedi Consulenza"
+    },
+    "overview": {
+      "overline": "Security Management",
+      "title": "<span class='gold'>Security Management</span> per Eventi Esclusivi",
+      "description": "Che sia un Meeting Business con personalità di alto profilo, un gala esclusivo, un evento VIP, un matrimonio di lusso o un summit internazionale, il nostro servizio di <span class='gold'>Security Management</span> garantisce protezione discreta e impeccabile ed è progettato per integrarsi perfettamente con l'esclusività del tuo evento.<br/><br/><span class='gold'>Rendiamo il tuo evento indimenticabile e sicuro.</span>"
+    },
+    "features": {
+      "title": "Il Nostro Approccio alla Sicurezza"
+    },
+    "protocols": {
+      "overline": "I Nostri Protocolli",
+      "title": "<span class='gold'>Protocolli di sicurezza personalizzati</span>",
+      "items": [
+        "Risk Assessment e Risk Management",
+        "Controllo accessi discreto e tecnologicamente avanzato",
+        "Protezione Esecutiva VIP per ospiti di alto profilo",
+        "Bonifiche ambientali",
+        "Comunicazioni Criptate",
+        "Piani di emergenza"
+      ]
+    },
+    "assessment": {
+      "overline": "Analisi Completa",
+      "title": "Cosa valutiamo",
+      "description": "Dalla <span class='gold'>sicurezza fisica</span> alla <span class='gold'>sicurezza delle comunicazioni</span>, proteggiamo <span class='gold'>ogni aspetto</span> del tuo evento.<br/><br/>Il nostro Team di professionisti analizza <span class='gold'>ogni vulnerabilità</span> della struttura e dell'organizzazione e <span class='gold'>ogni possibile minaccia, esterna o interna</span>, alla riuscita e alla sicurezza dell'evento."
+    },
+    "vip_protection": {
+      "overline": "Protezione VIP",
+      "title": "<span class='gold'>Protezione d'élite per VIP e celebrità</span>",
+      "items": [
+        "Operatori dedicati con <span class='gold'>formazione internazionale</span>",
+        "<span class='gold'>Presenza invisibile</span>, ma <span class='gold'>assoluta efficacia</span>",
+        "<span class='gold'>Preserviamo l'atmosfera esclusiva</span> dell'evento",
+        "Gestione di flussi, ingressi, uscite, aree riservate"
+      ]
+    },
+    "standards": {
+      "overline": "Eccellenza Operativa",
+      "title": "<span class='gold'>Il nostro standard operativo</span>",
+      "description": "Ogni operatore è formato secondo i <span class='gold'>più alti standard internazionali — operativi e accademici</span> — per garantire:",
+      "items": [
+        "<span class='gold'>Esperienza fluida</span> per gli ospiti",
+        "<span class='gold'>Sicurezza professionale</span>",
+        "<span class='gold'>Eleganza e discrezione assoluta</span>"
+      ]
+    },
+    "services": {
+      "overline": "I Nostri Servizi",
+      "title": "Soluzioni Complete per il Tuo Evento",
+      "subtitle": "Un approccio integrato che copre ogni aspetto della sicurezza, dalla pianificazione all'esecuzione, garantendo un'esperienza impeccabile.",
+      "items": [
+        {
+          "icon": "solar:shield-star-bold",
+          "title": "Risk Assessment",
+          "description": "Analisi completa delle vulnerabilità della location, identificazione delle minacce e sviluppo di strategie di mitigazione personalizzate."
+        },
+        {
+          "icon": "solar:users-group-rounded-bold",
+          "title": "Controllo Accessi",
+          "description": "Sistemi di accreditamento avanzati, verifica ospiti discreta e gestione dei flussi per garantire sicurezza senza compromettere l'eleganza."
+        },
+        {
+          "icon": "solar:eye-bold",
+          "title": "Sorveglianza Discreta",
+          "description": "Operatori in abiti civili, integrazione perfetta con lo staff dell'evento e monitoraggio continuo delle aree critiche."
+        },
+        {
+          "icon": "solar:lock-keyhole-bold",
+          "title": "Bonifiche Ambientali",
+          "description": "Ispezione tecnica per rilevare dispositivi di intercettazione, microspie e telecamere nascoste negli spazi dell'evento."
+        },
+        {
+          "icon": "solar:phone-calling-bold",
+          "title": "Comunicazioni Sicure",
+          "description": "Sistemi di comunicazione criptati per il coordinamento del team e protezione delle comunicazioni degli ospiti VIP."
+        },
+        {
+          "icon": "solar:document-bold",
+          "title": "Piani di Emergenza",
+          "description": "Procedure di evacuazione, gestione delle crisi e coordinamento con le autorità locali per ogni eventualità."
+        }
+      ]
+    },
+    "counter_surveillance": {
+      "title": "Contro sorveglianza",
+      "subtitle": "INVESTIGAZIONI | BONIFICHE AMBIENTALI | COMUNICAZIONI CRIPTATE",
+      "intro": "<span class='gold'>Oracle EP</span> attraverso la divisione <span class='gold'>Detective Service</span>, con Licenza di Pubblica Sicurezza per Investigazioni Private, è specializzata in investigazioni e contro-sorveglianza per VIP, Istituzioni e aziende.",
+      "cards": [
+        {
+          "title": "Bonifiche Ambientali",
+          "description": "Proteggi la tua reputazione in ogni circostanza. Trasforma ogni tua riunione, i tuoi uffici, la tua auto, la tua casa e i tuoi eventi nel posto più sicuro al mondo per le tue comunicazioni.<ul><li>Bonifiche fisiche e ambientali con la migliore tecnologia sul mercato</li><li>Rilevamento e neutralizzazione di microspie, telecamere nascoste, microfoni, dispositivi di registrazione</li><li>Blocco di ogni tentativo di intercettazione tramite cellulari o apparecchiature non autorizzate</li></ul>"
+        },
+        {
+          "title": "Comunicazioni Criptate",
+          "subtitle": "Silent Phone – Esclusiva Nazionale",
+          "description": "Il sistema di comunicazione più sicuro al mondo. Software di livello militare per telefonate, messaggistica e videocall 100% criptate:<ul><li>Nessun dispositivo hardware</li><li>Nessuna SIM fisica</li><li>Registrazione in totale anonimato</li><li>Zero fughe di metadati</li><li>Impossibile tracciare, intercettare o decifrare</li></ul>"
+        },
+        {
+          "title": "Contro sorveglianza Pro Attiva",
+          "description": "Un Team di specialisti certificati della contro sorveglianza dalla sicurezza esecutiva alla cyber sicurezza al tuo fianco dalla pianificazione all'esecuzione di ogni tuo viaggio o meeting proteggerà ogni tua informazione, ogni tuo dato sensibile e la tua reputazione da ogni attacco fisico e cibernetico."
+        }
+      ]
+    },
+    "cta": {
+      "title": "Proteggi il Tuo Evento VIP",
+      "subtitle": "Contatta i nostri esperti per una consulenza personalizzata sui nostri servizi di security management per eventi esclusivi.",
+      "button": "Contattaci Ora"
+    }
+  },
+  "luxurySecurity": {
+    "hero": {
+      "title": "Luxury Security Management",
+      "shortSubtitle": "Sicurezza d'élite per Hotel di Lusso e Dimore Private",
+      "subtitle": "Sicurezza d'élite per Hotel di Lusso e Dimore Private. Trasformiamo il vostro Hotel e proteggiamo la vostra famiglia con servizi di security management su misura, dove sicurezza e protezione diventano un punto di forza attrattivo per una clientela VIP, preservando classe, eleganza e discrezione.",
+      "cta": "Richiedi Consulenza"
+    },
+    "breadcrumbs": {
+      "home": "Home",
+      "current": "Luxury Security"
+    },
+    "introduction": {
+      "overline": "Hotel di Lusso & Dimore Private",
+      "title": "Un Unico Standard di Eccellenza",
+      "description": "Oracle Executive Protection unisce l'esperienza nella protezione di strutture alberghiere di prestigio con la cura dedicata alle dimore private più esclusive. Dalla sicurezza invisibile per i vostri ospiti VIP alla protezione totale della vostra famiglia: un approccio integrato che garantisce i massimi standard di sicurezza in ogni contesto luxury."
+    },
+    "riskAssessment": {
+      "overline": "Risk Assessment",
+      "title": "Analisi Completa delle Vulnerabilità",
+      "description": "Attraverso un approfondito Risk Assessment valutiamo tutte le vulnerabilità fisiche, strutturali e tecnologiche del tuo Hotel, I rischi per gli ospiti, minacce esterne ed interne atte a rovinare la reputazione del tuo Hotel e la sicurezza di clienti e personale in linea con i più importanti standard internazionali come UNI ISO 31000, UNI ISO 31030 e Hospitality Security Guidelines."
+    },
+    "securitySystems": {
+      "overline": "Sistemi di Sicurezza",
+      "title": "Protezione Fisica e Digitale",
+      "description": "Dalla sicurezza fisica attiva e passiva alla cybersicurezza rendiamo la vostra struttura più resiliente e più sicura. Progettiamo protocolli di sicurezza e asset personalizzati e formiamo il vostro personale con corsi certificati per essere pronti a rispondere ad ogni emergenza con determinazione, sicurezza legale ed esperienza."
+    },
+    "expertTeam": {
+      "overline": "Il Nostro Team",
+      "title": "Esperti a Vostra Disposizione",
+      "description": "Mettiamo a vostra disposizione i nostri esperti: tra cui Travel Risk Manager e Travel Risk Officer, Protective Security Specialist, analisti e specialisti in cybersecurity che assicurano protezione discreta e continua per fornirvi protezione e Travel Risk Management per i vostri clienti più prestigiosi e i nostri servizi esclusivi di sicurezza per i vostri eventi VIP."
+    },
+    "privateResidences": {
+      "overline": "Dimore Private",
+      "title": "La Sicurezza della Tua Famiglia",
+      "quote": "Non esisterà mai qualcosa più importante della sicurezza di chi ami. Rendi il tuo nido il luogo realmente sicuro per la tua famiglia."
+    },
+    "residenceAssessment": {
+      "overline": "Valutazione Residenziale",
+      "title": "Analisi Completa della Tua Dimora",
+      "description": "Il nostro Team di professionisti valuterà le vulnerabilità strutturali, della tua dimora, rischi ambientali, minacce esterne e lo stato attuale dei tuoi sistemi difensivi attivi e passivi."
+    },
+    "customSecurity": {
+      "overline": "Sicurezza Personalizzata",
+      "title": "Sistemi su Misura per Te",
+      "description": "Progettiamo il tuo nuovo sistema anti intrusione nella tua abitazione e protocolli di sicurezza personalizzati, includendo le più moderne tecnologie di sicurezza, protezione e gestione delle emergenze. Vi consegneremo protocolli scritti e asset personalizzati."
+    },
+    "familyTraining": {
+      "overline": "Formazione Familiare",
+      "title": "Il Nostro Valore Aggiunto",
+      "description": "Vi portiamo, attraverso la nostra consolidata esperienza sul campo, la cosa più importante in assoluto, il nostro valore aggiunto a tutto quello che potreste trovare oggi sul mercato: i nostri professionisti lavoreranno con la famiglia ad una formazione tecnica specifica sui protocolli di sicurezza da effettuare.\n\nScrivici e richiedici i nostri servizi di portierato e formazione di GpG art 133."
+    },
+    "cta": {
+      "title": "Proteggi la Tua Struttura di Lusso",
+      "description": "Contatta i nostri esperti per una valutazione gratuita dei rischi e scopri come possiamo elevare il livello di sicurezza della tua struttura.",
+      "button": "Richiedi Valutazione Gratuita"
+    }
+  },
+  "counterSurveillance": {
+    "hero": {
+      "title": "Contro Sorveglianza",
+      "subtitle": "INVESTIGAZIONI | BONIFICHE AMBIENTALI | COMUNICAZIONI CRIPTATE",
+      "cta": "Richiedi Consulenza"
+    },
+    "breadcrumbs": {
+      "home": "Home",
+      "current": "Contro Sorveglianza"
+    },
+    "intro": {
+      "title": "Detective Service",
+      "description": "Oracle EP attraverso la divisione Detective Service, con <span class='gold'>Licenza di Pubblica Sicurezza per Investigazioni Private</span>, è specializzata in <span class='gold'>investigazioni e contro-sorveglianza</span> per <span class='gold'>VIP, Istituzioni e aziende</span>."
+    },
+    "sweeping": {
+      "title": "Bonifiche Ambientali",
+      "subtitle": "Proteggi la tua reputazione in ogni circostanza",
+      "description": "Trasforma ogni tua riunione, i tuoi uffici, la tua auto, la tua casa e i tuoi eventi nel posto più sicuro al mondo per le tue comunicazioni.",
+      "items": [
+        "<span class='gold'>Bonifiche fisiche e ambientali</span> con la <span class='gold'>migliore tecnologia sul mercato</span>",
+        "<span class='gold'>Rilevamento e neutralizzazione</span> di microspie, telecamere nascoste, microfoni e dispositivi di registrazione",
+        "<span class='gold'>Blocco di ogni tentativo di intercettazione</span> tramite cellulari o apparecchiature non autorizzate"
+      ]
+    },
+    "encrypted": {
+      "title": "Comunicazioni Criptate",
+      "subtitle": "Silent Phone – Esclusiva Nazionale",
+      "description": "Il sistema di comunicazione più sicuro al mondo. Software di <span class='gold'>livello militare</span> per <span class='gold'>telefonate, messaggistica e videocall 100% criptate</span>:",
+      "items": [
+        "Nessun dispositivo hardware",
+        "Nessuna SIM fisica",
+        "Registrazione in <span class='gold'>totale anonimato</span>",
+        "<span class='gold'>Zero fughe di metadati</span>",
+        "<span class='gold'>Impossibile tracciare, intercettare o decifrare</span>"
+      ]
+    },
+    "proactive": {
+      "title": "Contro Sorveglianza Pro Attiva",
+      "description": "Un Team di specialisti certificati della contro sorveglianza dalla sicurezza esecutiva alla cyber sicurezza al tuo fianco dalla pianificazione all'esecuzione di ogni tuo viaggio o meeting proteggerà ogni tua informazione, ogni tuo dato sensibile e la tua reputazione da ogni attacco fisico e cibernetico."
+    },
+    "services": {
+      "corporate": {
+        "title": "Indagini Aziendali",
+        "description": "Investigazioni su concorrenza sleale, infedeltà dei dipendenti, furti interni, assenteismo e tutela del patrimonio aziendale. Supporto legale per controversie commerciali."
+      },
+      "private": {
+        "title": "Indagini Private",
+        "description": "Investigazioni per infedeltà coniugale, stalking, molestie, tutela dei minori, ricerca persone scomparse e verifica affidabilità di collaboratori o partner."
+      },
+      "cyber": {
+        "title": "Cyber Security",
+        "description": "Protezione da attacchi informatici, analisi forensi digitali, recupero dati, monitoraggio del dark web e protezione della reputazione online."
+      }
+    },
+    "cta": {
+      "title": "Proteggi le Tue Informazioni",
+      "subtitle": "Contatta i nostri esperti per una consulenza riservata sui servizi di contro sorveglianza e protezione delle informazioni sensibili.",
+      "button": "Contattaci Ora"
+    }
+  },
+  "contact": {
+    "hero": {
+      "overline": "Contattaci",
+      "title": "Pronto per Proteggere il Tuo Mondo?",
+      "description": "Contatta il nostro team di esperti per una consulenza personalizzata e scopri come possiamo proteggere ciò che conta di più per te.",
+      "button": "Richiedi Consulenza"
+    },
+    "page": {
+      "breadcrumbs": {
+        "home": "Home",
+        "current": "Contatti"
+      },
+      "info": {
+        "overline": "Come Raggiungerci",
+        "title": "Informazioni di Contatto",
+        "whatsapp": {
+          "title": "WhatsApp"
+        },
+        "signal": {
+          "title": "Signal"
+        },
+        "email": {
+          "title": "Email"
+        },
+        "availability": {
+          "title": "Disponibilità",
+          "value": "24/7 Servizio di Emergenza"
+        }
+      },
+      "why": {
+        "overline": "Perché Sceglierci",
+        "title": "Il Partner Giusto per la Tua Sicurezza",
+        "subtitle": "Con oltre 30 anni di esperienza nel settore della sicurezza, Oracle Executive Protection è il partner ideale per proteggere ciò che conta di più per te."
+      },
+      "form": {
+        "overline": "Richiedi Informazioni",
+        "title": "Come Possiamo Aiutarti?",
+        "description": "Compila il modulo sottostante per ricevere una consulenza personalizzata. Il nostro team di esperti ti contatterà entro 24 ore per discutere le tue esigenze di sicurezza.",
+        "call_preference": "Preferisci una chiamata immediata?",
+        "labels": {
+          "name": "Nome e Cognome",
+          "email": "Email",
+          "phone": "Telefono",
+          "subject": "Oggetto",
+          "message": "Messaggio",
+          "submit": "Invia Richiesta"
+        }
+      }
+    }
+  },
+  "cookies": {
+    "title": "Utilizziamo i cookie per migliorare la tua esperienza",
+    "message": "Questo sito utilizza cookie tecnici e di analisi per fornire una migliore esperienza di navigazione. Continuando a navigare accetti l'utilizzo dei cookie.",
+    "acceptAll": "Accetta tutti",
+    "acceptSelection": "Accetta selezione",
+    "rejectAll": "Rifiuta tutti",
+    "moreInfo": "Gestisci preferenze",
+    "preferences": {
+      "title": "Preferenze Cookie",
+      "description": "Puoi personalizzare le tue preferenze sui cookie qui di seguito. Abilita o disabilita le seguenti categorie e salva la tua selezione.",
+      "necessary": {
+        "title": "Cookie necessari",
+        "description": "Questi cookie sono essenziali per il funzionamento del sito web e non possono essere disabilitati."
+      },
+      "analytics": {
+        "title": "Cookie di analisi",
+        "description": "Questi cookie ci aiutano a comprendere come i visitatori interagiscono con il sito web raccogliendo e fornendo informazioni in forma anonima."
+      },
+      "marketing": {
+        "title": "Cookie di marketing",
+        "description": "Questi cookie sono utilizzati per tracciare i visitatori sui siti web per mostrare annunci pertinenti e coinvolgenti."
+      },
+      "save": "Salva preferenze",
+      "close": "Chiudi"
+    }
+  },
+  "team": {
+    "page": {
+      "hero": {
+        "title": "Il Team",
+        "subtitle": "Nati per Proteggere… Professionisti esperti nei ruoli chiave del Sistema Sicurezza, meticolosamente selezionati con background d'eccellenza.",
+        "cta": "Richiedi una consulenza"
+      },
+      "breadcrumbs": {
+        "team": "Il Team"
+      },
+      "professionals": {
+        "overline": "I Professionisti",
+        "title": "Esperti nel Sistema Sicurezza",
+        "description": "Oracle Executive Protection è composta da professionisti esperti nei ruoli chiave del \"Sistema Sicurezza\": Security Manager, Risk Analyst, Protective Security Specialist, Travel Risk Manager, Analisti anti terrorismo, Coordinatori Logistici. Meticolosamente selezionati con background d'eccellenza e affidabilità esclusiva."
+      },
+      "leadership": {
+        "overline": "Leadership",
+        "title": "Una leadership operativa che garantisce soluzioni rapide",
+        "description": "Una leadership operativa che garantisce soluzioni rapide ed efficaci sul campo, analisti del rischio e anti terrorismo. Da anni curiamo la sicurezza e la protezione di persone e famiglie, aziende, siti sensibili, infrastrutture critiche, confini, stati, perimetri che dovevano essere invalicabili, luoghi di culto addestrando alcuni dei migliori professionisti nel Security Management, nel close Protection e nell'Antiterrorismo moderno."
+      },
+      "organigramma": {
+        "overline": "Struttura Organizzativa",
+        "title": "Organigramma dei ruoli della nostra società",
+        "security_board": "Security Board",
+        "field_direction": "Direzione sul campo", 
+        "field_operators": "Operatori sul campo",
+        "support_staff": "Staff di supporto",
+        "roles": {
+          "chief_security_manager": "Chief Security Manager",
+          "security_manager": "Security Manager", 
+          "risk_analyst": "Risk Analyst",
+          "counter_terrorism_analyst": "Counter Terrorism Analyst",
+          "operative_security_manager": "Operative Security Manager",
+          "team_leader": "Team Leader",
+          "travel_risk_officer": "Travel Risk Officer",
+          "protective_security_specialist": "Protective Security Specialist",
+          "security_officer": "Security Officer",
+          "driver": "Driver",
+          "uav_pilot": "UAV Pilot",
+          "security_system_specialist": "Security System Specialist",
+          "logistics_coordinator": "Logistics Coordinator"
+        }
+      },
+      "standards": {
+        "overline": "Formazione",
+        "title": "Standard internazionali e competenza",
+        "description": "Ogni membro del nostro team è formato secondo i più alti standard internazionali, assicurando competenza, discrezione e prontezza in ogni situazione grazie ad un'esperienza sul campo di massimo livello."
+      },
+      "research": {
+        "overline": "Innovazione",
+        "title": "Ricerca continua e sviluppo tecnologico",
+        "description": "Siamo impegnati nella ricerca continua delle più aggiornate tecniche di difesa, intelligence e protezione fisica e dei migliori sistemi tecnologici, forti anche di una sezione di sviluppo interno di Protezione Tecnologica."
+      },
+      "quote": {
+        "text": "Il nostro team unisce esperienza internazionale, formazione continua e dedizione totale per garantire la massima sicurezza in ogni scenario operativo."
+      },
+      "cta": {
+        "title": "Affidati ai nostri professionisti",
+        "description": "Contattaci per conoscere meglio il nostro team e scopri come la nostra esperienza può garantire la tua sicurezza.",
+        "button": "Richiedi una consulenza"
+      }
+    }
+  }
+}

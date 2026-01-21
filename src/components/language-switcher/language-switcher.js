@@ -69,11 +69,19 @@ export default function LanguageSwitcher() {
             width: 160,
             display: 'flex',
             flexDirection: 'column',
+            listStyle: 'none',
             [`& .MuiMenuItem-root`]: {
               px: 1,
               py: 0.75,
               gap: 2,
               borderRadius: 0.75,
+              listStyle: 'none',
+              '&::before': {
+                display: 'none',
+              },
+              '&::marker': {
+                display: 'none',
+              },
               [`&.Mui-selected`]: {
                 bgcolor: 'action.selected',
                 fontWeight: 'fontWeightSemiBold',

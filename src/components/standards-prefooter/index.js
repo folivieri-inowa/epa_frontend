@@ -2,6 +2,7 @@
 
 import { useState, useEffect } from 'react';
 import { m } from 'framer-motion';
+import { useTranslation } from 'react-i18next';
 import { alpha, useTheme } from '@mui/material/styles';
 
 import Box from '@mui/material/Box';
@@ -19,36 +20,16 @@ const viewportConfig = { once: true, amount: 0.6 };
 
 // ----------------------------------------------------------------------
 
-// Standard e Linee guida
-const STANDARDS = [
-  { code: 'ISO 31000', name: 'Standard internazionale per la gestione del rischio' },
-  { code: 'ISO 31030', name: 'Linee guida per la gestione dei rischi legati ai viaggi d\'affari' },
-  { code: 'ISO 22301', name: 'Standard internazionale per i sistemi di gestione della continuità operativa: protegge le organizzazioni da eventi disruptivi garantendo la resilienza e il recupero' },
-  { code: 'ISO 27002 ATAB', name: 'Linee guida per la gestione della sicurezza delle informazioni' },
-  { code: 'ICAO', name: 'International Civil Aviation Organization: agenzia ONU per gli standard internazionali della navigazione aerea civile' },
-  { code: 'ISPS Code', name: 'International Ship and Port Facility Security Code: codice IMO per la sicurezza delle navi e strutture portuali' },
-  { code: 'TCCC - Tactical Combat Casualty Care', name: 'Linee guida per il soccorso traumatologico preospedaliero in ambienti operativi' },
-  { code: 'TECC - Tactical Emergency Casualty Care', name: 'Protocolli per l\'assistenza ai pazienti in ambienti tattici civili' },
-];
-
-// Certificazioni
-const CERTIFICATIONS = [
-  { 
-    title: 'Certificazione Anti Terrorismo',
-    org: 'Detective Service - Investigazioni e Sicurezza',
-    description: 'Certificazione sullo studio e i protocolli di sicurezza, difesa e protezione anti terrorismo.',
-    image: '/assets/images/certifications/detective-service-terrorism.jpg'
-  },
-  { 
-    title: 'Tactical Casualty Care - Crisis Medicine',
-    org: 'Accreditato CAPCE',
-    description: 'The evaluation and treatment of the tactical casualty during the Care Under Fire/Direct Threat and Tactical Field Care/Indirect Threat phases.',
-    image: '/assets/images/certifications/tc2-tactical-casualty-care.jpg'
-  },
-];
-
 export default function StandardsPreFooter() {
+  const { t } = useTranslation();
   const theme = useTheme();
+  
+  // Carica standards e certifications dalle traduzioni
+  const STANDARDS = t('standards_prefooter.standards', { returnObjects: true });
+  const CERTIFICATIONS = t('standards_prefooter.certifications', { returnObjects: true }).map((cert, idx) => ({
+    ...cert,
+    image: `/assets/images/certifications/${idx === 0 ? 'detective-service-terrorism.jpg' : 'tc2-tactical-casualty-care.jpg'}`
+  }));
   const [expandedStandard, setExpandedStandard] = useState(null);
   const [expandedCert, setExpandedCert] = useState(null);
   const [isMounted, setIsMounted] = useState(false);
@@ -113,7 +94,7 @@ export default function StandardsPreFooter() {
               mb: 2
             }}
           >
-            I Nostri Standard
+            {t('standards_prefooter.overline_standards')}
           </Typography>
         </m.div>
 
@@ -127,7 +108,7 @@ export default function StandardsPreFooter() {
               fontWeight: 700,
             }}
           >
-            Standard e Linee Guida
+            {t('standards_prefooter.title_standards')}
           </Typography>
         </m.div>
 
@@ -235,7 +216,7 @@ export default function StandardsPreFooter() {
               mb: 2
             }}
           >
-            Le Nostre Certificazioni
+            {t('standards_prefooter.overline_certifications')}
           </Typography>
         </m.div>
 
@@ -249,7 +230,7 @@ export default function StandardsPreFooter() {
               fontWeight: 700,
             }}
           >
-            Certificati da
+            {t('standards_prefooter.title_certifications')}
           </Typography>
         </m.div>
 

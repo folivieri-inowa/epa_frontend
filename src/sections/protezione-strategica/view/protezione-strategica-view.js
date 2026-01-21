@@ -482,7 +482,6 @@ export default function ProtezioneStrategicaView() {
       <Box sx={{ bgcolor: '#1A2332' }}>
         {renderContent}
         {renderOverview}
-        {renderCertifications}
         {renderCTA}
       </Box>
     </MainLayout>

@@ -19,7 +19,7 @@
   "navigation": {
     "menu": "Menu",
     "home": "Home",
-    "about": "Chi siamo", 
+    "about": "Chi siamo",
     "team": "Il Team",
     "travel_risk_management": "Travel Risk Management",
     "strategic_protection": "Protezione Strategica",
@@ -51,7 +51,7 @@
       "keywords": "travel risk management, gestione rischio viaggi, sicurezza viaggi business, protezione travel internazionale"
     },
     "events": {
-      "title": "Eventi VIP | Oracle Executive Protection", 
+      "title": "Eventi VIP | Oracle Executive Protection",
       "description": "Sicurezza eventi VIP Oracle Executive Protection: protezione discreta ed efficace per eventi esclusivi, cerimonie private e manifestazioni di alto profilo.",
       "keywords": "sicurezza eventi VIP, protezione eventi esclusivi, security management eventi, sicurezza cerimonie private"
     },
@@ -75,12 +75,12 @@
       "stats": {
         "experience": "Anni di Esperienza",
         "clients": "Clienti Protetti",
-        "support": "Supporto Continuo", 
+        "support": "Supporto Continuo",
         "countries": "Paesi Coperti"
       },
       "scroll": "Scorri per esplorare"
     },
-"split_section": {
+    "split_section": {
       "title": "Travel Risk Management",
       "quote": "Il tuo viaggio, ovunque nel mondo, deve essere perfetto. Noi lo rendiamo sicuro.",
       "description": "Attraverso l'esperienza dei nostri Operatori e Manager e con la tecnologia avanzata di cui disponiamo siamo leader globali nel Travel Risk Management. <br /><br /> Offriamo soluzioni d'eccellenza, su misura per rendere ogni tuo viaggio – d'affari o di piacere – sicuro, fluido e senza pensieri, ovunque nel mondo.",
@@ -119,7 +119,7 @@
     "separator_banner_3": {
       "title": "La sicurezza non è un prodotto, ma un processo continuo di evoluzione e miglioramento"
     },
-"split_section_reversed": {
+    "split_section_reversed": {
       "title": "Eventi VIP",
       "quote": "Proteggiamo i tuoi ospiti, il tuo evento, la tua reputazione.",
       "description": "Garantiamo sicurezza discreta e d'élite per eventi esclusivi e protezione esecutiva di alto profilo e VIP. <br /><br /> Dalla pianificazione all'esecuzione, ogni dettaglio è studiato con professionalità e precisione. Proteggiamo i vostri ospiti, la loro reputazione e ogni vostra comunicazione di valore con tecnologie all'avanguardia e oltre 30 anni di esperienza in antiterrorismo e sicurezza.",
@@ -166,14 +166,6 @@
       "description": "Il nostro team di esperti è pronto a valutare le tue esigenze specifiche e offrirti soluzioni su misura per la tua sicurezza.",
       "button": "Richiedi informazioni",
       "info": {
-        "whatsapp": {
-          "title": "WhatsApp",
-          "value": "+39 392 926 4907"
-        },
-        "signal": {
-          "title": "Signal", 
-          "value": "+39 392 926 4907"
-        },
         "1": {
           "title": "Email",
           "value": "info@oracleprotection.it"
@@ -181,6 +173,14 @@
         "2": {
           "title": "Disponibilità",
           "value": "Servizio di emergenza 24/7"
+        },
+        "whatsapp": {
+          "title": "WhatsApp",
+          "value": "+39 392 926 4907"
+        },
+        "signal": {
+          "title": "Signal",
+          "value": "+39 392 926 4907"
         }
       }
     },
@@ -276,7 +276,7 @@
     "certifications_title": "Le nostre Certificazioni",
     "contact": {
       "headline": "Contatti",
-      "email": "Email: info@oracleprotection.it", 
+      "email": "Email: info@oracleprotection.it",
       "phone": "Telefono: +39 392 926 4907"
     },
     "copyright": "© 2025 Oracle Executive Protection. Tutti i diritti riservati.",
@@ -311,7 +311,7 @@
     "certifications": {
       "certificate": "Certificazione",
       "iso31000": "ISO 31000",
-      "iso27001": "ISO 27001", 
+      "iso27001": "ISO 27001",
       "iso28000": "ISO 28000"
     }
   },
@@ -385,7 +385,7 @@
       "title": "Protezione Strategica Contro Le Minacce Globali",
       "shortSubtitle": "Soluzioni avanzate di sicurezza per proteggere ciò che conta di più",
       "subtitle": "Soluzioni avanzate di sicurezza Antiterrorismo e Anti crimine per istituzioni, aziende, corporate, infrastrutture pubbliche e private e siti sensibili, progettate per prevenire, proteggere e rispondere alle minacce, conformi ai più alti standard internazionali.",
-      "cta": "Scopri i Nostri Servizi"
+      "cta": "Richiedi Consulenza"
     },
     "content": {
       "mainTitle": "Esperti nella Protezione Strategica Globale",
@@ -401,7 +401,7 @@
       "title": "I Nostri Servizi",
       "items": [
         "Analisi e Gestione dei Rischi",
-        "Executive Protection", 
+        "Executive Protection",
         "Security Management",
         "Intelligence e Tecnologia di sicurezza fisica e delle comunicazioni avanzata",
         "Cybersecurity",
@@ -782,12 +782,12 @@
         "overline": "Struttura Organizzativa",
         "title": "Organigramma dei ruoli della nostra società",
         "security_board": "Security Board",
-        "field_direction": "Direzione sul campo", 
+        "field_direction": "Direzione sul campo",
         "field_operators": "Operatori sul campo",
         "support_staff": "Staff di supporto",
         "roles": {
           "chief_security_manager": "Chief Security Manager",
-          "security_manager": "Security Manager", 
+          "security_manager": "Security Manager",
           "risk_analyst": "Risk Analyst",
           "counter_terrorism_analyst": "Counter Terrorism Analyst",
           "operative_security_manager": "Operative Security Manager",
@@ -820,5 +820,57 @@
         "button": "Richiedi una consulenza"
       }
     }
+  },
+  "standards_prefooter": {
+    "overline_standards": "I Nostri Standard",
+    "title_standards": "Standard e Linee Guida",
+    "overline_certifications": "Le Nostre Certificazioni",
+    "title_certifications": "Certificati da",
+    "standards": [
+      {
+        "code": "ISO 31000",
+        "name": "Standard internazionale per la gestione del rischio"
+      },
+      {
+        "code": "ISO 31030",
+        "name": "Linee guida per la gestione dei rischi legati ai viaggi d'affari"
+      },
+      {
+        "code": "ISO 22301",
+        "name": "Standard internazionale per i sistemi di gestione della continuità operativa"
+      },
+      {
+        "code": "ISO 27002 ATAB",
+        "name": "Linee guida per la gestione della sicurezza delle informazioni"
+      },
+      {
+        "code": "ICAO",
+        "name": "International Civil Aviation Organization"
+      },
+      {
+        "code": "ISPS Code",
+        "name": "International Ship and Port Facility Security Code"
+      },
+      {
+        "code": "TCCC - Tactical Combat Casualty Care",
+        "name": "Linee guida per il soccorso traumatologico preospedaliero"
+      },
+      {
+        "code": "TECC - Tactical Emergency Casualty Care",
+        "name": "Protocolli per l'assistenza ai pazienti in ambienti tattici civili"
+      }
+    ],
+    "certifications": [
+      {
+        "title": "Certificazione Anti Terrorismo",
+        "org": "Detective Service",
+        "description": "Certificazione anti terrorismo"
+      },
+      {
+        "title": "Tactical Casualty Care",
+        "org": "Accreditato CAPCE",
+        "description": "Crisis Medicine"
+      }
+    ]
   }
 }

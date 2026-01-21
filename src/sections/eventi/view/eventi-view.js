@@ -173,22 +173,7 @@ export default function EventiView() {
 
   // Key Features section - 3 cards compatte
   const renderKeyFeatures = (
-    <Container component={MotionViewport} sx={{ py: { xs: 5, md: 8 } }}>
-      {/* Titolo sezione */}
-      <Box sx={{ textAlign: 'center', mb: 5 }}>
-        <m.div variants={varFade().inUp}>
-          <Typography
-            variant="h4"
-            sx={{
-              color: 'primary.contrastText',
-              fontWeight: 700,
-            }}
-          >
-            {t('events.features.title')}
-          </Typography>
-        </m.div>
-      </Box>
-
+    <Container component={MotionViewport} sx={{ py: { xs: 3, md: 5 } }}>
       <Grid container spacing={3} sx={{ alignItems: 'stretch' }}>
         {/* Card Protocolli */}
         <Grid xs={12} md={4} sx={{ display: 'flex' }}>

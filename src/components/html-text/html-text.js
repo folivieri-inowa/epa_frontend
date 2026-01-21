@@ -13,6 +13,12 @@ export default function HtmlText({
   // Usa text se fornito, altrimenti children
   const content = text || children;
   
+  // Se content non è una stringa, ritorna null o un messaggio di errore
+  if (typeof content !== 'string') {
+    console.warn('HtmlText: content is not a string', typeof content, content);
+    return null;
+  }
+  
   // Controlla se il contenuto contiene tag HTML complessi come <ul>, <li>, <span>, etc.
   const hasComplexHtml = content && /<(ul|ol|li|strong|em|b|i|span)\b[^>]*>/i.test(content);
   
